@@ -1,0 +1,59 @@
+name: Import prepared portfolio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'FauxIgnis/fauxignis.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Check out the import branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Check whether staging remains
+        id: staging
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -e .migration && ! -L .migration ]]; then
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo 'The portfolio import has already completed; nothing to do.'
+          elif [[ ! -d .migration || -L .migration || ! -f .migration/manifest.json || ! -f .migration/import.py ]]; then
+            echo 'Import staging is incomplete or invalid.' >&2
+            exit 1
+          else
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify and import the prepared archive
+        if: steps.staging.outputs.ready == 'true'
+        run: python3 .migration/import.py
+
+      - name: Commit and publish the verified files
+        if: steps.staging.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add --all
+          if git diff --cached --quiet; then
+            echo 'No changes to commit.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Import prepared portfolio for GitHub Pages'
+          git push origin HEAD:main
