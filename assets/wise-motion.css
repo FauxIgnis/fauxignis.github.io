@@ -1,0 +1,43 @@
+/* Additive WISE motion module: all original print applications stay intact. */
+.wise-motion-section .study-section-title .eyebrow{font-size:14px;color:#777;margin-bottom:15px}
+.wise-motion.study-motion{aspect-ratio:auto;background:#fff;border:1px solid #dfe3e8;border-radius:7px;padding:clamp(24px,4.2vw,60px);color:#111214}
+.wise-motion-heading{display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding-bottom:24px;border-bottom:1px solid #dfe3e8}
+.wise-motion-brand{font-size:clamp(32px,3.8vw,52px);font-weight:800;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.wise-motion-brand>span{display:inline-block;font-size:.35em;font-weight:500;letter-spacing:-.03em;margin-left:.15em}
+.wise-motion-kicker{font-size:13px;font-weight:500;letter-spacing:.045em;text-align:right;line-height:1.5;color:#626a72}
+.wise-motion-orbits{position:relative;margin:8px auto 16px;max-width:1000px;width:100%;isolation:isolate}
+.wise-flow-art{display:block;width:100%;height:auto;overflow:visible}
+.wise-flow-vertical{display:none}
+.wise-flow-track{fill:none;stroke:#8799aa;stroke-width:1.3}
+.wise-flow-ideas{transform:rotate(0deg);animation:wise-ideas-orbit 8.4s linear infinite}
+.wise-flow-capital-frame{fill:none;stroke:#34425f;stroke-width:1.8}
+.wise-flow-support-track{fill:none;stroke:#bdc9d1;stroke-width:1.2}
+.wise-flow-bridge-base{fill:none;stroke:#8799aa;stroke-width:1.3}
+.wise-flow-transmission{fill:none;stroke-width:4;stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:0;animation:wise-transmit 8.4s linear infinite}
+.wise-flow-support{fill:none;stroke-width:5;stroke-linecap:round;opacity:.8;animation:wise-support 8.4s ease-in-out infinite}
+.wise-phase-cyan{animation-delay:-5.6s}.wise-phase-lilac{animation-delay:-2.8s}
+.wise-motion-label{position:absolute;top:50%;transform:translate(-50%,-50%);font-size:clamp(24px,3.2vw,42px);font-weight:650;letter-spacing:-.045em;line-height:1.1;white-space:nowrap}
+.wise-motion-label-ideas{left:28%}.wise-motion-label-capital{left:72%}
+.wise-motion-foot{padding-top:24px;padding-right:230px;border-top:1px solid #dfe3e8;min-height:44px}
+.wise-motion-foot p{font-size:16px;line-height:1.5;margin:0;color:#3f4850}
+.wise-motion-foot>span{display:block;font-size:12px;letter-spacing:.06em;margin-top:8px;color:#68717a}
+.wise-motion .study-motion-toggle{right:clamp(24px,4.2vw,60px);bottom:clamp(24px,4.2vw,60px);min-height:44px;padding:10px 16px;border:1px solid #cdd3d9;background:#fff;font-size:14px;cursor:pointer}
+.wise-motion .study-motion-toggle:hover{background:#f4f6f7}
+.wise-motion .study-motion-toggle:focus-visible{outline:2px solid #111214;outline-offset:4px}
+.wise-connection-application{display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,8vw,115px);align-items:center;margin-top:65px}
+.wise-connection-copy{max-width:500px;min-width:0}
+.wise-connection-copy .eyebrow{font-size:14px;color:#777;margin-bottom:18px}
+.wise-connection-copy h3{font-size:clamp(27px,3vw,40px);line-height:1.16;letter-spacing:-.035em;margin:0 0 24px;max-width:430px}
+.wise-connection-copy>p:last-of-type{font-size:17px;color:#626a72;line-height:1.7}
+.wise-connection-colours{display:flex;gap:10px;margin-top:28px}
+.wise-connection-colours span{display:block;width:38px;height:7px;background:#d7ef3d}.wise-connection-colours span:nth-child(2){background:#a987f4}.wise-connection-colours span:nth-child(3){background:#10c9eb}
+.wise-connection-poster{width:100%;max-width:500px;justify-self:end}
+.wise-connection-poster .study-image-button{border:1px solid #dfe3e8;background:#fff}
+.wise-connection-poster .study-image-button>img{aspect-ratio:800/1132!important;height:auto;object-fit:contain!important}
+@keyframes wise-ideas-orbit{to{transform:rotate(360deg)}}
+@keyframes wise-transmit{0%{stroke-dashoffset:1;opacity:0}4%{opacity:1}14%,25%{stroke-dashoffset:0;opacity:1}31%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes wise-support{0%,7%,32%,100%{opacity:.18}16%,25%{opacity:1}}
+@media(max-width:800px){.wise-connection-application{gap:36px;margin-top:46px}.wise-motion-label{font-size:clamp(23px,3.4vw,32px)}.wise-motion-foot{padding-right:210px}.wise-motion-foot p{font-size:15px}.wise-connection-copy>p:last-of-type{font-size:16px}}
+@media(max-width:560px){.wise-motion.study-motion{padding:24px 20px}.wise-motion-heading{align-items:center;gap:15px;padding-bottom:20px}.wise-motion-brand{font-size:34px}.wise-motion-kicker{font-size:10px;max-width:85px}.wise-flow-horizontal{display:none}.wise-flow-vertical{display:block}.wise-motion-orbits{max-width:300px;margin:12px auto}.wise-motion-label{left:50%;font-size:clamp(25px,7vw,32px)}.wise-motion-label-ideas{top:25%}.wise-motion-label-capital{top:75%}.wise-motion-foot{padding:20px 0 73px;min-height:0}.wise-motion-foot p{font-size:15px}.wise-motion-foot>span{font-size:11px}.wise-motion .study-motion-toggle{left:20px;right:20px;bottom:24px;width:calc(100% - 40px);font-size:13px}.wise-connection-application{grid-template-columns:1fr;gap:28px;margin-top:40px}.wise-connection-copy{max-width:100%}.wise-connection-copy h3{font-size:29px;max-width:390px;margin-bottom:18px}.wise-connection-colours{margin-top:22px}.wise-connection-poster{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.wise-motion *{animation:none!important}.wise-flow-transmission{opacity:0}.wise-flow-support{opacity:.85}}
+@media print{.wise-motion *{animation:none!important}.wise-flow-transmission{opacity:0}.wise-flow-support{opacity:.85}.wise-motion .study-motion-toggle{display:none}.wise-motion-foot{padding-right:0}.wise-flow-horizontal{display:block}.wise-flow-vertical{display:none}}

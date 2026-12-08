@@ -1,0 +1,213 @@
+{
+  "brand": "Harmony Boutique Hotel",
+  "location": "Alanya, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#193D35",
+    "paper": "#F1EEE4",
+    "accent": "#B3654B",
+    "secondary": "#A6B4A3",
+    "colors": [
+      {
+        "hex": "#193D35",
+        "ru": "Тёмная хвоя",
+        "en": "Deep pine"
+      },
+      {
+        "hex": "#F1EEE4",
+        "ru": "Известняк",
+        "en": "Limestone"
+      },
+      {
+        "hex": "#B3654B",
+        "ru": "Терракота",
+        "en": "Terracotta"
+      },
+      {
+        "hex": "#A6B4A3",
+        "ru": "Шалфей",
+        "en": "Sage"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.harmonybutikotel.com/en",
+      "label": "Harmony · Official website",
+      "ru": "Расположение в Топхане, историческое здание, кафе и названия номеров — контекст визуальной системы.",
+      "en": "Tophane location, historic building, café and room names — context for the visual system."
+    },
+    {
+      "url": "https://www.harmonybutikotel.com/en/about",
+      "label": "Harmony · About",
+      "ru": "Собственное описание отеля и его связи с исторической частью Аланьи.",
+      "en": "The hotel’s own description of its connection to historic Alanya."
+    }
+  ],
+  "ru": {
+    "title": "Harmony. Другой ритм города.",
+    "subtitle": "Гостевые материалы, которые начинаются с места.",
+    "category": "Гостеприимство · Гостевые материалы · Печать",
+    "summary": "Проектный комплект гостевых материалов для небольшого отеля: Топхане, свет и медленный ритм Аланьи.",
+    "contextTitle": "Город становится частью проживания.",
+    "context": "Harmony — независимый бутик-отель в историческом районе Топхане в Аланье. Небольшой масштаб, архитектура старого здания и индивидуальные названия номеров определяют камерный гостевой опыт. Моя проектная работа — комплект практических материалов, сопровождающих гостя во время проживания.",
+    "briefTitle": "Собрать впечатление от первого письма до завтрака.",
+    "brief": "Организовать материалы вокруг потребностей гостя: получить ключ, найти номер, разобраться с завтраком и познакомиться с районом. На папке, карточке, меню и бирке важны разные приоритеты, но одинаковые названия и последовательность турецкого и английского текста.",
+    "audience": "Гость небольшого отеля, которому нужны понятная информация и самостоятельное знакомство с окрестностями.",
+    "ideaTitle": "Архитектурная форма и практическая информация.",
+    "idea": "Арка окна становится рамкой обложки и компактным знаком на бирке. Хвойный, известняковый и терракотовый оттенки поддерживают связь с архитектурой; названия и текст задают порядок пользования материалами.",
+    "systemTitle": "Один жест. Несколько масштабов.",
+    "system": "Арка сохраняет пропорции, меняя масштаб от папки до ключа. Прописное название, акцентная антиква и служебный набор выполняют разные роли. Турецкий и английский следуют в постоянном порядке, а название комнаты остаётся читаемым без цветовой подсказки.",
+    "applications": [
+      {
+        "title": "Материалы прибытия",
+        "text": "Гостевая папка, обложка справочника и бирка ключа собирают первое знакомство с отелем. Название номера Yasemin связывает предмет с существующей системой имён; арка сохраняет узнаваемость на малом формате."
+      },
+      {
+        "title": "Утро и прогулка",
+        "text": "Карточка Sabah / Morning и буклет Yavaş / Slow продолжают спокойный редакционный тон. Двуязычное оформление поддерживает утренний сценарий и знакомство с окрестностями."
+      },
+      {
+        "title": "Графика в пространстве",
+        "text": "Постер A slower view переносит тот же мотив на крупный формат. Предметная сцена показывает отношение графики к стене, дереву и боковому свету."
+      }
+    ],
+    "productionTitle": "Материал должен поддерживать ежедневное использование.",
+    "production": "Для папки важны плотность бумаги и устойчивость края, для справочника — удобство раскрытия, для бирки — долговечность. Контрольные точки: малый кегль, турецкие знаки, тёмная заливка, толщина линии и читаемость при тёплом освещении.",
+    "resultTitle": "Гостевой комплект с ясной ролью каждого предмета.",
+    "result": "Разработал папку гостя, справочник, меню TR/EN, карточки и бирку ключа. Общая геометрия связывает материалы, а типографическая иерархия меняется под задачу носителя: приветствие, практический текст или быстрое узнавание номера.",
+    "heroAlt": "Harmony: тёмно-зелёный гостевой справочник, светлая папка, меню и бирка ключа с мотивом арки на известняке.",
+    "heroCaption": "Гостевая папка, справочник, меню и бирка. Зелёный цвет и светлая бумага поддерживают камерный характер места.",
+    "detailAlt": "Постер Harmony A slower view, раскрытый буклет, меню Sabah / Morning и буклет Yavaş / Slow на деревянной поверхности.",
+    "detailCaption": "Редакционная система: постер, буклет и меню завтрака с общей типографикой.",
+    "skills": [
+      "Гостевой опыт",
+      "Двуязычная типографика",
+      "Графика в пространстве"
+    ],
+    "role": "Арт-дирекшен, гостевые материалы, редакционный дизайн",
+    "contribution": {
+      "title": "Связал архитектурный мотив с гостевыми сценариями.",
+      "text": "Разработал модуль арки, палитру и пропорции. Выстроил двуязычную структуру материалов и определил, что читается первым на папке, меню, карточке и ключе."
+    },
+    "deliverables": [
+      {
+        "value": "Гостевой путь",
+        "label": "Папка и справочник",
+        "detail": "Последовательность приветствия, знакомства с местом и практической информации."
+      },
+      {
+        "value": "TR / EN",
+        "label": "Утреннее меню",
+        "detail": "Иерархия заголовков и описаний для двух языков."
+      },
+      {
+        "value": "Малый формат",
+        "label": "Ключи и карточки",
+        "detail": "Узнаваемая графика на компактных предметах гостевого опыта."
+      }
+    ],
+    "capabilities": [
+      "Hospitality branding",
+      "Редакционный дизайн",
+      "Многоязычная вёрстка",
+      "Графика для пространства"
+    ],
+    "gallery": [
+      {
+        "src": "extra.webp",
+        "alt": "Двуязычное меню завтрака Harmony, карточка напитков и бирка ключа Yasemin на льняной скатерти.",
+        "caption": "Утренний сценарий: меню, напитки и ключ связывают разные точки гостевого опыта."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Папка, меню и ключ несут разный объём текста и используются в разные моменты пребывания.",
+      "decision": "Закрепил пропорции арки и порядок языков, меняя масштаб и приоритет информации.",
+      "evidence": "Гостевой комплект и три точных лицевых макета показывают систему от редакционной обложки до номера комнаты."
+    },
+    "engagement": "Проектный комплект гостевых материалов"
+  },
+  "en": {
+    "title": "Harmony. A slower view.",
+    "subtitle": "Guest materials shaped by their setting.",
+    "category": "Hospitality · Guest materials · Print",
+    "summary": "A project-based set of guest materials for a small hotel, shaped by Tophane, Mediterranean light and a slower rhythm of Alanya.",
+    "contextTitle": "The city becomes part of the stay.",
+    "context": "Harmony is an independent boutique hotel in Alanya’s historic Tophane district. Its small scale, historic architecture and individually named rooms create an intimate guest experience. My project covers a set of practical materials that accompany the guest throughout their stay.",
+    "briefTitle": "Connect the first welcome with the next morning.",
+    "brief": "Organise the materials around guest needs: receiving a key, finding a room, understanding breakfast and exploring the neighbourhood. Folios, cards, menus and tags need different priorities but consistent names and a shared Turkish–English reading order.",
+    "audience": "A guest at a small hotel who needs clear practical information and a way to explore the surroundings independently.",
+    "ideaTitle": "An architectural form for practical information.",
+    "idea": "The window arch becomes a cover frame and a compact mark on the key tag. Forest green, limestone and terracotta connect the graphics to the architecture; names and text organise how the materials are used.",
+    "systemTitle": "One gesture at different scales.",
+    "system": "The arch keeps its proportions as it scales from folio to key. The uppercase name, accent serif and supporting text have distinct roles. Turkish and English follow a fixed order, and room names remain legible without colour cues.",
+    "applications": [
+      {
+        "title": "The arrival sequence",
+        "text": "A welcome folio, guest book cover and key tag shape the first encounter. The Yasemin room name connects the object to the hotel’s existing naming system, while the arch remains recognisable at a smaller scale."
+      },
+      {
+        "title": "Breakfast and a walk",
+        "text": "A Sabah / Morning card and Yavaş / Slow booklet extend the quiet editorial voice. Bilingual layouts support the morning sequence and an introduction to the neighbourhood."
+      },
+      {
+        "title": "Graphics in a space",
+        "text": "The A slower view poster applies the same motif at a larger scale. The styled scene explores its relationship with plaster, wood and side light."
+      }
+    ],
+    "productionTitle": "Materials should withstand everyday use.",
+    "production": "The folio calls for substantial stock and durable edges; the guide for comfortable opening; the key tag for resilience. Key checks are small type, Turkish glyphs, dark ink coverage, fine lines and legibility under warm light.",
+    "resultTitle": "A guest set with a clear role for every object.",
+    "result": "Developed a guest folio, guide, TR/EN menu, cards and key tag. Shared geometry connects the set, while the typographic hierarchy changes with each purpose: a welcome, practical information or quick room identification.",
+    "heroAlt": "Harmony stationery: pine-green guest book, pale welcome folio, breakfast card and arched key tag on limestone.",
+    "heroCaption": "Guest folio, guide, menu and key tag. Green and light paper support the intimate character of the place.",
+    "detailAlt": "Harmony A slower view poster, open booklet, Sabah / Morning card and Yavaş / Slow booklet on a wooden surface.",
+    "detailCaption": "An editorial system spanning a poster, booklet and breakfast menu through consistent typography.",
+    "skills": [
+      "Guest experience",
+      "Bilingual typography",
+      "Spatial graphics"
+    ],
+    "role": "Art direction, guest communication and editorial design",
+    "contribution": {
+      "title": "Connected the architectural motif with guest situations.",
+      "text": "Developed the arch module, palette and proportions. Organised the bilingual materials and set the reading priority for the folio, menu, card and key."
+    },
+    "deliverables": [
+      {
+        "value": "Guest journey",
+        "label": "Folio and guide",
+        "detail": "A sequence for welcoming guests, introducing the place and presenting practical information."
+      },
+      {
+        "value": "TR / EN",
+        "label": "Morning menu",
+        "detail": "A hierarchy of headings and descriptions across two languages."
+      },
+      {
+        "value": "Small formats",
+        "label": "Keys and cards",
+        "detail": "Recognisable graphics for compact guest touchpoints."
+      }
+    ],
+    "capabilities": [
+      "Hospitality branding",
+      "Editorial design",
+      "Multilingual layouts",
+      "Spatial graphics"
+    ],
+    "gallery": [
+      {
+        "src": "extra.webp",
+        "alt": "Harmony bilingual breakfast menu, drinks card and Yasemin key tag on a linen tablecloth.",
+        "caption": "The morning sequence: menu, drinks and room key connect the guest experience."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "A folio, menu and key carry different amounts of text at different moments of a stay.",
+      "decision": "Fixed the arch proportions and language order while changing scale and information priority.",
+      "evidence": "The guest set and three exact front layouts show the system from an editorial cover to a room identifier."
+    },
+    "engagement": "Project-based guest material set"
+  }
+}

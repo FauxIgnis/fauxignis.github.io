@@ -1,0 +1,201 @@
+{
+  "brand": "iyzico",
+  "location": "Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#10285C",
+    "paper": "#F7FAFF",
+    "accent": "#2855F6",
+    "secondary": "#F2B69A",
+    "colors": [
+      {
+        "hex": "#2855F6",
+        "ru": "Электрический синий",
+        "en": "Electric blue"
+      },
+      {
+        "hex": "#10285C",
+        "ru": "Чернильный",
+        "en": "Navy"
+      },
+      {
+        "hex": "#E6F0FC",
+        "ru": "Светлый голубой",
+        "en": "Pale blue"
+      },
+      {
+        "hex": "#F2B69A",
+        "ru": "Абрикос",
+        "en": "Apricot"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.iyzico.com/en/business",
+      "label": "iyzico · Business",
+      "ru": "Официальные направления решений для бизнеса: онлайн-платежи, платежные ссылки и другие форматы.",
+      "en": "Official business solutions, including online payments, payment links and other formats."
+    },
+    {
+      "url": "https://www.iyzico.com/en/about-us/career",
+      "label": "iyzico · About the company",
+      "ru": "Официальное описание компании и задачи упрощать платежные процессы для бизнеса и покупателей.",
+      "en": "The company’s stated aim to simplify payment processes for businesses and consumers."
+    }
+  ],
+  "ru": {
+    "title": "iyzico. Понятно с первого шага.",
+    "subtitle": "Графическая коммуникация сложного сервиса на языке предпринимателя.",
+    "category": "Финтех · Коммуникация · Информационный дизайн",
+    "summary": "Проектная коммуникационная серия для бизнеса: от короткого сообщения до последовательности объясняющих карточек.",
+    "contextTitle": "За продуктом стоит повседневная задача.",
+    "context": "iyzico — финтех-компания, предлагающая бизнесу решения для онлайн- и очных платежей. Среди её продуктов — виртуальный POS, платежи по ссылке и подписки. В качестве внешнего специалиста я руководил группой дизайнеров, работавшей над коммуникационной серией для предпринимателей. Консультировался и координировал решения с внутренними дизайнерами и маркетологами со стороны клиента.",
+    "briefTitle": "Начать с ситуации человека.",
+    "brief": "Сделать сложное предложение понятным при первом чтении. Основное сообщение, короткое объяснение и следующий шаг должны оставаться различимыми в буклете, карточке и на узком экране. Продуктовые условия выделены в отдельный смысловой уровень.",
+    "audience": "Предприниматель, которому нужно быстро понять предложение и следующий шаг.",
+    "ideaTitle": "Один блок раскрывает одну мысль.",
+    "idea": "Скруглённый модуль задаёт единицу рассказа. Фразы «İşini tanı», «Yolunu seç», «Birlikte ilerle» образуют последовательность; крупный заголовок помогает найти тему, короткий текст раскрывает её, отдельная зона обозначает действие.",
+    "systemTitle": "Ясная структура с человеческим тоном.",
+    "system": "Синий выделяет основное сообщение, светло-голубой и абрикосовый разделяют поясняющие поля. Иерархию поддерживают размер, интервалы и выравнивание. На узком экране блоки выстраиваются в последовательность, сохраняя смысл и порядок.",
+    "applications": [
+      {
+        "title": "Вводный материал",
+        "text": "Обложка «İşine odaklan» и небольшой справочник формируют одну точку входа. На первом плане задача предпринимателя, затем подробное объяснение."
+      },
+      {
+        "title": "Объясняющие карточки",
+        "text": "Три самостоятельные карточки развивают одну тему. Крупные шаги и короткие фразы сохраняют смысл при переходе из печати в публикацию."
+      },
+      {
+        "title": "Цифровая коммуникация",
+        "text": "Модульная сетка переносится в экранный формат. В короткой анимации скруглённые поля последовательно соединяются; движение можно остановить. Это демонстрация коммуникации, а не форма оплаты."
+      }
+    ],
+    "productionTitle": "Точность важнее декоративности.",
+    "production": "Для экрана важны контраст, порядок чтения и адаптация к ширине формата; для печати — мелкий текст и воспроизведение синего. Текстовая структура отделяет объяснение от конкретных продуктовых условий, которые требуют согласования.",
+    "resultTitle": "Понятная структура печатной и экранной коммуникации.",
+    "result": "Под моим руководством группа дизайнеров разработала вводный буклет, объясняющие карточки, цифровые макеты и motion-цикл. Я координировал визуальные решения с внутренними дизайнерами и маркетологами клиента. Повторяемые модули сохраняют последовательность «сообщение — объяснение — действие»; при уменьшении ширины сравнение блоков переходит в последовательное чтение.",
+    "heroAlt": "iyzico: синий буклет, карточка для бизнеса и светло-голубой справочник",
+    "heroCaption": "Буклет, карточка для бизнеса и справочник с общей модульной структурой.",
+    "detailAlt": "Три объясняющие карточки iyzico на синем фоне",
+    "detailCaption": "Серия объясняющих карточек: короткий заголовок, ясный порядок чтения и функциональный цвет.",
+    "skills": [
+      "Руководство дизайн-группой",
+      "Информационная иерархия",
+      "B2B-коммуникация"
+    ],
+    "role": "Внешний руководитель дизайн-группы · Арт-дирекшен",
+    "contribution": {
+      "title": "Задал направление и связал работу команды.",
+      "text": "Руководил группой дизайнеров как внешний специалист: задавал последовательность коммуникации, модульную сетку, типографику и цветовые роли. Координировал работу над буклетом, карточками, цифровыми форматами и анимацией; консультировался с внутренними дизайнерами и маркетологами клиента и согласовывал с ними решения."
+    },
+    "deliverables": [
+      {
+        "value": "Редакция",
+        "label": "Вводный материал",
+        "detail": "Один сценарий на разворот и последовательная иерархия текста."
+      },
+      {
+        "value": "Система",
+        "label": "Объясняющие карточки",
+        "detail": "Повторяемая композиция для серии коротких сообщений."
+      },
+      {
+        "value": "Motion",
+        "label": "Цифровая коммуникация",
+        "detail": "Модули меняют положение, сохраняя читаемость главной фразы."
+      }
+    ],
+    "capabilities": [
+      "Руководство дизайн-группой",
+      "Взаимодействие с командой клиента",
+      "Коммуникационные системы",
+      "Информационная иерархия"
+    ],
+    "gallery": [],
+    "caseFocus": {
+      "challenge": "Первое знакомство с сервисом должно иметь ясный вход и следующий шаг.",
+      "decision": "Разделил сообщение, пояснение и действие на повторяемые информационные блоки.",
+      "evidence": "Буклет, серия карточек и версии для широкого и узкого экрана показывают одну последовательность на разных носителях."
+    },
+    "engagement": "Внешнее сотрудничество · Руководство дизайн-группой"
+  },
+  "en": {
+    "title": "iyzico. Clear from the first step.",
+    "subtitle": "Communicating a complex service in the language of a business owner.",
+    "category": "Fintech · Communication · Information design",
+    "summary": "A project-based merchant communication series, from a short opening message to a sequence of explanatory cards.",
+    "contextTitle": "An everyday task behind the product.",
+    "context": "iyzico is a financial technology company offering businesses solutions for online and in-person payments, including virtual POS, payment links and subscriptions. As an external specialist, I led a group of designers working on a communication series for business owners. I consulted and coordinated design decisions with the client’s in-house designers and marketing team.",
+    "briefTitle": "Start with the person’s situation.",
+    "brief": "Make a complex offer understandable on first reading. The main message, a brief explanation and the next step need to remain distinct in a booklet, card and narrow screen. Product terms occupy a separate level of information.",
+    "audience": "A business owner who needs to understand the offer and next step quickly.",
+    "ideaTitle": "One block develops one idea.",
+    "idea": "A rounded module forms the unit of the narrative. “İşini tanı”, “Yolunu seç” and “Birlikte ilerle” establish a sequence: the large heading identifies a topic, concise copy explains it and a separate area indicates the action.",
+    "systemTitle": "Clear structure. A human voice.",
+    "system": "Blue highlights the main message; light blue and apricot separate explanatory fields. Scale, spacing and alignment support the hierarchy. On a narrow screen, blocks form a sequence while preserving meaning and order.",
+    "applications": [
+      {
+        "title": "Introductory material",
+        "text": "The “İşine odaklan” cover and compact guide create one entry point. The business owner’s task comes first, with more detailed explanation to follow."
+      },
+      {
+        "title": "Explanatory cards",
+        "text": "Three standalone cards develop one theme. Large steps and short phrases retain meaning when moving from print to a digital post."
+      },
+      {
+        "title": "Digital communication",
+        "text": "The modular grid adapts to screens. In a short animation, rounded fields connect in sequence; playback can be paused. This demonstrates communication, not a payment form."
+      }
+    ],
+    "productionTitle": "Accuracy before decoration.",
+    "production": "Screen applications call for contrast, reading order and width adaptation; print requires attention to small type and blue reproduction. The text structure separates explanation from specific product terms that need approval.",
+    "resultTitle": "A clear structure for print and screen communication.",
+    "result": "Led the design team in developing an introductory booklet, explanatory cards, digital layouts and a motion study. Coordinated visual decisions with the client’s in-house designers and marketing team. Repeatable modules preserve the message–explanation–action sequence; at narrower widths, side-by-side comparison becomes sequential reading.",
+    "heroAlt": "iyzico with a blue brochure, merchant communication card and pale blue guide",
+    "heroCaption": "A booklet, merchant card and guide share a modular structure.",
+    "detailAlt": "Three iyzico explanatory cards on an electric blue background",
+    "detailCaption": "An educational card series: short headlines, clear reading order and functional colour.",
+    "skills": [
+      "Design team leadership",
+      "Information hierarchy",
+      "B2B communication"
+    ],
+    "role": "External design team lead · Art direction",
+    "contribution": {
+      "title": "Set the direction and coordinated the team.",
+      "text": "Led a group of designers as an external specialist, setting the communication sequence, modular grid, typography and colour roles. Coordinated work across the booklet, cards, digital formats and animation, consulting with the client’s in-house designers and marketing team to align decisions."
+    },
+    "deliverables": [
+      {
+        "value": "Editorial",
+        "label": "Introductory material",
+        "detail": "One situation per spread with a consistent text hierarchy."
+      },
+      {
+        "value": "System",
+        "label": "Educational cards",
+        "detail": "A repeatable composition for a series of short messages."
+      },
+      {
+        "value": "Motion",
+        "label": "Digital communication",
+        "detail": "Modules change position while keeping the main message readable."
+      }
+    ],
+    "capabilities": [
+      "Design team leadership",
+      "Client team collaboration",
+      "Communication systems",
+      "Information hierarchy"
+    ],
+    "gallery": [],
+    "caseFocus": {
+      "challenge": "A first introduction to the service needs a clear entry point and next step.",
+      "decision": "Separated the message, explanation and action into repeatable information blocks.",
+      "evidence": "The booklet, card series and wide/narrow screen layouts show the same sequence across applications."
+    },
+    "engagement": "External collaboration · Design team leadership"
+  }
+}

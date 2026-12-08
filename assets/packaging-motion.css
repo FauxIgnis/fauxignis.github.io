@@ -1,0 +1,47 @@
+/* The same circle-based modules as the print systems, with stationary typography. */
+.packaging-motion.study-motion{container-type:inline-size;isolation:isolate;aspect-ratio:auto;border-radius:7px;overflow:hidden}
+.packaging-motion-header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:clamp(28px,4cqw,54px) clamp(24px,4.5cqw,64px) 0}
+.packaging-motion-kicker{font-size:clamp(10px,1.05cqw,14px);line-height:1.45;letter-spacing:.07em;font-weight:500;max-width:45%;text-align:right}
+.packaging-motion-footer{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:28px clamp(24px,4.5cqw,64px) 34px}
+.packaging-motion-footer>p{margin:0;max-width:65%;font-size:clamp(11px,1.1cqw,15px);line-height:1.5;letter-spacing:.035em}
+.packaging-motion .study-motion-toggle{position:static;flex:none;min-height:44px;padding:10px 16px;background:transparent;border:1px solid currentColor;border-radius:30px;font-size:13px;line-height:1.35;color:inherit;cursor:pointer}
+.packaging-motion .study-motion-toggle:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.packaging-motion .study-motion-toggle:disabled{opacity:.65;cursor:default}
+.packaging-motion-dome{background:#F1EEE7;color:#214CCB;border:1px solid #e1ded6}
+.dome-motion-brand{display:block;font-size:clamp(42px,5.5cqw,78px);font-weight:500;line-height:.83;letter-spacing:-.06em}
+.dome-motion-brand>span{display:block;margin-top:6px;font-size:.57em;line-height:1;letter-spacing:-.045em}
+.dome-motion-header .packaging-motion-kicker{padding-top:5px}
+.dome-motion-composition{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:2%;padding:0 3% 0 4.5%;min-height:340px}
+.dome-motion-copy{position:relative;z-index:1;min-width:0;padding-top:12px}
+.dome-motion-copy>p{margin:0;font-size:clamp(37px,5.8cqw,81px);line-height:1.02;letter-spacing:-.055em;font-weight:500}
+.dome-motion-copy>span{display:block;font-size:clamp(13px,1.35cqw,20px);line-height:1.5;margin-top:24px;letter-spacing:-.015em;color:#566578}
+.dome-motion-arch{display:block;width:100%;height:auto;overflow:visible}
+.dome-motion-ground{fill:none;stroke:#c9ccc4;stroke-width:1.3}
+/* A same-colour hairline bleed closes antialiased joins in the assembled arch. */
+.dome-motion-quarter path,.dome-motion-base path{stroke:#214CCB;stroke-width:1;stroke-linejoin:round}
+.dome-motion-quarter{transform-box:fill-box;transform-origin:center;animation-duration:6.4s;animation-timing-function:cubic-bezier(.45,0,.2,1);animation-iteration-count:infinite}
+.dome-motion-quarter-left{animation-name:dome-arch-left}
+.dome-motion-quarter-right{animation-name:dome-arch-right}
+.dome-motion-base{transform-box:fill-box;transform-origin:50% 100%;animation:dome-arch-base 6.4s cubic-bezier(.45,0,.2,1) infinite}
+.packaging-motion-dome .packaging-motion-footer{border-top:1px solid #d5d8ce;margin-inline:4.5%;padding-inline:0;color:#214CCB}
+.packaging-motion-dome .study-motion-toggle:hover{background:#214CCB;color:#F1EEE7;border-color:#214CCB}
+@keyframes dome-arch-left{0%,100%{transform:translate(-28px,-24px) rotate(-90deg)}24%,67%{transform:translate(0,0) rotate(0)}}
+@keyframes dome-arch-right{0%,100%{transform:translate(28px,-24px) rotate(90deg)}24%,67%{transform:translate(0,0) rotate(0)}}
+@keyframes dome-arch-base{0%,100%{transform:translateY(17px) scaleY(.88)}24%,67%{transform:translateY(0) scaleY(1)}}
+.packaging-motion-hanci{background:#F6EEDB;color:#A51E2D;border:1px solid #e6dbc4}
+.hanci-motion-header .packaging-motion-kicker:first-child{text-align:left}
+.hanci-motion-centre{text-align:center;padding:clamp(34px,4cqw,60px) 24px clamp(24px,3cqw,43px)}
+.hanci-motion-wordmark{display:block;font:700 clamp(94px,21cqw,285px)/.9 Georgia,'Times New Roman',serif;letter-spacing:-.047em}
+.hanci-motion-centre>p{font:400 clamp(18px,2.4cqw,34px)/1.4 Georgia,'Times New Roman',serif;margin:26px 0 0;letter-spacing:-.025em}
+.hanci-motion-edge{overflow:hidden;margin-top:-3%;line-height:0}
+.hanci-motion-edge svg{display:block;width:100%;height:auto;max-width:none}
+.hanci-motion-repeat{animation:hanci-edge-repeat 5.4s cubic-bezier(.45,0,.25,1) infinite;animation-delay:calc(var(--repeat)*-.17s)}
+.packaging-motion-hanci .packaging-motion-footer{background:#A51E2D;color:#F6EEDB;padding-top:0;margin-top:-1px}
+.packaging-motion-hanci .packaging-motion-footer>p{font-size:clamp(13px,1.3cqw,18px);letter-spacing:0}
+.packaging-motion-hanci .study-motion-toggle{border-color:#f6eedb80}
+.packaging-motion-hanci .study-motion-toggle:hover{color:#A51E2D;background:#F6EEDB;border-color:#F6EEDB}
+@keyframes hanci-edge-repeat{0%,63%,100%{transform:translateY(0)}27%{transform:translateY(-74px)}}
+@media(max-width:800px){.dome-motion-composition{min-height:280px}.dome-motion-copy>p{font-size:5.7cqw}.dome-motion-copy>span{margin-top:18px}.packaging-motion-footer{gap:20px}.packaging-motion-footer>p{max-width:54%}.packaging-motion .study-motion-toggle{font-size:12px}}
+@media(max-width:600px){.packaging-motion-header{padding:28px 24px 0;gap:20px}.packaging-motion-kicker{font-size:10px;max-width:47%}.dome-motion-brand{font-size:54px}.dome-motion-composition{grid-template-columns:1fr;padding:40px 24px 5px;gap:0;min-height:0}.dome-motion-copy{padding:0}.dome-motion-copy>p{font-size:clamp(36px,10.5cqw,50px);line-height:1.02}.dome-motion-copy>span{font-size:15px;margin-top:16px}.dome-motion-arch{max-width:370px;margin:6px auto 0}.packaging-motion-footer{flex-direction:column;align-items:stretch;gap:22px;padding:24px}.packaging-motion-footer>p{max-width:none;font-size:11px}.packaging-motion .study-motion-toggle{width:100%;font-size:13px;padding:12px 14px}.packaging-motion-dome .packaging-motion-footer{margin-inline:24px;padding-top:22px;padding-bottom:24px}.hanci-motion-header{align-items:center}.hanci-motion-centre{padding:62px 20px 34px}.hanci-motion-wordmark{font-size:clamp(90px,28cqw,150px)}.hanci-motion-centre>p{font-size:21px;margin-top:22px}.hanci-motion-edge{margin-top:0}.hanci-motion-edge svg{width:180%;transform:translateX(-22.222222%)}.packaging-motion-hanci .packaging-motion-footer{padding:12px 24px 24px;gap:20px}.packaging-motion-hanci .packaging-motion-footer>p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.packaging-motion *{animation:none!important}.dome-motion-quarter,.dome-motion-base,.hanci-motion-repeat{transform:none}}
+@media print{.packaging-motion *{animation:none!important}.dome-motion-quarter,.dome-motion-base,.hanci-motion-repeat{transform:none}.packaging-motion .study-motion-toggle{display:none}}

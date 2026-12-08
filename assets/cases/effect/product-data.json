@@ -1,0 +1,52 @@
+{
+  "brand": "effect",
+  "base": "#FFFFFF",
+  "ink": "#111214",
+  "line": "#CED3D8",
+  "pack_format": "25 g / proposed visual format",
+  "motif": "Horizontally split disc with offset halves",
+  "skus": [
+    {
+      "id": "01",
+      "name": "CITRUS",
+      "ingredient": "VITAMIN C",
+      "taste": "LEMON + GINGER",
+      "color": "#F36D3D"
+    },
+    {
+      "id": "02",
+      "name": "BERRY",
+      "ingredient": "MAGNESIUM",
+      "taste": "BLACKCURRANT",
+      "color": "#7658E8"
+    },
+    {
+      "id": "03",
+      "name": "MATCHA",
+      "ingredient": "L-THEANINE",
+      "taste": "MATCHA + APPLE",
+      "color": "#8DB550"
+    },
+    {
+      "id": "04",
+      "name": "CACAO",
+      "ingredient": "PLANT PROTEIN",
+      "taste": "CACAO + OAT",
+      "color": "#4868CB"
+    },
+    {
+      "id": "05",
+      "name": "PEACH",
+      "ingredient": "FIBRE",
+      "taste": "PEACH + PEAR",
+      "color": "#EBA38E"
+    },
+    {
+      "id": "06",
+      "name": "MINT",
+      "ingredient": "ELECTROLYTES",
+      "taste": "MINT + LIME",
+      "color": "#54B9C9"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "brand": "Karaköy Lokantası",
+  "location": "İstanbul, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#5B2436",
+    "paper": "#F3EEE3",
+    "accent": "#2B8F8B",
+    "secondary": "#253B3A",
+    "colors": [
+      {
+        "hex": "#5B2436",
+        "ru": "Бургундский",
+        "en": "Burgundy"
+      },
+      {
+        "hex": "#F3EEE3",
+        "ru": "Слоновая кость",
+        "en": "Ivory"
+      },
+      {
+        "hex": "#2B8F8B",
+        "ru": "Бирюзовая глазурь",
+        "en": "Turquoise glaze"
+      },
+      {
+        "hex": "#253B3A",
+        "ru": "Тёмная зелень",
+        "en": "Deep green"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.karakoylokantasi.com/en/info",
+      "label": "Karaköy Lokantası · About",
+      "ru": "Семейный ресторан с 2000 года. Собственное описание двух сценариев: дневная локанта и вечерняя таверна.",
+      "en": "A family-run restaurant since 2000. The restaurant’s own description of its daytime lokanta and evening tavern."
+    },
+    {
+      "url": "https://www.karakoylokantasi.com/en/camekan",
+      "label": "Karaköy Lokantası · Camekan",
+      "ru": "Архив художественных проектов ресторана. Культурная программа уже является частью его характера.",
+      "en": "The restaurant’s art-project archive. Cultural programming is already part of its identity."
+    },
+    {
+      "url": "https://www.karakoylokantasi.com/assets/img/home/3.png",
+      "label": "Karaköy Lokantası · Interior photograph",
+      "ru": "Фотография зала с официального сайта — основа интерьерного мокапа. Права на исходную фотографию принадлежат её правообладателю.",
+      "en": "An official website photograph used as the basis for the interior mockup. The original photograph remains the property of its rights holder."
+    }
+  ],
+  "ru": {
+    "title": "Karaköy Lokantası. Два ритма одного стола.",
+    "subtitle": "Редакционная система для дневного меню и вечерней трапезы.",
+    "category": "Гастрономия · Арт-дирекшен · Меню и печатная графика",
+    "summary": "Бирюзовая глазурь, бургундская типографика и тонкая иллюстрация объединяют повседневный обед и длинный вечер.",
+    "contextTitle": "Место, в которое возвращаются.",
+    "context": "Karaköy Lokantası — семейный ресторан в Стамбуле, работающий с 2000 года. Днём он продолжает традицию городской локанты, а вечером становится таверной с мезе и ракы. Два сценария обслуживания определили мою работу с меню и печатными материалами.",
+    "briefTitle": "Два сценария. Один узнаваемый характер.",
+    "brief": "Развести быстрый дневной выбор и более подробную вечернюю карту, сохранив узнаваемость ресторана. Объём и плотность текста меняются, но названия, переводы, категории и цены должны следовать общим правилам. Сменный лист отделяет содержание от долговечной папки.",
+    "audience": "Гость на коротком дневном обеде или за долгим вечерним столом. Материалы меняют плотность, сохраняя узнаваемую иерархию.",
+    "ideaTitle": "Два времени дня. Один порядок чтения.",
+    "idea": "Светлое ÖĞLE и бургундское AKŞAM обозначают дневной и вечерний сценарии. Двойная рамка, антиква и небольшие рисунки рыбы и оливковой ветви сохраняют связь между меню, папкой счёта и афишей.",
+    "systemTitle": "Сетка удерживает характер.",
+    "system": "Постоянные поля и позиции категорий организуют разные объёмы текста. Название, перевод и пояснение получают отдельные уровни. Рамка и иллюстрация меняют масштаб на малых носителях, не вытесняя практическую информацию.",
+    "applications": [
+      {
+        "title": "День и вечер",
+        "text": "Светлое меню ÖĞLE и бургундская карта AKŞAM разделяют два сценария визуально и по структуре. В точных макетах показана иерархия категорий, а в предметных сценах — масштаб листа на столе."
+      },
+      {
+        "title": "Предметы сервировки",
+        "text": "Бирюзовая папка счёта и бумажный пояс для салфетки используют тот же набор линий, цветов и иллюстраций. Малые носители остаются лаконичными: название, знак, свободное поле."
+      },
+      {
+        "title": "Сезонная коммуникация",
+        "text": "Афиша Sofra продолжает систему в крупном формате. Тот же макет можно адаптировать к вертикальному digital-формату, сохраняя заголовок, иллюстрацию и безопасные поля."
+      }
+    ],
+    "productionTitle": "Графика учитывает условия использования.",
+    "production": "Для меню выбран принцип сменного листа; для часто используемой папки — более прочная обложка. Производственная спецификация предполагает немелованную бумагу, отдельную проверку тёмной заливки и минимальной толщины линий. Формат, вылеты, профиль печати, направление волокна и способ крепления должны быть согласованы с конкретным подрядчиком. Иллюстрации и типографические композиции подготовлены в векторных схемах, пригодных для дальнейшей адаптации.",
+    "resultTitle": "Два режима обслуживания в общей системе.",
+    "result": "Разработал дневное и вечернее меню, короткую карту, папку счёта, пояс для салфетки и афишу. Парные макеты показывают, как единая типографическая иерархия работает с двумя сценариями обслуживания и разным объёмом информации.",
+    "heroAlt": "Кремовое меню Sofra с рисунком рыбы, бургундская карта, бирюзовая папка счёта и пояс для салфетки на льняной скатерти.",
+    "heroCaption": "Меню, короткая карта и предметы сервировки: три цвета, тонкая иллюстрация и единая типографическая иерархия.",
+    "detailAlt": "Материалы Sofra на накрытых столах в светлом зале Karaköy Lokantası с голубой плиткой и деревянными стульями.",
+    "detailCaption": "Размещение графики в зале. Основа визуализации — фотография с официального сайта Karaköy Lokantası.",
+    "skills": [
+      "Редакционная типографика",
+      "Система ресторанных носителей",
+      "Векторная графика"
+    ],
+    "role": "Исследование, арт-дирекшен, графическая система, меню, визуализация носителей",
+    "contribution": {
+      "title": "Организовал разные объёмы ресторанной информации.",
+      "text": "Разработал структуры дневного и вечернего меню, языковую иерархию и тему Sofra. Перенёс рамку, иллюстрации и цветовые роли в папку счёта, малые носители и афишу."
+    },
+    "deliverables": [
+      {
+        "value": "2",
+        "label": "режима меню",
+        "detail": "Дневное ÖĞLE и вечернее AKŞAM с общей структурой."
+      },
+      {
+        "value": "5",
+        "label": "типов носителей",
+        "detail": "Меню, короткая карта, папка счёта, пояс для салфетки и афиша."
+      },
+      {
+        "value": "3",
+        "label": "сцены применения",
+        "detail": "Предметный набор, размещение в зале и вечерняя подача."
+      }
+    ],
+    "capabilities": [
+      "Перевод сценария гостя в графическую иерархию",
+      "Разработка меню и многоформатной печатной системы",
+      "Арт-дирекшен предметной подачи",
+      "Подготовка векторных схем и требований к материалам"
+    ],
+    "gallery": [
+      {
+        "src": "extra.webp",
+        "alt": "Афиша Sofra, бургундская карта Meze / Rakı и салфетка с бумажным поясом на деревянном столе.",
+        "caption": "Вечерняя подача: крупная афиша и короткая карта сохраняют характер системы при смене масштаба."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Короткое дневное меню и вечерняя карта требуют разной плотности и темпа чтения.",
+      "decision": "Сохранил общие поля и языковую иерархию, разделив сценарии цветом и структурой содержания.",
+      "evidence": "Парные меню и малые предметы сервировки показывают, как система работает при разном объёме информации."
+    },
+    "engagement": "Проектное сотрудничество"
+  },
+  "en": {
+    "title": "Karaköy Lokantası. Two rhythms, one table.",
+    "subtitle": "An editorial system for lunch and the evening table.",
+    "category": "Hospitality · Art direction · Menus and print",
+    "summary": "Turquoise glaze, burgundy typography and delicate illustration connect the everyday lunch with the long evening.",
+    "contextTitle": "A place to return to.",
+    "context": "Karaköy Lokantası is a family-run Istanbul restaurant established in 2000. By day, it follows the tradition of a neighbourhood lokanta; in the evening, it becomes a tavern serving meze and rakı. These two service settings shaped my work on menus and printed materials.",
+    "briefTitle": "Two occasions. One recognisable character.",
+    "brief": "Distinguish a quick lunch choice from a more detailed evening menu while retaining the restaurant’s identity. Text volume and density change, but names, translations, categories and prices follow shared rules. Replaceable sheets separate changing content from the durable cover.",
+    "audience": "A guest at a short daytime lunch or a long evening meal. Materials vary in density while retaining a familiar hierarchy.",
+    "ideaTitle": "Two times of day. One reading order.",
+    "idea": "The light ÖĞLE menu and burgundy AKŞAM card distinguish daytime and evening. A double frame, serif type and small fish and olive-branch drawings connect menus, the bill folder and the poster.",
+    "systemTitle": "A grid that holds the character.",
+    "system": "Fixed margins and category positions organise different copy lengths. Names, translations and descriptions have distinct levels. The frame and illustrations change scale on smaller applications while leaving room for practical information.",
+    "applications": [
+      {
+        "title": "Day and evening",
+        "text": "The ivory ÖĞLE menu and burgundy AKŞAM card distinguish the two occasions through colour and structure. The precise layouts demonstrate category hierarchy; the still lifes establish the physical scale of the page at the table."
+      },
+      {
+        "title": "Objects at the table",
+        "text": "A turquoise bill folder and paper napkin band use the same lines, colours and illustrations. Smaller applications stay concise: a name, a detail and open space."
+      },
+      {
+        "title": "Seasonal communication",
+        "text": "The Sofra poster carries the system into a larger format. The same structure can adapt to a vertical digital format, retaining the headline, illustration and safe margins."
+      }
+    ],
+    "productionTitle": "Designed around everyday use.",
+    "production": "Menus use a replaceable-sheet principle; frequently handled folders call for a more durable cover. The production outline specifies uncoated stock and separate checks for dark solids and minimum line weights. Dimensions, bleed, print profile, grain direction and fastening require agreement with the chosen supplier. Illustrations and typographic compositions are provided as vector layouts for further adaptation.",
+    "resultTitle": "Two service modes in one system.",
+    "result": "Developed lunch and dinner menus, a concise menu, bill folder, napkin band and poster. The paired layouts show how a consistent typographic hierarchy accommodates two service settings and different amounts of information.",
+    "heroAlt": "Ivory Sofra menu with a fish illustration, burgundy card, turquoise bill folder and paper napkin band on a linen tablecloth.",
+    "heroCaption": "Menus and table objects: three colours, delicate illustration and one typographic hierarchy.",
+    "detailAlt": "Sofra materials on dining tables in the bright Karaköy Lokantası interior, with blue tiles and wooden chairs.",
+    "detailCaption": "Graphic placement in the dining room. Visualisation based on a photograph from the official Karaköy Lokantası website.",
+    "skills": [
+      "Editorial typography",
+      "Restaurant application systems",
+      "Vector graphics"
+    ],
+    "role": "Research, art direction, graphic system, menus, application visualisation",
+    "contribution": {
+      "title": "Organised restaurant information at different densities.",
+      "text": "Developed daytime and evening menu structures, language hierarchy and the Sofra theme. Applied the frame, illustrations and colour roles to the bill folder, small applications and poster."
+    },
+    "deliverables": [
+      {
+        "value": "2",
+        "label": "menu modes",
+        "detail": "Daytime ÖĞLE and evening AKŞAM with a shared structure."
+      },
+      {
+        "value": "5",
+        "label": "application types",
+        "detail": "Menu, short card, bill folder, napkin band and poster."
+      },
+      {
+        "value": "3",
+        "label": "application scenes",
+        "detail": "The object set, dining-room placement and evening setting."
+      }
+    ],
+    "capabilities": [
+      "Translating guest scenarios into graphic hierarchy",
+      "Menu design and multi-format print systems",
+      "Art direction for physical applications",
+      "Vector layouts and material requirements"
+    ],
+    "gallery": [
+      {
+        "src": "extra.webp",
+        "alt": "Sofra poster, burgundy Meze / Rakı card and a napkin with a paper band on a walnut table.",
+        "caption": "The evening setting: the poster and short card preserve the system’s character at different scales."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "A concise daytime menu and evening selection need different densities and reading rhythms.",
+      "decision": "Kept shared margins and language hierarchy while using colour and content structure to distinguish occasions.",
+      "evidence": "Paired menus and small table applications show the system accommodating different amounts of information."
+    },
+    "engagement": "Project-based engagement"
+  }
+}

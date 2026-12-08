@@ -1,0 +1,235 @@
+{
+  "brand": "Hancı Pastaneleri",
+  "location": "Alanya, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#2A211E",
+    "paper": "#F6EEDB",
+    "accent": "#A51E2D",
+    "secondary": "#E5C5B9",
+    "colors": [
+      {
+        "hex": "#A51E2D",
+        "ru": "Вишнёвый",
+        "en": "Cherry"
+      },
+      {
+        "hex": "#F6EEDB",
+        "ru": "Сливочная бумага",
+        "en": "Cream paper"
+      },
+      {
+        "hex": "#2A211E",
+        "ru": "Какао",
+        "en": "Cocoa"
+      },
+      {
+        "hex": "#E5C5B9",
+        "ru": "Розовый камень",
+        "en": "Rose stone"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://hancipastaneleri.com/",
+      "label": "Hancı Pastaneleri · Official website",
+      "ru": "Официальная история, ассортимент и сеть собственных и франчайзинговых точек: начало в Измире в 1945 году, присутствие в Аланье с 1996 года.",
+      "en": "Official history, product range and company-owned and franchised locations: origins in İzmir in 1945 and presence in Alanya since 1996."
+    }
+  ],
+  "ru": {
+    "title": "Забота в каждом свёртке.",
+    "subtitle": "Hancı Pastaneleri",
+    "category": "Кондитерская сеть · Упаковочная коллекция",
+    "summary": "Упаковочная коллекция для разных сценариев покупки: целый торт, порционный десерт, выпечка и кофе с собой. Коробки, стаканы, пакеты, бумага и этикетки объединены полукруглым мотивом, цветом и типографикой.",
+    "contextTitle": "Упаковка для сети кондитерских.",
+    "context": "Hancı Pastaneleri — сеть бистро и кондитерских в Аланье с историей, начавшейся в Измире в 1945 году. Она объединяет собственные и франчайзинговые точки, ежедневную выпечку, торты и десерты. Моя работа — отдельная упаковочная коллекция для этого ассортимента.",
+    "briefTitle": "Единый бренд при разном ассортименте.",
+    "brief": "Сохранить единую айдентику на большой коробке для торта, компактной упаковке десерта, стакане, мягком пакете и небольшой этикетке. Меняются пропорции, поверхность и способ открывания — узнаваемые элементы должны оставаться связными. Внутри коллекции постоянные элементы отделены от названия и маркировки продукта, а рисунок согласован с конструкцией, сгибами и стыками.",
+    "audience": "Повседневная покупка и десерт к общему столу. Упаковка должна оставаться узнаваемой в обоих сценариях.",
+    "ideaTitle": "Полукруг связывает культуру и повседневность.",
+    "idea": "В основе волнообразного края — простой полукруг. Его повтор отсылает к куполам мечетей и ритму аркад османской архитектуры, а мягкий контур напоминает защип теста. Так турецкая культурная традиция становится частью современного упаковочного языка Hancı. Мотив объединяет коробку, стакан, бумагу и этикетку: он работает и как обрамление, и как граница цвета. Фраза «Her güne biraz özen» связывает этот жест с вниманием к повседневной покупке.",
+    "systemTitle": "Тёплый характер. Дисциплина деталей.",
+    "system": "Мягкая антиква задаёт характер названия, нейтральный набор отделяет сведения о продукте. Вишнёво-сливочная пара и полукруглый мотив сохраняются на всех носителях. На большой коробке рисунок крупнее, на стакане он огибает поверхность, на этикетке сводится к короткому узнаваемому акценту. Размер и число повторов меняются вместе с форматом; название и продуктовая информация сохраняют собственное свободное поле.",
+    "applications": [
+      {
+        "title": "Коробки для целого торта и порции",
+        "text": "Большая коробка оставляет место для торта на подложке и показывает продукт при открывании. Компактный формат рассчитан на отдельный десерт. Общая нижняя полоса и соотношение названия с рисунком связывают разные размеры, сохраняя спокойную поверхность рядом с продуктом."
+      },
+      {
+        "title": "Кофе в зале и с собой",
+        "text": "На керамической чашке и бумажном стакане тот же мотив становится круговым бордюром, а название остаётся в чистом поле. Прямая и обратная цветовые версии сохраняют общий характер. Чашка, стакан, коробка и бумажный пакет воспринимаются как одна коллекция, даже когда человек видит только один предмет."
+      },
+      {
+        "title": "Бумага и этикетки",
+        "text": "Повторяющийся мотив переходит на обёрточную бумагу, а его контур — на фигурные наклейки. Надписи TAZE и GÜNLÜK выделяют короткое продуктовое сообщение."
+      },
+      {
+        "title": "Печатная кампания",
+        "text": "Плакат с фразой «Her güne biraz özen.» использует тот же шрифт и край, что и упаковка. Один приём связывает коммуникацию в пространстве и вещь, которую человек уносит с собой."
+      }
+    ],
+    "productionTitle": "Сначала конструкция и продукт.",
+    "production": "Конструкция опирается на размеры упаковки, характер содержимого и подходящую бумагу. Для целого торта учитываются подложка, высота изделия и открывание коробки; на стакане — сужение формы и шов. Рисунок соотносится со сгибами и стыками, маркировка занимает отдельное информационное поле. Цвет, мелкую графику и поведение бумаги следует оценивать на образце выбранного материала.",
+    "resultTitle": "Разные конструкции, один упаковочный язык.",
+    "result": "Разработал упаковочную коллекцию: коробки для тортов и порционных десертов, стаканы, пакеты, обёрточную бумагу, наклейки и материалы кампании. Общая типографика, вишнёво-сливочная палитра и полукруглый мотив объединяют ассортимент; отдельное поле продуктовой информации поддерживает новые позиции. Развёртка обечайки и схема семейства показывают, как один приём переносится между плоскостью, объёмом и разными масштабами.",
+    "heroAlt": "Hancı: сливочные коробки с вишнёвой волной, пакет с хлебом и открытая коробка с круассанами",
+    "heroCaption": "Сливочная бумага, вишнёвый цвет и мягкий волнообразный край на коробках и пакете.",
+    "detailAlt": "Постер Hancı, фигурные наклейки, коробка с баклавой и обёрточная бумага.",
+    "detailCaption": "Постер, наклейки, коробка и внутренняя бумага образуют единый упаковочный язык.",
+    "skills": [
+      "Упаковочная система",
+      "Типографика и паттерн",
+      "Печатная коммуникация"
+    ],
+    "role": "Арт-дирекшен, упаковка, печатная графика",
+    "contribution": {
+      "title": "Связал графический жест с конструкцией упаковки.",
+      "text": "Разработал типографику, палитру и повторяющийся полукруглый мотив. Связал культурную отсылку с конструкцией упаковки, распределил графику и информацию по разным форматам: от коробки для торта до стакана и этикетки. Перенёс тот же принцип в плакат и цифровые адаптации."
+    },
+    "deliverables": [
+      {
+        "value": "Упаковка",
+        "label": "Коробки, стаканы и пакеты",
+        "detail": "Единая айдентика для целого торта, порции десерта, выпечки и кофе с собой."
+      },
+      {
+        "value": "Паттерн",
+        "label": "Бумага и наклейки",
+        "detail": "Повторяющийся рисунок поддерживает узнаваемость внутри упаковки."
+      },
+      {
+        "value": "Типографика",
+        "label": "Меню и кампания",
+        "detail": "Редакционная иерархия связывает ассортимент с эмоциональной коммуникацией."
+      }
+    ],
+    "capabilities": [
+      "Упаковочные системы",
+      "Редакционная типографика",
+      "Паттерны",
+      "Материалы и конструкция"
+    ],
+    "gallery": [
+      {
+        "src": "cake-box.webp",
+        "alt": "Открытая коробка Hancı с целым тортом на подложке, отдельная крышка с логотипом и небольшая упаковка в той же палитре.",
+        "caption": "Коробка для целого торта: свободное поле на крышке, полукруглый бордюр по бокам и продукт на подложке внутри."
+      },
+      {
+        "src": "cups-family.webp",
+        "alt": "Керамическая чашка Hancı с блюдцем, два бумажных стакана, коробка и салфетка в вишнёво-сливочной айдентике.",
+        "caption": "Керамика, бумажные стаканы и коробка. Один мотив и две цветовые версии связывают разные материалы и сценарии покупки."
+      },
+      {
+        "src": "format-family.svg",
+        "alt": "Hancı: полукруглый модуль, ритм аркад и его адаптация к коробке для торта, стакану и порционной упаковке.",
+        "caption": "Один модуль в разных форматах: меняются масштаб и число повторов, сохраняются название, цвет и характер края."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Сохранить единую айдентику на коробке для торта, компактной упаковке, стакане, пакете и этикетке.",
+      "decision": "Связал полукруглый мотив с куполами, аркадами и пластикой теста; масштаб рисунка адаптируется к конструкции.",
+      "evidence": "Семейство упаковки, открытая коробка с продуктом и развёртка показывают один визуальный язык в разных форматах."
+    },
+    "engagement": "Проектная упаковочная коллекция"
+  },
+  "en": {
+    "title": "Care in every package.",
+    "subtitle": "Hancı Pastaneleri",
+    "category": "Patisserie network · Packaging collection",
+    "summary": "A packaging collection for different everyday purchases: a whole cake, an individual dessert, baked goods and takeaway coffee. Boxes, cups, bags, wrapping paper and labels share a semicircular motif, colour and typography.",
+    "contextTitle": "Packaging for a patisserie network.",
+    "context": "Hancı Pastaneleri is a bistro and patisserie network in Alanya, with roots in İzmir dating back to 1945. Company-owned and franchised locations offer everyday bakery products, cakes and desserts. My work is a distinct packaging collection for this assortment.",
+    "briefTitle": "One identity across a varied offer.",
+    "brief": "Maintain one identity across a large cake box, a compact dessert pack, a cup, a flexible bag and a small label. Proportions, surfaces and opening methods change, while the recognisable elements need to remain connected. Fixed brand elements are separated from product names and labelling, and the pattern is aligned with construction, folds and joins.",
+    "audience": "An everyday purchase and a dessert to share. The packaging needs to remain recognisable in both situations.",
+    "ideaTitle": "A semicircle connects culture with everyday life.",
+    "idea": "A simple semicircle forms the scalloped edge. Its rhythm recalls mosque domes and the arcades of Ottoman architecture; the soft contour also suggests a crimp in dough. This brings a reference to Turkish cultural tradition into a contemporary packaging language for Hancı. The motif connects boxes, cups, wrapping paper and labels, framing content and dividing colours. “Her güne biraz özen” links the gesture to care in an everyday purchase.",
+    "systemTitle": "Warmth with disciplined detail.",
+    "system": "A soft serif gives the name its character; neutral type distinguishes product information. The cherry-and-cream palette and semicircular motif recur across every format. The pattern grows on a large box, wraps around a cup and becomes a short recognisable accent on a label. Scale and repeat count change with the format, while the name and product information retain their own clear area.",
+    "applications": [
+      {
+        "title": "Whole cakes and individual portions",
+        "text": "The large box accommodates a cake on its board and reveals the product when opened. The compact format holds an individual dessert. A shared lower band and a consistent relationship between wordmark and pattern connect the sizes, keeping a calm surface beside the product."
+      },
+      {
+        "title": "Coffee in the café and on the move",
+        "text": "The same motif becomes a wraparound band on the ceramic cup and takeaway cup, leaving the name in an open field. Standard and reversed colour versions retain the same character. Cups, boxes and paper bags belong to one collection, even when a customer sees only one item."
+      },
+      {
+        "title": "Wrapping paper and labels",
+        "text": "The repeat extends to wrapping paper, while its outline becomes a scalloped seal. TAZE and GÜNLÜK introduce a short product message."
+      },
+      {
+        "title": "A printed campaign",
+        "text": "The “Her güne biraz özen.” poster uses the same type and edge as the packaging. One device connects communication in the space with the object a guest takes away."
+      }
+    ],
+    "productionTitle": "Start with the product and construction.",
+    "production": "Construction begins with packaging dimensions, contents and suitable stock. A whole-cake format considers the board, product height and opening method; a cup considers its taper and seam. The pattern follows folds and joins, while labelling has a separate information area. Colour, fine graphics and paper behaviour should be assessed on a sample of the selected material.",
+    "resultTitle": "Different constructions, one packaging language.",
+    "result": "Developed a packaging collection: whole-cake and individual-dessert boxes, cups, bags, wrapping paper, seals and campaign materials. Shared typography, a cherry-and-cream palette and the semicircular motif connect the assortment; a separate product-information field accommodates new items. The sleeve layout and family diagram show how one device moves between flat artwork, three-dimensional objects and different scales.",
+    "heroAlt": "Hancı: cream boxes with cherry scalloped bands, a bread bag and an open croissant box",
+    "heroCaption": "Cream paper, a cherry tone and a soft scalloped edge connect the boxes and bag.",
+    "detailAlt": "Hancı campaign print, scalloped seals, a baklava box and wrapping paper",
+    "detailCaption": "A poster, seals, box and wrapping paper share a coherent packaging language.",
+    "skills": [
+      "Packaging systems",
+      "Typography and pattern",
+      "Printed communication"
+    ],
+    "role": "Art direction, packaging and print graphics",
+    "contribution": {
+      "title": "Connected the graphic gesture with packaging construction.",
+      "text": "Developed the typography, palette and repeated semicircular motif. Connected the cultural reference with packaging construction, distributing graphics and product information across formats from a cake box to a cup and label. Carried the same principle into posters and digital layouts."
+    },
+    "deliverables": [
+      {
+        "value": "Packaging",
+        "label": "Boxes, cups and bags",
+        "detail": "One identity for whole cakes, individual desserts, baked goods and takeaway coffee."
+      },
+      {
+        "value": "Pattern",
+        "label": "Wrapping and seals",
+        "detail": "A repeat pattern extends recognition to the inside of the package."
+      },
+      {
+        "value": "Typography",
+        "label": "Menus and campaign",
+        "detail": "An editorial hierarchy connects the product range with expressive communication."
+      }
+    ],
+    "capabilities": [
+      "Packaging systems",
+      "Editorial typography",
+      "Patterns",
+      "Materials and construction"
+    ],
+    "gallery": [
+      {
+        "src": "cake-box.webp",
+        "alt": "An open Hancı box holding a whole cake on a board, its separate branded lid, and a small carton in the same palette.",
+        "caption": "The whole-cake format: an open field on the lid, a semicircular border around the sides and the product on its board inside."
+      },
+      {
+        "src": "cups-family.webp",
+        "alt": "A Hancı ceramic cup and saucer, two takeaway cups, a carton and a napkin in the cherry-and-cream identity.",
+        "caption": "Ceramics, paper cups and a carton. One motif and two colour versions connect different materials and occasions."
+      },
+      {
+        "src": "format-family.en.svg",
+        "alt": "Hancı: a semicircular module, the rhythm of arcades, and its application to a cake box, coffee cup and individual dessert pack.",
+        "caption": "One module across different formats: scale and repeat count change, while the wordmark, colour and character of the edge remain consistent."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Maintain one identity across a cake box, a small dessert pack, a cup, a bag and a label.",
+      "decision": "Connected a semicircular motif with domes, arcades and the shape of pastry, adapting its scale to each construction.",
+      "evidence": "The packaging family, an open box with its product and the sleeve layout demonstrate one visual language across formats."
+    },
+    "engagement": "Project-based packaging collection"
+  }
+}

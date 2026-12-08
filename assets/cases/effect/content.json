@@ -1,0 +1,514 @@
+{
+  "brand": "Effect",
+  "location": "",
+  "year": "2022–2025",
+  "theme": {
+    "ink": "#111214",
+    "paper": "#FFFFFF",
+    "accent": "#4868CB",
+    "secondary": "#EAF0F5",
+    "colors": [
+      {
+        "hex": "#F36D3D",
+        "ru": "01 · Citrus",
+        "en": "01 · Citrus"
+      },
+      {
+        "hex": "#7658E8",
+        "ru": "02 · Berry",
+        "en": "02 · Berry"
+      },
+      {
+        "hex": "#8DB550",
+        "ru": "03 · Matcha",
+        "en": "03 · Matcha"
+      },
+      {
+        "hex": "#4868CB",
+        "ru": "04 · Cacao",
+        "en": "04 · Cacao"
+      },
+      {
+        "hex": "#EBA38E",
+        "ru": "05 · Peach",
+        "en": "05 · Peach"
+      },
+      {
+        "hex": "#54B9C9",
+        "ru": "06 · Mint",
+        "en": "06 · Mint"
+      }
+    ]
+  },
+  "sources": [],
+  "ru": {
+    "title": "Effect. Система для растущего ассортимента.",
+    "subtitle": "Бренд гелевых добавок: айдентика, упаковка и постоянное развитие ассортимента.",
+    "category": "Продуктовый бренд · Айдентика и упаковка",
+    "summary": "Гели в саше, коробки и наборы объединены постоянным номером, цветом и типографикой. Система сохраняет узнаваемость при появлении новых вкусов и форматов.",
+    "contextTitle": "От основания бренда до следующего этапа.",
+    "context": "Effect — бренд порционных гелей на растительной основе с разными добавками. С основания в 2022 году до продажи крупной фармацевтической компании в 2025 году я работал главным дизайнером: развивал визуальный язык бренда, упаковку и представление расширяющегося ассортимента.",
+    "briefTitle": "Ассортимент растёт. Система остаётся цельной.",
+    "brief": "Создать упаковочный язык для постоянной продуктовой линейки и её дальнейшего развития. Новая позиция должна отличаться на полке, оставаться частью Effect и встраиваться в уже существующие саше, коробки, наборы и цифровые материалы.",
+    "audience": "Человек, который выбирает продукт по вкусу и составу и затем ищет его повторно. Название, номер и ингредиент должны читаться быстро, а подробная информация — иметь своё место.",
+    "ideaTitle": "У каждого продукта — свой постоянный адрес.",
+    "idea": "Вкус получает короткое название, двузначный номер и собственный цвет. Общий знак — круг с разрывом и лёгким смещением половин — связывает линейку. Название и номер дублируют цветовой сигнал, поэтому различия сохраняются и в монохромной версии.",
+    "systemTitle": "Белая основа. Шесть направлений.",
+    "system": "Крупный гротеск, свободное поле и строгая ось набора создают устойчивую структуру. Бренд, вкус и состав занимают разные уровни иерархии. Цвет выделяет позицию; тонкие линии и служебные подписи организуют информацию. Графический модуль меняет масштаб, сохраняя характер на небольшом саше и крупной коробке.",
+    "applications": [
+      {
+        "title": "Саше",
+        "text": "На лицевой стороне — бренд, вкус, постоянный код и строка ингредиента. Оборот отведён для подробных сведений. Швы и зона открытия остаются самостоятельными техническими областями."
+      },
+      {
+        "title": "Коробки и наборы",
+        "text": "Коробка одного вкуса повторяет его код. У набора появляется собственное название и компактный указатель содержимого: отдельные продукты сохраняют свои номера и цвета."
+      },
+      {
+        "title": "Продуктовая коммуникация",
+        "text": "Карточка товара и анонс новой позиции используют ту же последовательность чтения. Меняется формат сообщения, а обозначение продукта остаётся узнаваемым."
+      }
+    ],
+    "productionTitle": "Управляемая система файлов и обновлений.",
+    "production": "Постоянные элементы отделены от переменных данных: вкуса, состава, формата, языка и версии. Это позволяет обновлять отдельную позицию без пересборки всей линейки. Производственный лист связывает плоскости упаковки, зоны маркировки и версию исходника.",
+    "resultTitle": "Бренд с запасом для развития.",
+    "result": "Кейс показывает общую систему шести позиций, её перенос на саше, масштабирование на групповую упаковку и принцип обновления файлов. Моя работа охватывала постоянное развитие бренда и ассортимента с 2022 по 2025 год. Покупатель бренда не раскрывается по условиям NDA.",
+    "heroAlt": "Белые саше и коробки Effect с крупной чёрной типографикой и цветными кругами с горизонтальным разрывом.",
+    "heroCaption": "Effect: общий упаковочный язык для отдельных вкусов, коробок и наборов. Предметная визуализация.",
+    "detailAlt": "Детали саше Effect: номер позиции, название вкуса, строка ингредиента и цветной графический модуль.",
+    "detailCaption": "Постоянный код и цвет сохраняются при смене формата. Предметная визуализация упаковочной системы.",
+    "skills": [
+      "Бренд-система",
+      "Упаковка",
+      "Ассортиментная архитектура",
+      "Типографика",
+      "Арт-дирекшен"
+    ],
+    "role": "Главный дизайнер · 2022–2025",
+    "engagement": "Постоянная роль · Развитие бренда и ассортимента",
+    "contribution": {
+      "title": "Развивал бренд как постоянно действующую систему.",
+      "text": "Отвечал за визуальный язык Effect и развитие упаковочной линейки. Связал идентификацию вкусов, типографику, графические модули и правила адаптации, чтобы новые продукты и коммуникационные материалы продолжали общий язык бренда."
+    },
+    "deliverables": [
+      {
+        "value": "01–06",
+        "label": "Ассортиментная система",
+        "detail": "Шесть показанных позиций с постоянным кодом, цветом и местом для ингредиента."
+      },
+      {
+        "value": "Упаковка",
+        "label": "От саше к коробке",
+        "detail": "Единая иерархия для индивидуального продукта и группового формата."
+      },
+      {
+        "value": "Развитие",
+        "label": "Новые продукты и наборы",
+        "detail": "Правила расширения линейки и сохранения узнаваемости."
+      },
+      {
+        "value": "Передача",
+        "label": "Структура исходников",
+        "detail": "Разделение постоянной графики, переменных данных и технических областей."
+      }
+    ],
+    "capabilities": [
+      "Бренд-дизайн",
+      "Арт-дирекшен",
+      "Упаковочные системы",
+      "Развитие ассортимента"
+    ],
+    "gallery": [
+      {
+        "src": "extension.svg",
+        "alt": "Три дополнительные позиции Effect — Cacao, Peach и Mint — и схема постоянных и переменных элементов упаковки.",
+        "caption": "Новые позиции сохраняют знак, сетку и порядок чтения. Отдельный маркер серии отличает ограниченный выпуск."
+      },
+      {
+        "src": "print-kit.svg",
+        "alt": "Effect: лицевая и боковая стороны коробки Berry и полочный носитель с тремя продуктовыми кодами.",
+        "caption": "Упаковка и точка продажи связаны одной иерархией. На боковой панели выделены сведения о продукте и переменные данные."
+      },
+      {
+        "src": "digital.svg",
+        "alt": "Квадратный пост Citrus и вертикальный анонс Matcha для Effect.",
+        "caption": "Квадрат 1:1 и вертикальный формат 9:16 сохраняют знак, код и продуктовый акцент."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Развивать постоянный ассортимент, сохраняя различимость продуктов и узнаваемость бренда.",
+      "decision": "Закрепить за каждой позицией код, цвет и порядок чтения; разделить постоянные элементы и переменные данные.",
+      "evidence": "Шесть упаковочных макетов, система форматов, схема расширения и структура производственных файлов."
+    },
+    "statusLabel": "Главный дизайнер с основания бренда",
+    "assortmentTitle": "Постоянное ядро. Понятные различия.",
+    "assortmentIntro": "В показанной архитектуре вкус служит первым ориентиром, ингредиент — вторым. У каждого продукта есть код, который сохраняется на упаковке, в наборе и в цифровом каталоге.",
+    "assortment": [
+      {
+        "id": "01",
+        "title": "CITRUS",
+        "ingredient": "Vitamin C",
+        "flavour": "Лимон и имбирь",
+        "color": "#F36D3D"
+      },
+      {
+        "id": "02",
+        "title": "BERRY",
+        "ingredient": "Magnesium",
+        "flavour": "Чёрная смородина",
+        "color": "#7658E8"
+      },
+      {
+        "id": "03",
+        "title": "MATCHA",
+        "ingredient": "L-theanine",
+        "flavour": "Матча и яблоко",
+        "color": "#8DB550"
+      },
+      {
+        "id": "04",
+        "title": "CACAO",
+        "ingredient": "Plant protein",
+        "flavour": "Какао и овёс",
+        "color": "#4868CB"
+      },
+      {
+        "id": "05",
+        "title": "PEACH",
+        "ingredient": "Fibre",
+        "flavour": "Персик и груша",
+        "color": "#EBA38E"
+      },
+      {
+        "id": "06",
+        "title": "MINT",
+        "ingredient": "Electrolytes",
+        "flavour": "Мята и лайм",
+        "color": "#54B9C9"
+      }
+    ],
+    "lifecycle": {
+      "title": "Три этапа. Одна ответственность за бренд.",
+      "text": "Моя роль включала развитие общей системы и её ежедневных применений по мере изменения продуктовой линейки.",
+      "stages": [
+        {
+          "phase": "2022",
+          "title": "Основание",
+          "text": "Работа главным дизайнером с основания Effect: визуальный язык, упаковка и принципы представления продукта."
+        },
+        {
+          "phase": "Развитие",
+          "title": "Расширение ассортимента",
+          "text": "Работа с постоянной линейкой, новыми позициями, форматами упаковки и сопутствующими материалами."
+        },
+        {
+          "phase": "2025",
+          "title": "Продажа бренда",
+          "text": "Завершение периода работы при продаже Effect крупной фармацевтической компании. Имя покупателя защищено NDA."
+        }
+      ]
+    },
+    "productionNotes": {
+      "title": "Как устроена работа с линейкой и производством",
+      "text": "Подробности структуры макетов, контроля изменений и передачи материалов.",
+      "items": [
+        {
+          "title": "Постоянное и переменное",
+          "text": "Логотип, модуль и основные интервалы закреплены в мастер-макете. Название вкуса, ингредиент, язык и объём содержимого заполняют отдельные поля. Новая позиция получает следующий свободный ID; существующие номера не переназначаются."
+        },
+        {
+          "title": "Линейка и ограниченный выпуск",
+          "text": "Постоянная позиция сохраняет свой код. Ограниченный выпуск обозначается дополнительным маркером и собственным названием, не меняя базовую иерархию. У смешанного набора свой идентификатор, а его содержимое перечисляется исходными кодами продуктов."
+        },
+        {
+          "title": "Типографика в реальном размере",
+          "text": "Бренд, вкус, ингредиент и служебная информация получают отдельные размеры и интервалы. Длинное название проверяется в мастер-макете до выпуска всей линейки. Мелкий текст проверяется на физическом образце в масштабе 1:1, без уменьшения ради свободного поля."
+        },
+        {
+          "title": "Конструкция и печать",
+          "text": "Развёртка поставщика определяет швы, зону открытия и безопасное поле. Цвет на плёнке и картоне оценивается по образцам: белая основа, укрывистость, тонкие линии и мелкая типографика требуют отдельной проверки. Контуры реза и сгиба хранятся отдельно от печатной графики."
+        },
+        {
+          "title": "Состав и обязательные сведения",
+          "text": "Показанные вкусы, ингредиенты и формат 25 g иллюстрируют информационную архитектуру макета. Рецептура, масса, дозировки, способ применения и обязательная маркировка переносятся в печатный файл из утверждённой спецификации. Медицинские эффекты в графической системе не заявляются."
+        },
+        {
+          "title": "Версии и согласование",
+          "text": "Идентификатор файла связывает бренд, SKU, носитель, язык и редакцию: EF-01-SACHET-EN-v01. Комментарии собираются по одному макету; после утверждения фиксируется версия для выпуска. Изменения состава, маркировки и графики учитываются отдельно, чтобы обновление одного поля не затронуло всю линейку."
+        }
+      ]
+    },
+    "mixPack": {
+      "label": "Смешанный набор",
+      "title": "Все вкусы. Один бокс.",
+      "intro": "Effect MIX собирает шесть вкусов в компактном непрозрачном боксе. На крышке — вся палитра линейки и постоянные коды 01–06; внутри — саше и двусторонний вкладыш. У набора собственная композиция, но каждый продукт сохраняет свою идентичность.",
+      "mockupAlt": "Effect MIX: закрытый белый пластиковый бокс с шестью цветными знаками, открытый бокс с саше Citrus, Berry, Matcha, Cacao, Peach и Mint и карточка вкусов.",
+      "mockupCaption": "Мокап Effect MIX: белый пластиковый корпус, печать на крышке и шесть вкусов в одной системе.",
+      "insertTitle": "Вкус на одной стороне. Календарь на другой.",
+      "insertText": "Вкладыш помогает разобраться в наборе: название, вкусовое сочетание, код и цвет собраны в одном списке. На обороте — календарь приёма для личных отметок: месяц заполняется вручную, а выбранный вкус записывается его кодом. Схема применения остаётся на индивидуальной упаковке.",
+      "insertAlt": "Две стороны вкладыша Effect MIX: список шести вкусов и пустой календарь для отметок с датами от 01 до 31.",
+      "insertCaption": "Двусторонний вкладыш: вкусовой указатель и заполняемый календарь. Макет не задаёт частоту или дозировку.",
+      "features": [
+        {
+          "title": "Формат для холодильника",
+          "text": "Низкий прямоугольный корпус с мягкими углами и съёмной крышкой удобно разместить на полке. Для концепции выбран непрозрачный белый полипропилен; для выпуска подбирается корпус с подтверждённой производителем пригодностью к такому хранению. Саше остаются в собственной упаковке, а режим хранения определяется маркировкой продукта."
+        },
+        {
+          "title": "Краска на поверхности",
+          "text": "Для наружной стороны крышки предложена трафаретная печать: чёрный и шесть смесевых цветов отдельными прогонами. Для выбранной системы красок PP предварительно активируют коронным или пламенным способом. После нанесения и полного отверждения на образце проверяют сцепление, устойчивость к истиранию и влажной уборке."
+        },
+        {
+          "title": "Вкладыш, который остаётся",
+          "text": "Плотная немелованная бумага сохраняет тактильность и позволяет делать записи. Цвет помогает ориентироваться, а номер дублирует его: вкус можно найти и отметить даже без цветной печати. Карточка свободно вынимается из бокса и хранится в сухом месте."
+        }
+      ],
+      "sourcesLabel": "Технические ориентиры",
+      "sourcesText": "Материал, подготовка поверхности и окончательный режим нанесения уточняются с производителем корпуса и печатником. Основа выбора технологии:",
+      "sources": [
+        {
+          "label": "Marabu — подготовка PP к печати",
+          "url": "https://www.marabu.com/printing-inks/service-support/knowledge-base/auxiliaries-for-solvent-based-screen-printing-inks"
+        },
+        {
+          "label": "Sistema — маркировка пригодности для холодильника",
+          "url": "https://www.sistemaplastics.com/faqs"
+        }
+      ]
+    }
+  },
+  "en": {
+    "title": "Effect. Built for a growing range.",
+    "subtitle": "A gel supplement brand: identity, packaging and ongoing range development.",
+    "category": "Product brand · Identity and packaging",
+    "summary": "Gel sachets, cartons and sets share a permanent number, colour and typographic structure. The system preserves recognition as new flavours and formats are added.",
+    "contextTitle": "From the brand’s foundation to its next chapter.",
+    "context": "Effect is a brand of plant-based gel sachets with different added ingredients. I was Head of Design from its foundation in 2022 until its acquisition by a major pharmaceutical company in 2025, developing the visual identity, packaging and presentation of an expanding product range.",
+    "briefTitle": "A growing range needs a coherent system.",
+    "brief": "Create a packaging language for the permanent range and its future development. Each new product needs to stand apart on the shelf, belong to Effect and fit the existing sachets, cartons, sets and digital materials.",
+    "audience": "People choosing a product by flavour and ingredients, then looking for it again. The name, number and ingredient need to be easy to identify, with detailed information in a dedicated area.",
+    "ideaTitle": "A permanent address for every product.",
+    "idea": "Each flavour receives a short name, a two-digit number and a dedicated colour. A shared symbol — a circle divided by a gap, with slightly offset halves — holds the range together. Names and numbers reinforce the colour signal, keeping products distinct in monochrome too.",
+    "systemTitle": "A white foundation. Six directions.",
+    "system": "A large grotesk typeface, open space and a consistent alignment axis form the structure. Brand, flavour and ingredients occupy different levels of hierarchy. Colour identifies the variant; fine rules and small labels organise information. The graphic module changes scale while retaining its character on a small sachet and a larger carton.",
+    "applications": [
+      {
+        "title": "Sachets",
+        "text": "The front carries the brand, flavour, permanent code and ingredient line. Detailed information sits on the reverse. Seals and the opening area remain separate technical zones."
+      },
+      {
+        "title": "Cartons and sets",
+        "text": "A single-flavour carton repeats its product code. A set has its own name and a compact contents guide: individual products retain their original numbers and colours."
+      },
+      {
+        "title": "Product communication",
+        "text": "Product cards and new-product announcements follow the same reading order. The message changes format while the product identifier stays familiar."
+      }
+    ],
+    "productionTitle": "A controlled system of files and updates.",
+    "production": "Permanent elements are separated from variable information: flavour, ingredients, format, language and revision. Individual products can be updated without rebuilding the entire range. A production sheet connects packaging panels, labelling areas and source-file versions.",
+    "resultTitle": "A brand with room to develop.",
+    "result": "The case presents a shared system for six product layouts, its application to sachets, its extension to multipack formats and an approach to file updates. My role covered the ongoing development of the brand and range from 2022 to 2025. The buyer’s identity is confidential under NDA.",
+    "heroAlt": "White Effect sachets and cartons with large black typography and coloured circles divided by a horizontal gap.",
+    "heroCaption": "Effect: a shared packaging language for individual flavours, cartons and sets. Product visualisation.",
+    "detailAlt": "Effect sachet details: a product number, flavour name, ingredient line and coloured graphic module.",
+    "detailCaption": "Permanent codes and colours carry across formats. Product visualisation of the packaging system.",
+    "skills": [
+      "Brand systems",
+      "Packaging",
+      "Range architecture",
+      "Typography",
+      "Art direction"
+    ],
+    "role": "Head of Design · 2022–2025",
+    "engagement": "Permanent role · Brand and range development",
+    "contribution": {
+      "title": "Developed the brand as an ongoing system.",
+      "text": "I was responsible for Effect’s visual language and the development of its packaging range. I connected flavour identification, typography, graphic modules and adaptation rules so that new products and communication materials continued a shared brand language."
+    },
+    "deliverables": [
+      {
+        "value": "01–06",
+        "label": "Range system",
+        "detail": "Six product layouts with permanent codes, colours and dedicated ingredient fields."
+      },
+      {
+        "value": "Packaging",
+        "label": "From sachet to carton",
+        "detail": "A shared hierarchy for individual products and grouped formats."
+      },
+      {
+        "value": "Development",
+        "label": "New products and sets",
+        "detail": "Rules for extending the range while retaining recognition."
+      },
+      {
+        "value": "Handover",
+        "label": "Source-file structure",
+        "detail": "Permanent artwork, variable data and technical areas kept separate."
+      }
+    ],
+    "capabilities": [
+      "Brand design",
+      "Art direction",
+      "Packaging systems",
+      "Range development"
+    ],
+    "gallery": [
+      {
+        "src": "extension.en.svg",
+        "alt": "Three additional Effect products — Cacao, Peach and Mint — with a diagram of permanent and variable packaging elements.",
+        "caption": "New products retain the symbol, grid and reading order. A separate edition marker distinguishes a limited release."
+      },
+      {
+        "src": "print-kit.en.svg",
+        "alt": "Effect: the front and side panels of a Berry carton and a shelf display showing three product codes.",
+        "caption": "Packaging and retail communication share one hierarchy. The side panel separates product information and variable data."
+      },
+      {
+        "src": "digital.en.svg",
+        "alt": "A square Citrus post and a vertical Matcha announcement for Effect.",
+        "caption": "Square 1:1 and vertical 9:16 formats retain the symbol, code and product focus."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Develop a permanent range while keeping products distinct and the brand recognisable.",
+      "decision": "Give each product a code, colour and reading order; separate permanent elements from variable data.",
+      "evidence": "Six packaging layouts, a format system, an expansion diagram and production-file structure."
+    },
+    "statusLabel": "Head of Design from the brand’s foundation",
+    "assortmentTitle": "A permanent core. Clear distinctions.",
+    "assortmentIntro": "In the range architecture shown here, flavour is the first point of reference and ingredient is the second. Every product has a code that remains consistent on packaging, in sets and in the digital catalogue.",
+    "assortment": [
+      {
+        "id": "01",
+        "title": "CITRUS",
+        "ingredient": "Vitamin C",
+        "flavour": "Lemon and ginger",
+        "color": "#F36D3D"
+      },
+      {
+        "id": "02",
+        "title": "BERRY",
+        "ingredient": "Magnesium",
+        "flavour": "Blackcurrant",
+        "color": "#7658E8"
+      },
+      {
+        "id": "03",
+        "title": "MATCHA",
+        "ingredient": "L-theanine",
+        "flavour": "Matcha and apple",
+        "color": "#8DB550"
+      },
+      {
+        "id": "04",
+        "title": "CACAO",
+        "ingredient": "Plant protein",
+        "flavour": "Cacao and oat",
+        "color": "#4868CB"
+      },
+      {
+        "id": "05",
+        "title": "PEACH",
+        "ingredient": "Fibre",
+        "flavour": "Peach and pear",
+        "color": "#EBA38E"
+      },
+      {
+        "id": "06",
+        "title": "MINT",
+        "ingredient": "Electrolytes",
+        "flavour": "Mint and lime",
+        "color": "#54B9C9"
+      }
+    ],
+    "lifecycle": {
+      "title": "Three stages. One responsibility for the brand.",
+      "text": "My role covered the development of the shared system and its everyday applications as the product range evolved.",
+      "stages": [
+        {
+          "phase": "2022",
+          "title": "Foundation",
+          "text": "Head of Design from Effect’s foundation: visual identity, packaging and principles for product presentation."
+        },
+        {
+          "phase": "Development",
+          "title": "Range expansion",
+          "text": "Ongoing work on the permanent range, new products, packaging formats and supporting materials."
+        },
+        {
+          "phase": "2025",
+          "title": "Acquisition",
+          "text": "The end of my tenure when Effect was acquired by a major pharmaceutical company. The buyer’s name is protected by NDA."
+        }
+      ]
+    },
+    "productionNotes": {
+      "title": "Range management and production details",
+      "text": "How artwork, change control and material handover are structured.",
+      "items": [
+        {
+          "title": "Permanent and variable elements",
+          "text": "The wordmark, graphic module and principal spacing are fixed in the master artwork. Flavour, ingredient, language and net contents occupy separate fields. A new product receives the next available ID; existing numbers are never reassigned."
+        },
+        {
+          "title": "Permanent range and limited releases",
+          "text": "A core product retains its code. A limited release receives an additional marker and its own name without changing the underlying hierarchy. A mixed set has its own identifier, with contents listed using the original product codes."
+        },
+        {
+          "title": "Typography at actual size",
+          "text": "Brand, flavour, ingredient and supporting information use distinct sizes and spacing. Long names are checked in the master artwork before adaptation across the range. Small text is checked on a physical sample at 1:1, rather than reduced to create more empty space."
+        },
+        {
+          "title": "Structure and print",
+          "text": "The supplier’s dieline defines seals, the opening area and safe zones. Colour on film and board is evaluated using samples: the white base, opacity, fine rules and small type need their own checks. Cutting and folding guides remain separate from print artwork."
+        },
+        {
+          "title": "Ingredients and mandatory information",
+          "text": "The flavours, ingredients and 25 g format shown here illustrate the artwork’s information architecture. Formulation, net weight, dosage, directions and mandatory labelling enter the print file from an approved specification. The graphic system makes no medical efficacy claims."
+        },
+        {
+          "title": "Versions and approval",
+          "text": "File identifiers connect brand, SKU, application, language and revision: EF-01-SACHET-EN-v01. Comments are collected against a single artwork file; approval locks the release version. Ingredient, labelling and graphic changes are tracked separately so an update to one field does not disturb the entire range."
+        }
+      ]
+    },
+    "mixPack": {
+      "label": "Mixed-flavour set",
+      "title": "Every flavour. One box.",
+      "intro": "Effect MIX brings all six flavours into a compact opaque box. The lid presents the full range palette and permanent 01–06 codes; inside are the sachets and a two-sided insert. The set has its own composition while each product retains its identity.",
+      "mockupAlt": "Effect MIX: a closed white plastic box with six coloured symbols, an open box with Citrus, Berry, Matcha, Cacao, Peach and Mint sachets, and a flavour card.",
+      "mockupCaption": "Effect MIX mockup: an opaque white plastic body, a printed lid and six flavours in one system.",
+      "insertTitle": "Flavours on one side. A calendar on the other.",
+      "insertText": "The insert makes the set easy to navigate: name, flavour combination, code and colour share one list. The reverse carries a calendar for personal intake records. The month is filled in by hand and each chosen flavour is recorded by its code. Directions for use remain on the individual product packaging.",
+      "insertAlt": "Both sides of the Effect MIX insert: a six-flavour guide and a blank calendar with dates 01 to 31 for personal records.",
+      "insertCaption": "Two-sided insert: a flavour guide and a fillable calendar. The artwork does not prescribe frequency or dosage.",
+      "features": [
+        {
+          "title": "Designed for the fridge shelf",
+          "text": "A low rectangular body with soft corners and a removable lid fits neatly on a shelf. Opaque white polypropylene is proposed for the concept; production requires a body whose manufacturer confirms suitability for this storage setting. Sachets remain individually sealed and the product label determines storage conditions."
+        },
+        {
+          "title": "Ink on the surface",
+          "text": "Screen printing is proposed for the outside of the lid: black and six spot colours in separate passes. For the selected ink system, the PP surface is first corona- or flame-treated. After printing and full curing, a sample is checked for adhesion, abrasion resistance and resistance to damp wiping."
+        },
+        {
+          "title": "An insert to keep",
+          "text": "Substantial uncoated paper adds tactility and accepts handwritten notes. Numbers duplicate the colour cue, so a flavour can still be found and recorded in monochrome. The card lifts out of the box and is kept in a dry place."
+        }
+      ],
+      "sourcesLabel": "Technical references",
+      "sourcesText": "The material grade, surface preparation and final printing process are specified with the container manufacturer and printer. The technical basis:",
+      "sources": [
+        {
+          "label": "Marabu — preparing PP for printing",
+          "url": "https://www.marabu.com/printing-inks/service-support/knowledge-base/auxiliaries-for-solvent-based-screen-printing-inks"
+        },
+        {
+          "label": "Sistema — fridge suitability markings",
+          "url": "https://www.sistemaplastics.com/faqs"
+        }
+      ]
+    }
+  }
+}

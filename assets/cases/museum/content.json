@@ -1,0 +1,201 @@
+{
+  "brand": "Museum Hotel",
+  "location": "Uçhisar, Cappadocia, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#252323",
+    "paper": "#EEE5D2",
+    "accent": "#4D2028",
+    "secondary": "#9A825A",
+    "colors": [
+      {
+        "hex": "#4D2028",
+        "ru": "Винный",
+        "en": "Deep wine"
+      },
+      {
+        "hex": "#EEE5D2",
+        "ru": "Тёплый белый",
+        "en": "Warm ivory"
+      },
+      {
+        "hex": "#252323",
+        "ru": "Угольный",
+        "en": "Charcoal"
+      },
+      {
+        "hex": "#9A825A",
+        "ru": "Старая латунь",
+        "en": "Aged brass"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.museumhotel.com.tr/en/museum-hotel/museum-concept",
+      "label": "Museum Hotel · Museum concept",
+      "ru": "История, архитектура, музейная коллекция и исходная фотография гостиной.",
+      "en": "History, architecture, the collection and the original lounge photograph."
+    },
+    {
+      "url": "https://www.museumhotel.com.tr/application/files/5416/9046/8323/34.jpg",
+      "label": "Museum Hotel · Official lounge photograph",
+      "ru": "Официальная фотография, использованная как основа визуализации размещения графики.",
+      "en": "Official photograph used as the basis for the graphic placement visualisation."
+    }
+  ],
+  "ru": {
+    "title": "Museum Hotel. Искусство оставаться.",
+    "subtitle": "Редакционная айдентика для гостеприимства с культурным содержанием.",
+    "category": "Гостеприимство · Арт-дирекшен · Гостевые материалы",
+    "summary": "Коллекция, архитектура и ритм проживания — в графической системе для исторического отеля в Каппадокии.",
+    "contextTitle": "Место с собственной коллекцией.",
+    "context": "Museum Hotel находится в Учхисаре, Каппадокия, и работает с 2003 года. Его официальный сайт описывает восстановленные пещеры, каменные дома и исторические предметы, зарегистрированные в музее Невшехира. Предметы коллекции представлены в номерах и общих пространствах. Эта связь архитектуры, вещей и повседневной жизни стала отправной точкой визуальной системы.",
+    "briefTitle": "Дать каждому контакту редакционную точность.",
+    "brief": "Собрать гостевую папку, переписку, меню, приглашение и небольшую навигацию в один узнаваемый язык. Графика должна помогать ориентироваться и замечать детали, сохраняя самостоятельную ценность исторического интерьера. Для международного гостя важны спокойный тон, ясная иерархия и одинаковое внимание к турецкому и английскому тексту.",
+    "audience": "Образ гостя: путешественник, выбирающий камерный культурный опыт, локальную гастрономию и выразительную архитектуру. Его объединяют с другими гостями любопытство и внимание к качеству, а не определённая профессия или возраст.",
+    "ideaTitle": "The art of staying.",
+    "idea": "Проживание раскрывается как последовательность небольших открытий. Гостевая папка напоминает личный архив путешествия, приглашение — карточку частного просмотра, меню — страницу тщательно составленного издания. Тонкая гравированная линия отсылает к рельефу Каппадокии, а насыщенный винный цвет продолжает материальность дерева, тканей и старого металла.",
+    "systemTitle": "Наследие через композицию и материал.",
+    "system": "Сдержанные прописные задают подпись бренда; выразительная антиква — заголовок; нейтральный гротеск — служебные сведения. У двух языков фиксированы порядок, интервалы и роли. Горизонтальная гравюра меняет масштаб от обложки до приглашения, не вытесняя содержание. Винный, тёплый белый и угольный формируют основу; приглушённый металлический акцент применяется точечно.",
+    "applications": [
+      {
+        "title": "Прибытие и номер",
+        "text": "Льняная папка, приветственное письмо, гостевой буклет и прямоугольная бирка ключа собирают первое знакомство. Текст и номера остаются главным ориентиром на малых форматах."
+      },
+      {
+        "title": "Частный ужин",
+        "text": "Меню Özel sofra / Private dining и карточка A private table развивают ту же иерархию в более камерном масштабе. Сменный вкладыш позволяет обновлять содержание без замены всей папки."
+      },
+      {
+        "title": "Пространство и коллекция",
+        "text": "Небольшой настольный носитель и компактные таблички поддерживают маршрут гостя. Масштаб проверяется через размещение графики на официальной фотографии существующей гостиной."
+      }
+    ],
+    "productionTitle": "Спецификация начинается с ежедневного сценария.",
+    "production": "Для папки — переплётный картон с тканевым покрытием; бумагу сменных вкладышей следует выбрать после проверки читаемости и стойкости. Для тиснения потребуется отдельный производственный слой; мелкие линии гравюры требуют пробы на конкретной бумаге. До выпуска необходимо согласовать конструкцию, вылеты и безопасные поля, проверить турецкие знаки, цвет и образец. Оттенки и фактуры на экране задают направление выбора материала.",
+    "resultTitle": "Единая система для разных моментов проживания.",
+    "result": "Разработаны визуальное направление, двуязычная типографическая иерархия и три группы носителей: гостевые, ресторанные и пространственные. Три предметные и интерьерные сцены показывают масштаб и характер системы; два точных графических листа раскрывают композицию и набор. Решение связывает образ гостя, культурный контекст и повседневные действия с конкретными правилами оформления.",
+    "heroAlt": "Винная льняная папка Museum Hotel, письмо The art of staying, буклет с гравированным рельефом Каппадокии, приглашение и латунная бирка ключа.",
+    "heroCaption": "Гостевая папка, письмо, буклет и приглашение. Винная ткань, тёплая бумага, тонкая гравированная линия.",
+    "detailAlt": "Графические носители Museum Hotel на столах исторической гостиной: настольная карточка, винная папка и приглашение.",
+    "detailCaption": "Визуализация размещения графики в существующей гостиной. Исходная фотография интерьера: Museum Hotel, официальный сайт.",
+    "skills": [
+      "Бренд-стратегия",
+      "Редакционная типографика",
+      "Гостевой опыт"
+    ],
+    "role": "Исследование контекста, позиционирование, арт-дирекшен, графическая система и дизайн носителей",
+    "contribution": {
+      "title": "Моя роль",
+      "text": "Связал культурный контекст с образом гостя, сформулировал направление, разработал палитру и типографическую систему. Собрал гостевые и ресторанные материалы, точные графические листы и визуализации размещения; описал требования к материалам и проверке образцов."
+    },
+    "deliverables": [
+      {
+        "value": "3",
+        "label": "Группы носителей",
+        "detail": "Гостевые материалы, ресторанная графика, графика в пространстве."
+      },
+      {
+        "value": "TR / EN",
+        "label": "Двуязычный набор",
+        "detail": "Единая иерархия турецкого и английского текста на меню и гостевых носителях."
+      },
+      {
+        "value": "5",
+        "label": "Визуальных листов",
+        "detail": "Три предметные и интерьерные сцены и два графических листа системы."
+      }
+    ],
+    "capabilities": [
+      "Арт-дирекшен и позиционирование",
+      "Типографика и двуязычная иерархия",
+      "Печатные материалы и конструкция носителей",
+      "Графика для гостевых пространств"
+    ],
+    "gallery": [
+      {
+        "src": "extra.webp",
+        "alt": "Двуязычное меню Özel sofra / Private dining, винная льняная папка и приглашение A private table на деревянном столе.",
+        "caption": "Частный ужин: сменное меню и персональное приглашение в общей редакционной системе."
+      }
+    ]
+  },
+  "en": {
+    "title": "Museum Hotel. The art of staying.",
+    "subtitle": "An editorial identity for culturally rich hospitality.",
+    "category": "Hospitality · Art direction · Guest materials",
+    "summary": "Collection, architecture and the rhythm of a stay, translated into a graphic system for a heritage hotel in Cappadocia.",
+    "contextTitle": "A place with its own collection.",
+    "context": "Museum Hotel is located in Uçhisar, Cappadocia, and has operated since 2003. Its official website describes restored caves, stone houses and historical objects registered with Nevşehir Museum. Collection pieces appear in guest rooms and shared spaces. This connection between architecture, objects and everyday life became the starting point for the visual system.",
+    "briefTitle": "Bring editorial precision to every encounter.",
+    "brief": "Connect the guest folio, correspondence, dining menu, invitation and compact wayfinding through one recognisable language. Graphics should help guests find their way and notice details while respecting the historic interior. A calm voice, clear hierarchy and equal attention to Turkish and English support an international guest experience.",
+    "audience": "Guest hypothesis: a traveller seeking an intimate cultural experience, local gastronomy and distinctive architecture. Curiosity and attention to quality unite this audience more meaningfully than one profession or age bracket.",
+    "ideaTitle": "The art of staying.",
+    "idea": "A stay unfolds as a sequence of small discoveries. The folio becomes a personal travel archive, the invitation suggests a private viewing and the menu reads like a carefully edited publication. Fine engraved lines reference the Cappadocian landscape. A deep wine colour resonates with wood, textiles and aged metal.",
+    "systemTitle": "Heritage through composition and material.",
+    "system": "Restrained capitals create the brand signature; an expressive serif carries the headline; a neutral sans serif handles practical information. Both languages follow consistent order, spacing and roles. A horizontal engraving changes scale from cover to invitation without displacing content. Wine, warm ivory and charcoal form the core palette, with a muted metallic accent used sparingly.",
+    "applications": [
+      {
+        "title": "Arrival and the room",
+        "text": "A linen folio, welcome letter, guest booklet and rectangular key tag shape the first encounter. Text and room numbers remain the clearest point of reference at smaller sizes."
+      },
+      {
+        "title": "Private dining",
+        "text": "An Özel sofra / Private dining menu and A private table invitation extend the same hierarchy at a more intimate scale. A replaceable insert allows content updates without replacing the entire folder."
+      },
+      {
+        "title": "Space and the collection",
+        "text": "A small tabletop display and compact directional signs support the guest journey. Scale is explored by placing the graphics within an official photograph of the existing lounge."
+      }
+    ],
+    "productionTitle": "Specify for everyday use.",
+    "production": "The folio calls for cloth-covered board; insert stock should be selected after legibility and handling checks. Foil artwork will require a separate production layer, and fine engraved lines need a proof on the chosen paper. Construction, bleed, safe areas, Turkish glyphs, colour and samples need agreement before release. Screen colours and textures establish the material direction.",
+    "resultTitle": "A connected system across the stay.",
+    "result": "The work establishes a visual direction, bilingual typographic hierarchy and three application families: guest materials, dining and spatial graphics. Three still-life and interior scenes explore their scale and character; two precise artwork sheets reveal composition and typesetting. The system connects a guest profile and cultural context to everyday actions through specific design rules.",
+    "heroAlt": "Museum Hotel wine-coloured linen folio, The art of staying welcome letter, engraved Cappadocian landscape booklet, private-view invitation and brass key tag.",
+    "heroCaption": "Guest folio, welcome letter, booklet and invitation. Wine-coloured cloth, warm paper and fine engraved lines.",
+    "detailAlt": "Museum Hotel graphic applications on tables in the historic lounge: a tabletop card, wine-coloured folio and invitation.",
+    "detailCaption": "Design visualisation within the existing lounge. Original interior photograph: Museum Hotel, official website.",
+    "skills": [
+      "Brand strategy",
+      "Editorial typography",
+      "Guest experience"
+    ],
+    "role": "Context research, positioning, art direction, graphic system and application design",
+    "contribution": {
+      "title": "My role",
+      "text": "Connected the cultural context with a guest profile, established the direction and developed the palette and typographic system. Designed guest and dining materials, precise artwork sheets and placement visualisations, and outlined material and sample-review requirements."
+    },
+    "deliverables": [
+      {
+        "value": "3",
+        "label": "Application families",
+        "detail": "Guest materials, dining graphics and spatial applications."
+      },
+      {
+        "value": "TR / EN",
+        "label": "Bilingual typesetting",
+        "detail": "A consistent Turkish and English hierarchy across menus and guest materials."
+      },
+      {
+        "value": "5",
+        "label": "Visual studies",
+        "detail": "Three still-life and interior scenes plus two graphic-system sheets."
+      }
+    ],
+    "capabilities": [
+      "Art direction and positioning",
+      "Typography and bilingual hierarchy",
+      "Print materials and application construction",
+      "Graphics for guest spaces"
+    ],
+    "gallery": [
+      {
+        "src": "extra.webp",
+        "alt": "Bilingual Özel sofra / Private dining menu, wine linen folder and A private table invitation on a wooden dining table.",
+        "caption": "Private dining: a replaceable menu and personal invitation within one editorial system."
+      }
+    ]
+  }
+}

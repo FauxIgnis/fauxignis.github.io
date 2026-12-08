@@ -1,0 +1,11 @@
+/* The journal stays within the ABC system; its spreads supply the variation. */
+#abc-journal{background:#fff;color:#0e0e0e}
+#abc-journal h2,#abc-journal h3{letter-spacing:-.02em;font-weight:400}
+#abc-journal .abc-journal-introduction .abc-journal-pilot{font-size:14px;line-height:1.55;color:#666;margin-top:22px;padding-top:18px;border-top:1px solid #ddd}
+#abc-journal .abc-journal-facts dt{letter-spacing:0;font-variant-numeric:tabular-nums;font-weight:400}
+#abc-journal .abc-journal-facts dd{max-width:145px}
+#abc-journal .abc-journal-spread .study-image-button{background:#fff}
+#abc-journal .abc-journal-tabs button{font-weight:400;letter-spacing:0}
+#abc-journal .abc-disclosure-body p+p{margin-top:16px}
+#abc-journal .abc-journal-panel figcaption{max-width:930px}
+@media(max-width:540px){#abc-journal .abc-journal-download{max-width:100%;height:auto;white-space:normal;line-height:1.45;text-align:center}#abc-journal .abc-journal-introduction .abc-journal-pilot{font-size:13px}}

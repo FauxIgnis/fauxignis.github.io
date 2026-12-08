@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "systemAlt": "Salad Society: выразительная антиква, исторический знак и шесть цельных силуэтов — томат, баклажан, морковь, артишок, огурец и яйцо — на белом фоне.",
+    "systemCaption": "Шесть ингредиентов, одна серия. Крупная антиква, зрелые природные цвета и белое поле делают местный продукт главным героем.",
+    "applicationAlt": "Печатные материалы Salad Society на белой основе: двуязычное меню, карточка томата с полями происхождения и обечайка для боула.",
+    "applicationCaption": "Общая типографика связывает меню, паспорт ингредиента и упаковку. Данные производителя, места и урожая получают отдельные поля.",
+    "card": "Местный продукт в центре внимания: серия из шести ингредиентов, выразительная типографика и паспорт происхождения."
+  },
+  "en": {
+    "systemAlt": "Salad Society: expressive serif typography, the historic mark and six solid silhouettes — tomato, aubergine, carrot, artichoke, cucumber and egg — on white.",
+    "systemCaption": "Six ingredients, one series. Large serif type, mature natural colours and white space make local produce the main subject.",
+    "applicationAlt": "Salad Society printed materials on white: a bilingual menu, a tomato card with origin fields and a bowl sleeve.",
+    "applicationCaption": "Shared typography connects the menu, ingredient passport and packaging. Producer, origin and harvest details have dedicated fields.",
+    "card": "Local produce takes centre stage through a six-ingredient series, expressive typography and an ingredient-origin passport."
+  }
+}

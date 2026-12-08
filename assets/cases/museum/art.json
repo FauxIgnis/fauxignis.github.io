@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "systemAlt": "Редакционная система Museum Hotel: винная обложка, приветственное письмо и карточка частного просмотра с гравированным рельефом.",
+    "systemCaption": "Типографическая подпись, палитра и гравированная линия на гостевых материалах.",
+    "applicationAlt": "Точный графический лист: двуязычное меню Museum Hotel, навигационные таблички и карточка гостя.",
+    "applicationCaption": "Двуязычное меню и компактная навигация: общий ритм набора при разном масштабе носителей.",
+    "card": "Культурное гостеприимство в редакционной системе."
+  },
+  "en": {
+    "systemAlt": "Museum Hotel editorial system: wine-coloured cover, welcome letter and private-view card with an engraved landscape.",
+    "systemCaption": "Typographic signature, colour palette and engraved line across guest materials.",
+    "applicationAlt": "Precise artwork sheet: Museum Hotel bilingual menu, directional signs and a guest card.",
+    "applicationCaption": "Bilingual dining menu and compact wayfinding, sharing a typographic rhythm at different scales.",
+    "card": "Cultural hospitality through an editorial system."
+  }
+}

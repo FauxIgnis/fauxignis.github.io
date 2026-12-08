@@ -1,0 +1,14 @@
+{
+  "ru": {
+    "systemAlt": "Плакат, графический конверт и программа SÜRE.",
+    "systemCaption": "Крупное название и спокойные интервалы образуют два уровня чтения.",
+    "applicationAlt": "Архивный конверт SÜRE, приглашение, билет и карточка зала.",
+    "applicationCaption": "Большая форма, малые печатные форматы и информационная иерархия."
+  },
+  "en": {
+    "systemAlt": "SÜRE poster, graphic sleeve and programme.",
+    "systemCaption": "A large name and quiet intervals establish two reading levels.",
+    "applicationAlt": "SÜRE archive sleeve, invitation, ticket and room card.",
+    "applicationCaption": "A large form, small printed formats and a consistent information hierarchy."
+  }
+}

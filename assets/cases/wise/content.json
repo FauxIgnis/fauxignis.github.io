@@ -1,0 +1,257 @@
+{
+  "brand": "WISE Holding",
+  "location": "Türkiye",
+  "year": "",
+  "theme": {
+    "ink": "#111214",
+    "paper": "#FFFFFF",
+    "accent": "#10C9EB",
+    "secondary": "#A987F4",
+    "colors": [
+      {
+        "hex": "#FFFFFF",
+        "ru": "Белая основа",
+        "en": "White foundation"
+      },
+      {
+        "hex": "#111214",
+        "ru": "Типографика",
+        "en": "Typography"
+      },
+      {
+        "hex": "#D7EF3D",
+        "ru": "Pre-seed · Лайм",
+        "en": "Pre-seed · Lime"
+      },
+      {
+        "hex": "#A987F4",
+        "ru": "AI Startups · Лиловый",
+        "en": "AI Startups · Lilac"
+      },
+      {
+        "hex": "#10C9EB",
+        "ru": "Biotech · Циан",
+        "en": "Biotech · Cyan"
+      }
+    ]
+  },
+  "sources": [],
+  "ru": {
+    "title": "WISE Holding. Материалы для первого разговора.",
+    "subtitle": "Печатная система для фонда посевных инвестиций: университетские брошюры, редакционные развороты, рабочая карточка, визитки и бейджи представителей.",
+    "statusLabel": "",
+    "category": "Редакционный дизайн · Типографика · Печать",
+    "summary": "Три выпуска для университетских встреч: Pre-seed, AI Startups и Biotech. Рабочая карточка, визитка и бейдж продолжают систему в личном общении.",
+    "contextTitle": "Первый контакт происходит в университете.",
+    "context": "WISE Holding работает со студенческими стартапами через турецкие университеты. Представители фонда приходят на встречи с печатными материалами. Моя задача — оформить этот контакт: представить фонд, обозначить темы разговора и дать команде полезный материал для дальнейшей подготовки.",
+    "briefTitle": "Объяснить фонд и подготовить разговор.",
+    "brief": "Совместить доверие к инвестиционному партнёру с современным языком науки и технологий. Материалы должны быстро раскрывать основную информацию и оставаться полезными после встречи — как небольшие издания с понятной структурой и местом для работы над проектом. Визитка и бейдж продолжают этот контакт: помогают найти представителя фонда на мероприятии и сохранить способ связи после него.",
+    "audience": "Студенческие команды и исследователи, которые готовятся обсуждать идею, первые подтверждения и следующий этап проекта с представителем фонда.",
+    "ideaTitle": "Материал для чтения и работы.",
+    "idea": "Комплект разделён по задаче читателя: понять подход к раннему проекту, выбрать тему и подготовиться к разговору. Вводный выпуск Pre-seed задаёт общую структуру, AI Startups и Biotech развивают тематическую серию, карточка помогает собрать вопросы и исходные данные.",
+    "systemTitle": "Единая редакционная структура для трёх тем.",
+    "system": "Белая основа, чёрный гротеск и строгая сетка объединяют серию. Мягкое цветовое поле обозначает тему: лайм для Pre-seed, лиловый для AI Startups, циан для Biotech. Белый титульный блок сохраняет читаемость внутри цветной композиции. Внутренние страницы строятся на заголовках, коротких текстовых блоках и отдельных полях для рабочих вопросов.",
+    "applications": [
+      {
+        "title": "Вводный выпуск Pre-seed",
+        "text": "Знакомство с фондом и структура первого разговора: проблема, аудитория, наблюдения и открытые вопросы. Формат A5 позволяет передать брошюру на встрече и вернуться к ней позже."
+      },
+      {
+        "title": "Тематическая серия",
+        "text": "AI Startups раскрывает логику продукта через входные данные, действие и результат. Biotech связывает исследовательский вопрос, наблюдения и контекст. Разная композиция разворотов строится на общих полях, колонках и типографической иерархии."
+      },
+      {
+        "title": "Карточка подготовки встречи",
+        "text": "Поля для идеи, имеющихся подтверждений и следующего вопроса. Карточка продолжает логику разворота и оставляет пространство для коротких записей."
+      },
+      {
+        "title": "Визитки и бейджи представителей",
+        "text": "Визитка 85 × 55 мм переносит цветовой модуль на компактный формат и оставляет оборот для контакта. Бейдж 90 × 130 мм выделяет роль инвестиционной команды, сохраняет белое поле имени и показывает три темы на обороте."
+      }
+    ],
+    "productionTitle": "Сетка учитывает формат и способ чтения.",
+    "production": "В показанном макете A5 используется шестиколонная сетка с полями 14 мм и интервалами 4 мм. Предложенная конструкция брошюры — 16 страниц. Бумага, скрепление, вылеты и финальные припуски уточняются при подготовке к выбранному производству. Для визитки и бейджа заложены самостоятельные поля: под контактные данные и имя, а также под крепление бейджа. Светлые участки для записи остаются без декоративной графики.",
+    "resultTitle": "Комплект для университетских встреч.",
+    "result": "Разработал редакционную систему, типографику и печатные носители для WISE Holding. В кейсе показаны тематические обложки, три редакционных разворота, карточка подготовки встречи, визитки, бейджи и конструктивная логика брошюры. Общая структура связывает знакомство с фондом, личный контакт и подготовку следующего разговора.",
+    "heroAlt": "Печатная серия WISE Holding: белые брошюры с чёрной типографикой и мягкими цветовыми полями лайма, лилового и циана.",
+    "heroCaption": "WISE Holding: тематическая серия Pre-seed, AI Startups и Biotech.",
+    "detailAlt": "Внутренние страницы брошюры WISE Holding и рабочая карточка подготовки встречи.",
+    "detailCaption": "Редакционный разворот и карточка соединены общим порядком вопросов.",
+    "skills": [
+      "Редакционный дизайн",
+      "Типографическая иерархия",
+      "Многостраничная вёрстка",
+      "Печатная система"
+    ],
+    "role": "Редакционный дизайн, типографика и печатная система",
+    "contribution": {
+      "title": "Перевёл визуальное направление в редакционную систему.",
+      "text": "Разработал композицию обложек, сетку внутренних страниц и иерархию текста. Связал вводную брошюру, тематические выпуски и рабочую карточку повторяемыми правилами: от положения названия до полей для записей. Адаптировал систему к визитке и бейджу, сохранив иерархию при смене масштаба и сценария использования."
+    },
+    "deliverables": [
+      {
+        "value": "A5",
+        "label": "Вводная брошюра",
+        "detail": "Обложка, редакционная сетка и последовательность разделов."
+      },
+      {
+        "value": "Серия",
+        "label": "Три тематических направления",
+        "detail": "Pre-seed, AI Startups и Biotech в общей системе обложек."
+      },
+      {
+        "value": "Контакт",
+        "label": "Карточка, визитка и бейдж",
+        "detail": "Подготовка разговора, узнаваемая роль и контакт после встречи."
+      }
+    ],
+    "capabilities": [
+      "Редакционные системы",
+      "Типографика",
+      "Печатные серии",
+      "Информационная иерархия"
+    ],
+    "gallery": [
+      {
+        "src": "topics.svg",
+        "alt": "Два тематических разворота WISE Holding: схема работы AI-продукта и исследовательская страница Biotech.",
+        "caption": "AI Startups: входные данные, действие и результат. Biotech: исследовательский вопрос, наблюдения и контекст. Сетка общая; структура каждого разворота отвечает содержанию."
+      },
+      {
+        "src": "contact-set.webp",
+        "alt": "Визитки инвестиционной команды WISE и бейджи для университетских встреч, лицевая и оборотная стороны.",
+        "caption": "Визитка остаётся после разговора, бейдж помогает найти представителя фонда на мероприятии. Общий цветовой модуль связывает оба носителя с брошюрами."
+      },
+      {
+        "src": "business-cards.svg",
+        "alt": "Две стороны визитки инвестиционной команды WISE Holding: цветовой модуль, приглашение к разговору и поля контактных данных.",
+        "caption": "Визитка 85 × 55 мм. Лицевая сторона узнаваема по цветовому модулю; оборот позволяет записать имя представителя и удобный способ связи прямо на встрече."
+      },
+      {
+        "src": "event-badges.svg",
+        "alt": "Лицевая и оборотная стороны бейджа WISE Holding: крупная роль инвестиционной команды, поле имени и тематическая навигация.",
+        "caption": "Бейдж 90 × 130 мм. Роль видна с расстояния, имя находится в отдельном белом поле. На обороте — три направления фонда, совпадающие с серией брошюр."
+      },
+      {
+        "src": "production.svg",
+        "alt": "Структура печатного комплекта WISE Holding: вводный Pre-seed, тематические AI Startups и Biotech, рабочая карточка.",
+        "caption": "Три задачи внутри комплекта: познакомиться с фондом, изучить тему и подготовить вопросы. Для брошюры показана предложенная конструкция на 16 страниц."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "За короткую университетскую встречу представить фонд и дать материал, к которому можно вернуться.",
+      "decision": "Разделил вводную информацию, тематические выпуски и рабочие вопросы, связав их общей редакционной сеткой.",
+      "evidence": "Три обложки и редакционных разворота, рабочая карточка, визитки, бейджи и техническая структура A5."
+    },
+    "engagement": "Проектное сотрудничество · Печатная система"
+  },
+  "en": {
+    "title": "WISE Holding. Materials for a first conversation.",
+    "subtitle": "A print system for a seed investment fund: university guides, editorial spreads, a working card, business cards and representative badges.",
+    "statusLabel": "",
+    "category": "Editorial design · Typography · Print",
+    "summary": "Three editions for university meetings: Pre-seed, AI Startups and Biotech. A working card, business card and badge extend the system into personal conversations.",
+    "contextTitle": "The first contact happens at university.",
+    "context": "WISE Holding works with student startups through Turkish universities. Its representatives bring printed materials to meetings. My task was to shape that first contact: introduce the fund, establish topics for discussion and give teams useful material for their next steps.",
+    "briefTitle": "Introduce the fund. Prepare the conversation.",
+    "brief": "Combine the credibility of an investment partner with a contemporary language for science and technology. The materials need to communicate essential information quickly and remain useful after the meeting, as compact publications with a clear structure and space to work on a project. The business card and badge extend that contact: they help people identify a fund representative at an event and keep a way to follow up afterwards.",
+    "audience": "Student teams and researchers preparing to discuss an idea, initial evidence and a project’s next stage with a fund representative.",
+    "ideaTitle": "Material to read and work with.",
+    "idea": "The set follows the reader’s task: understand an early-stage project, choose a topic and prepare for discussion. The introductory Pre-seed guide establishes the structure, AI Startups and Biotech extend the thematic series, and the card helps organise questions and existing information.",
+    "systemTitle": "One editorial structure for three themes.",
+    "system": "A white foundation, black grotesk type and a disciplined grid connect the series. Soft colour fields identify each theme: lime for Pre-seed, lilac for AI Startups and cyan for Biotech. A white title panel maintains legibility within the colour composition. Inside, headings, short text blocks and dedicated question areas establish the reading order.",
+    "applications": [
+      {
+        "title": "The introductory Pre-seed guide",
+        "text": "An introduction to the fund and a structure for a first conversation: problem, audience, observations and open questions. The A5 booklet can be handed over at a meeting and revisited later."
+      },
+      {
+        "title": "The thematic series",
+        "text": "AI Startups maps a product through input, action and output. Biotech connects a research question with observations and context. Different spread compositions share margins, columns and typographic hierarchy."
+      },
+      {
+        "title": "Meeting preparation card",
+        "text": "Fields for an idea, available evidence and the next question. The card continues the spread’s structure and leaves space for short notes."
+      },
+      {
+        "title": "Representative cards and badges",
+        "text": "The 85 × 55 mm business card carries the colour module into a compact format and reserves the reverse for contact details. The 90 × 130 mm badge makes the investment team’s role prominent, keeps a white name area and presents the three topics on the reverse."
+      }
+    ],
+    "productionTitle": "The grid accounts for format and reading.",
+    "production": "The A5 layout shown uses six columns, 14 mm margins and 4 mm gutters. The proposed brochure construction has 16 pages. Paper, binding, bleed and final allowances are specified during preparation for the chosen production process. The business card and badge have dedicated areas for contact details, a name and the badge attachment. Writable light areas stay clear of decorative graphics.",
+    "resultTitle": "A set for university meetings.",
+    "result": "Developed the editorial system, typography and printed materials for WISE Holding. The case presents thematic covers, three editorial spreads, a meeting preparation card, business cards, badges and the brochure’s structural logic. A shared hierarchy connects the fund’s introduction, personal contact and preparation for the next conversation.",
+    "heroAlt": "The WISE Holding print series: white brochures with black typography and soft lime, lilac and cyan colour fields.",
+    "heroCaption": "WISE Holding: the Pre-seed, AI Startups and Biotech print series.",
+    "detailAlt": "Interior pages of a WISE Holding brochure and a meeting preparation card.",
+    "detailCaption": "The editorial spread and working card share a sequence of questions.",
+    "skills": [
+      "Editorial design",
+      "Typographic hierarchy",
+      "Multi-page layouts",
+      "Print systems"
+    ],
+    "role": "Editorial design, typography and print system",
+    "contribution": {
+      "title": "Turned a visual direction into an editorial system.",
+      "text": "Developed the cover compositions, interior grid and text hierarchy. Connected the introductory brochure, thematic editions and working card through repeatable rules, from title placement to areas for notes. Adapted the system to business cards and badges, preserving hierarchy across different scales and uses."
+    },
+    "deliverables": [
+      {
+        "value": "A5",
+        "label": "Introductory brochure",
+        "detail": "Cover, editorial grid and section sequence."
+      },
+      {
+        "value": "Series",
+        "label": "Three thematic directions",
+        "detail": "Pre-seed, AI Startups and Biotech within one cover system."
+      },
+      {
+        "value": "Contact",
+        "label": "Working card, business card and badge",
+        "detail": "Conversation preparation, a recognisable role and a way to follow up."
+      }
+    ],
+    "capabilities": [
+      "Editorial systems",
+      "Typography",
+      "Print series",
+      "Information hierarchy"
+    ],
+    "gallery": [
+      {
+        "src": "topics.svg",
+        "alt": "Two WISE Holding thematic spreads: an AI product workflow and a Biotech research page.",
+        "caption": "AI Startups: input, action and output. Biotech: research question, observations and context. A shared grid supports a different reading structure for each topic."
+      },
+      {
+        "src": "contact-set.webp",
+        "alt": "WISE investment-team business cards and university-event badges, shown front and back.",
+        "caption": "The card stays after the conversation; the badge makes the fund’s representative easy to find at an event. A shared colour module connects both applications to the booklets."
+      },
+      {
+        "src": "business-cards.svg",
+        "alt": "Both sides of the WISE Holding investment team business card: colour module, invitation to a conversation and contact fields.",
+        "caption": "85 × 55 mm business card. The front is recognisable through its colour module; the reverse lets a representative add their name and preferred contact during a meeting."
+      },
+      {
+        "src": "event-badges.svg",
+        "alt": "Front and back of a WISE Holding event badge: a prominent investment team role, a name field and topic navigation.",
+        "caption": "90 × 130 mm badge. The role is legible at a distance and the name has a dedicated white field. The reverse carries the same three topics as the guide series."
+      },
+      {
+        "src": "production.svg",
+        "alt": "The WISE Holding print set: introductory Pre-seed guide, AI Startups and Biotech editions, and a working card.",
+        "caption": "Three tasks within the set: meet the fund, explore a topic and prepare questions. The brochure is shown with a proposed 16-page construction."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Introduce the fund during a short university meeting and leave material worth returning to.",
+      "decision": "Separated introductory information, thematic editions and working questions, connecting them through a shared editorial grid.",
+      "evidence": "Three covers and editorial spreads, a working card, business cards, badges and the A5 technical structure."
+    },
+    "engagement": "Project-based engagement · Print system"
+  }
+}

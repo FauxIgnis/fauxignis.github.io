@@ -1,0 +1,237 @@
+{
+  "brand": "23 Dome",
+  "location": "Alanya, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#172226",
+    "paper": "#F1EEE7",
+    "accent": "#214CCB",
+    "secondary": "#B9754F",
+    "colors": [
+      {
+        "hex": "#214CCB",
+        "ru": "Кобальт",
+        "en": "Cobalt"
+      },
+      {
+        "hex": "#F1EEE7",
+        "ru": "Известняк",
+        "en": "Limestone"
+      },
+      {
+        "hex": "#172226",
+        "ru": "Графит",
+        "en": "Graphite"
+      },
+      {
+        "hex": "#B9754F",
+        "ru": "Медь",
+        "en": "Copper"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://23dome.com/",
+      "label": "23 Dome · Official website",
+      "ru": "Официальное описание кофейни в Аланье: архитектура, кофе, кухня в течение дня, места для работы и общения.",
+      "en": "The café’s official description: architecture, specialty coffee, all-day food, work and conversation in Alanya."
+    }
+  ],
+  "ru": {
+    "title": "Архитектура паузы.",
+    "subtitle": "23 Dome",
+    "category": "Кофейня · Концепция ребрендинга",
+    "summary": "Утверждённая концепция ребрендинга кофейни: меню TR/EN, упаковка и кампания с общей архитектурной геометрией. 23 Dome готовится к её внедрению.",
+    "contextTitle": "Кофейня с архитектурной точкой зрения.",
+    "context": "23 Dome — specialty-кофейня в Аланье, открытая в 2023 году. Сейчас команда готовит ребрендинг. Медь, дерево и геометрия пространства стали исходными данными для разработанной и утверждённой концепции меню, упаковки и кампании. Концепция 2026 года — наиболее поздняя работа в портфолио. Кофейня сохраняет свою историю с 2023 года, а новая система готовит следующий этап её развития.",
+    "briefTitle": "Подготовить графическую систему к новому этапу.",
+    "brief": "Перенести характер места в ежедневные носители будущего ребрендинга. Меню TR/EN должно сохранять порядок названий, переводов и цен при обновлении ассортимента; упаковка — узнаваемость графики на стакане, пакете и небольшой этикетке. Сервисный комплект дополнен обложкой и разворотом меню, сложенной салфеткой и картонным стаканчиком для мороженого: все носители должны оставаться узнаваемыми за столом и навынос.",
+    "audience": "Постоянные гости и те, кто впервые знакомится с кофейней. Меню TR/EN поддерживает оба сценария.",
+    "ideaTitle": "Архитектура задаёт пропорции.",
+    "idea": "Арка и четверть круга становятся модулем для упаковки и кампании «İyi düşünülmüş bir mola». На малом формате модуль связывает носители коллекции, на плакате формирует всю композицию.",
+    "systemTitle": "Один модуль. Разный масштаб.",
+    "system": "Кобальтовый модуль занимает выразительное поле; название, описание и служебные данные выравниваются по отдельным осям. Турецкий и английский тексты собраны в один блок. Пропорции модуля и порядок чтения сохраняются в меню, этикетке и digital-адаптациях. Для меню кобальтовое поле вынесено на обложку, а внутри работает спокойная двуязычная сетка. На салфетке и стаканчике для мороженого повторяются знак 23 DOME и четверть круга; их масштаб меняется с формой носителя.",
+    "applications": [
+      {
+        "title": "Меню TR / EN",
+        "text": "Обложка работает как небольшой архитектурный плакат. Внутри — предсказуемая последовательность категорий и названий; двуязычный заголовок помогает навигации."
+      },
+      {
+        "title": "Стакан и кофейная упаковка",
+        "text": "На стакане доминирует 23, на пакете — крупный цветовой модуль. Отдельная область для этикетки позволяет менять продуктовые данные без перестройки композиции."
+      },
+      {
+        "title": "Постер и малые носители",
+        "text": "Кампания разворачивает ту же систему в плакате, карточке и бумажном рукаве. Отступы остаются постоянными, поэтому крупная фраза и небольшой служебный текст воспринимаются как части одного языка."
+      },
+      {
+        "title": "Салфетка и мороженое",
+        "text": "Квадратная сложенная салфетка и невысокий картонный стаканчик используют один знак и одну четверть круга. На каждом носителе графика соотнесена с его формой; в схеме стаканчика отдельно показана зона шва."
+      }
+    ],
+    "productionTitle": "От утверждённой концепции к производству.",
+    "production": "В концепции предусмотрены отдельные форматы для меню, стакана и этикетки. При подготовке к производству нужно проверить турецкие знаки, реальный объём текста, кобальт на выбранной бумаге и положение графики относительно шва стакана. Материал пакета и допустимая площадь нанесения уточняются по спецификации продукта и поставщика. Внедрение ребрендинга находится на этапе подготовки. В новых носителях знак размещён на внешней стороне сложенной салфетки, а у стаканчика отделён от зоны шва. Схема печатной поверхности показывает принцип размещения графики; окончательный штамп и параметры печати уточняются с производителем упаковки.",
+    "resultTitle": "Утверждённая концепция для следующего этапа кофейни.",
+    "result": "Разработал меню TR/EN, графику стакана, пакета и этикеток, а также печатные и цифровые адаптации кампании. Концепция утверждена; кафе готовится к её внедрению. Постоянная композиция и отдельные поля продуктовых данных задают основу для дальнейшего обновления ассортимента. К комплекту добавлены отдельная обложка, разворот меню TR/EN, брендированная салфетка и картонный стаканчик для мороженого. Они развивают ту же архитектурную геометрию в ежедневном сервисе кофейни.",
+    "heroAlt": "23 Dome: светлый пакет кофе, синий стакан и карточка с геометрической аркой на каменной поверхности",
+    "heroCaption": "Концепция кофейной упаковки, стакана и карточки. Кобальтовый модуль объединяет разные масштабы.",
+    "detailAlt": "Постер 23 Dome с турецкой фразой, двуязычное меню и бумажный рукав.",
+    "detailCaption": "Концепция плаката, меню TR / EN и бумажного рукава. Общая геометрия сохраняется при смене формата.",
+    "skills": [
+      "Айдентика и типографика",
+      "Меню и упаковка",
+      "Локализация TR / EN"
+    ],
+    "role": "Арт-дирекшен концепции, меню и упаковка",
+    "contribution": {
+      "title": "Задал правила для меню, продукта и кампании.",
+      "text": "Разработал графический модуль на основе архитектуры, палитру и типографическую иерархию для утверждённой концепции ребрендинга. Определил порядок двух языков, зоны переменного текста и адаптации для упаковки, плаката и цифровых форматов. Расширил систему на обложку и внутреннюю структуру меню, сложенную салфетку и стаканчик для мороженого, сохранив общий знак, цвет и принцип размещения графики."
+    },
+    "deliverables": [
+      {
+        "value": "TR / EN",
+        "label": "Меню",
+        "detail": "Двуязычная структура с устойчивым порядком категорий и названий."
+      },
+      {
+        "value": "Один модуль",
+        "label": "Система носителей",
+        "detail": "Стакан, пакет, этикетка и бумажный рукав с общей геометрией."
+      },
+      {
+        "value": "Кампания",
+        "label": "Постер и карточки",
+        "detail": "Крупная фраза и малый формат используют одинаковые композиционные правила."
+      }
+    ],
+    "capabilities": [
+      "Арт-дирекшен",
+      "Типографика и сетки",
+      "Упаковка",
+      "Локализация TR / EN"
+    ],
+    "gallery": [
+      {
+        "src": "service-set.webp",
+        "alt": "Предметная подача концепции 23 Dome: меню, квадратная сложенная салфетка и картонный стаканчик для мороженого с общей кобальтовой графикой.",
+        "caption": "Утверждённая концепция сервисного комплекта 2026: меню, салфетка и стаканчик для мороженого. Внедрение новой системы находится на этапе подготовки."
+      },
+      {
+        "src": "service-menu.svg",
+        "alt": "23 Dome: кобальтовая обложка и светлый двуязычный разворот меню с разделами Kahve / Coffee и Dondurma / Gelato.",
+        "caption": "Меню 2026: обложка и пример двуязычной структуры разворота. Кофейня заполняет окончательный ассортимент и цены."
+      },
+      {
+        "src": "service-system.svg",
+        "alt": "23 Dome: квадратная сложенная салфетка, невысокий бумажный стаканчик для мороженого и схема его печатной поверхности с кобальтовой четвертью круга.",
+        "caption": "Салфетка и картонный стаканчик для мороженого. Общий знак и четверть круга перенесены на разные формы; развёртка показывает принцип размещения графики."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Два языка и меняющийся ассортимент должны помещаться в носители разного масштаба.",
+      "decision": "Отделил архитектурный модуль от постоянных осей продуктовой информации.",
+      "evidence": "Меню с переключаемой сеткой, упаковка и две цифровые адаптации показывают одно правило в разных форматах."
+    },
+    "engagement": "Проектное сотрудничество · Концепция ребрендинга",
+    "statusLabel": "Концепция утверждена · Подготовка к ребрендингу"
+  },
+  "en": {
+    "title": "The architecture of a pause.",
+    "subtitle": "23 Dome",
+    "category": "Coffee house · Rebrand concept",
+    "summary": "An approved café rebrand concept: TR/EN menus, packaging and campaign graphics connected by architectural geometry. 23 Dome is preparing for implementation.",
+    "contextTitle": "A coffee house with an architectural point of view.",
+    "context": "23 Dome is a specialty coffee house in Alanya, established in 2023. The team is now preparing a rebrand. Copper, timber and the geometry of the space informed the developed and approved concept for menus, packaging and campaign graphics. The 2026 concept is the most recent work in this portfolio. The café retains its history since 2023, while the new system prepares its next chapter.",
+    "briefTitle": "Prepare a graphic system for the next chapter.",
+    "brief": "Carry the character of the space into the everyday materials of the upcoming rebrand. The TR/EN menu needs a stable hierarchy of names, translations and prices as the offer changes; packaging needs to retain recognition across a cup, bag and small label. The service set extends to a menu cover and spread, folded napkin and paper gelato cup: each application needs to remain recognisable at the table and on the go.",
+    "audience": "Regular guests and first-time visitors. TR/EN menus support both situations.",
+    "ideaTitle": "Architecture sets the proportions.",
+    "idea": "An arch and a quarter-circle form the module for packaging and the “İyi düşünülmüş bir mola” campaign. At a small scale the module connects the collection’s applications; on a poster it shapes the whole composition.",
+    "systemTitle": "One module. Different scales.",
+    "system": "A cobalt module occupies the expressive field; names, descriptions and supporting information align on separate axes. Turkish and English form a single content block. Module proportions and reading order remain consistent across menus, labels and digital layouts. The menu cover carries a cobalt field, while the interior uses a quiet bilingual grid. The napkin and gelato cup repeat the 23 DOME wordmark and quarter-circle, adjusting their scale to each format.",
+    "applications": [
+      {
+        "title": "A TR / EN menu",
+        "text": "The cover acts as a small architectural poster. Inside, categories and item names follow a predictable order, with bilingual headings supporting navigation."
+      },
+      {
+        "title": "Cups and coffee packaging",
+        "text": "The cup is led by 23, the bag by a large colour module. A separate label area accommodates changing product information without rebuilding the composition."
+      },
+      {
+        "title": "Posters and small formats",
+        "text": "The campaign extends the same system to a poster, card and paper sleeve. Consistent margins make a large headline and small service copy feel like parts of one graphic language."
+      },
+      {
+        "title": "Napkins and gelato",
+        "text": "A square folded napkin and a low paper gelato cup share the wordmark and quarter-circle. Each application relates the graphic to its shape, with the cup study showing a separate seam area."
+      }
+    ],
+    "productionTitle": "From an approved concept to production.",
+    "production": "The concept defines separate formats for menus, cups and labels. Production preparation calls for checking Turkish glyphs, actual copy length, cobalt on the chosen stock and the graphic’s relation to the cup seam. Bag materials and print areas are to be finalised against the product and supplier specification. The rebrand is currently being prepared for implementation. The new applications place the wordmark on the folded napkin’s outer face and keep it clear of the cup seam. The printed-surface study illustrates graphic placement; the packaging supplier will define the final die-cut template and printing specifications.",
+    "resultTitle": "An approved concept for the café’s next chapter.",
+    "result": "Developed the TR/EN menu, cup, bag and label graphics, plus print and digital campaign adaptations. The concept is approved, and the café is preparing for implementation. A fixed composition and separate product-data fields provide a foundation for future updates to the range. The set now includes a separate cover, a TR/EN menu spread, a branded napkin and a paper gelato cup. They extend the same architectural geometry into the café’s everyday service.",
+    "heroAlt": "23 Dome: a cream coffee bag, cobalt cup and architectural card arranged on stone",
+    "heroCaption": "Concepts for coffee packaging, a cup and a card. A cobalt module connects different scales.",
+    "detailAlt": "23 Dome poster with Turkish campaign copy, bilingual menu and paper sleeve",
+    "detailCaption": "Poster, TR / EN menu and paper sleeve concepts. The geometry remains consistent across formats.",
+    "skills": [
+      "Identity and typography",
+      "Menus and packaging",
+      "TR / EN localisation"
+    ],
+    "role": "Concept art direction, menus and packaging",
+    "contribution": {
+      "title": "Set the rules for menus, products and campaigns.",
+      "text": "Developed the architectural graphic module, palette and typographic hierarchy for the approved rebrand concept. Defined the language order, variable-copy areas and adaptations for packaging, posters and digital formats. Extended the system to the menu cover and interior, folded napkin and gelato cup, keeping the wordmark, colour and graphic-placement principle consistent."
+    },
+    "deliverables": [
+      {
+        "value": "TR / EN",
+        "label": "Menu design",
+        "detail": "A bilingual structure with consistent categories and item names."
+      },
+      {
+        "value": "One module",
+        "label": "Application family",
+        "detail": "A cup, bag, labels and paper sleeve share one geometric language."
+      },
+      {
+        "value": "Campaign",
+        "label": "Posters and cards",
+        "detail": "Large headlines and small formats follow the same composition rules."
+      }
+    ],
+    "capabilities": [
+      "Art direction",
+      "Typography and grids",
+      "Packaging",
+      "TR / EN localisation"
+    ],
+    "gallery": [
+      {
+        "src": "service-set.webp",
+        "alt": "23 Dome service concept presented as objects: a menu, square folded napkin and paper gelato cup with shared cobalt graphics.",
+        "caption": "The approved 2026 service-set concept: menu, napkin and gelato cup. The new system is being prepared for implementation."
+      },
+      {
+        "src": "service-menu.en.svg",
+        "alt": "23 Dome: a cobalt cover and a light bilingual menu spread with Kahve / Coffee and Dondurma / Gelato sections.",
+        "caption": "2026 menu: cover and an example of the bilingual spread structure. The café provides the final selection and prices."
+      },
+      {
+        "src": "service-system.en.svg",
+        "alt": "23 Dome: a square folded napkin, low paper gelato cup and printed-surface study with the cobalt quarter-circle.",
+        "caption": "A napkin and paper gelato cup. The shared wordmark and quarter-circle adapt to different forms; the wrap illustrates the placement principle."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Two languages and a changing range need to fit applications at different scales.",
+      "decision": "Separated the architectural module from fixed axes for product information.",
+      "evidence": "A menu with a grid toggle, packaging and two digital layouts show the same rule across formats."
+    },
+    "engagement": "Project-based collaboration · Rebrand concept",
+    "statusLabel": "Approved concept · Rebrand in preparation"
+  }
+}

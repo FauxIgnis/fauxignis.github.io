@@ -1,0 +1,427 @@
+{
+  "id": "revolt",
+  "slug": "revolt",
+  "brand": "Revolt!",
+  "location": "Moscow · Sport · Music · Community",
+  "year": "2024–2025",
+  "theme": {
+    "ink": "#111111",
+    "paper": "#FFFFFF",
+    "accent": "#E0006B",
+    "secondary": "#D7D7D7",
+    "colors": [
+      {
+        "hex": "#E0006B",
+        "ru": "Маджента",
+        "en": "Magenta"
+      },
+      {
+        "hex": "#111111",
+        "ru": "Чёрный",
+        "en": "Black"
+      },
+      {
+        "hex": "#FFFFFF",
+        "ru": "Белый",
+        "en": "White"
+      }
+    ]
+  },
+  "sources": [],
+  "ru": {
+    "title": "Revolt! Одежда, спорт и своё сообщество.",
+    "subtitle": "Собственный бренд одежды и очного сообщества: айдентика, производство, печатные носители, съёмки и события.",
+    "category": "Брендинг · Одежда · События · Навигация",
+    "summary": "Собственный бренд одежды и очного сообщества с джерси в центре коллекции: от графики изделий и производства до митапов, музыки и поездок.",
+    "contextTitle": "Начать с людей и общего дела.",
+    "context": "Revolt — мой бренд одежды и очного сообщества вокруг спорта, поездок и музыки. Я отвечаю за позиционирование, айдентику, графику изделий, взаимодействие с производством, направление съёмок и материалы событий. Это опыт работы с брендом на последовательных этапах — от замысла до вещи и её коммуникации.",
+    "briefTitle": "Построить бренд с нуля.",
+    "brief": "Создать узнаваемый бренд и сохранить его характер на ткани, упаковке, фотографии и афише. Для каждого масштаба определить свою роль знака, текста и изображения.",
+    "audience": "Райдеры, музыканты и люди творческих профессий, для которых важны практика, взаимная поддержка и участие в общем деле.",
+    "ideaTitle": "Собственный бренд.\nПолный цикл дизайна.",
+    "idea": "Участие связывает продукт и коммуникацию: одежда появляется в кэмпах, поездках и съёмках, а их визуальный язык продолжается в афишах. Логотип даёт устойчивую подпись, леттеринг и фотография меняются вместе с событием.",
+    "systemTitle": "Постоянный знак. Свободная композиция.",
+    "system": "Маджента связывает носители, но не заменяет иерархию. Логотип работает как подпись, крупный леттеринг — как композиционный жест, монохромная фотография — как контекст. В навигации на первый план выходят назначение, направление и код зоны.",
+    "applications": [
+      {
+        "title": "Продукт",
+        "text": "Джерси, комплекты и графика одежды. Перед, спина и рукав получают разные роли в общей композиции."
+      },
+      {
+        "title": "Участие",
+        "text": "Спортивные кэмпы, городские кофе-райды, поездки и RE:RADIO формируют повторяющиеся поводы для встречи."
+      },
+      {
+        "title": "Коммуникация",
+        "text": "Афиши, съёмки и цифровые адаптации сохраняют цвет и характер бренда при смене площадки и формата."
+      }
+    ],
+    "productionTitle": "От макета до готового носителя.",
+    "production": "Самостоятельно работал с печатными фабриками и мастерскими: обсуждал носители, согласовывал макеты и доводил графику до выпуска. В работе с изделием учитываю материал, размер нанесения, швы и воспроизведение цвета.",
+    "resultTitle": "Одна система от изделия до события.",
+    "result": "Создал айдентику и графику одежды, самостоятельно координировал макеты с фабриками и мастерскими, подготовил съёмки и материалы событий. Готовые изделия и фотографии показывают бренд в использовании; макеты упаковки и навигационный комплект раскрывают дальнейшую работу системы.",
+    "heroAlt": "Участники Revolt у DJ-пульта: чёрно-белая фотография, маджентовые принты на одежде и логотип Revolt! в правом верхнем углу.",
+    "heroCaption": "Revolt! Одежда и сообщество в одном кадре.",
+    "detailAlt": "Велосипедист со спины в чёрной одежде Revolt, рядом с велосипедом у стеклянного фасада.",
+    "detailCaption": "Городская съёмка. Масштаб принта на спине и связь одежды с окружением.",
+    "skills": [
+      "Бренд-стратегия",
+      "Арт-дирекшен",
+      "Графика одежды",
+      "Арт-дирекшен съёмок",
+      "Навигация",
+      "Печатные материалы"
+    ],
+    "role": "Основатель · Арт-дирекшен · Дизайн и производство",
+    "contribution": {
+      "title": "Соединил дизайн, производство и коммуникацию.",
+      "text": "Сформулировал позицию бренда, разработал айдентику и графику одежды. Самостоятельно согласовывал макеты с печатными фабриками и мастерскими, задавал направление съёмок и создавал материалы событий."
+    },
+    "deliverables": [
+      {
+        "value": "Бренд",
+        "label": "С нуля",
+        "detail": "Позиционирование, символика, типографика, продукт и коммуникация."
+      },
+      {
+        "value": "Одежда",
+        "label": "Графика в материале",
+        "detail": "Комплекты, джерси и принты в макетах и на фотографиях."
+      },
+      {
+        "value": "События",
+        "label": "Сообщество в действии",
+        "detail": "Кэмпы, поездки, кофе-райды, музыка и сотрудничество с площадками."
+      }
+    ],
+    "capabilities": [
+      "Создание бренда",
+      "Графический дизайн",
+      "Работа с продуктом",
+      "Арт-дирекшен съёмок",
+      "Коммуникация событий"
+    ],
+    "gallery": [],
+    "statusLabel": "Собственный бренд",
+    "archiveLabel": "Материалы 2024–2025",
+    "product": {
+      "label": "Джерси и коллекция",
+      "title": "Джерси задаёт характер.",
+      "intro": "Центральная вещь коллекции — свободное джерси. Компактный знак на груди, крупная графика на спине и детали на рукавах работают как одна композиция. Чёрная и маджентовая версии меняют её настроение; шорты, худи и аксессуары продолжают тот же язык.",
+      "notes": [
+        {
+          "title": "Размещение",
+          "text": "Раздельные виды переда и спины фиксируют положение принта. Швы, горловина и край изделия остаются точками отсчёта."
+        },
+        {
+          "title": "Цвет и поверхность",
+          "text": "Чёрный и маджента меняются ролями. В производственном образце важны плотность покрытия, сохранение деталей и поведение рисунка на ткани."
+        }
+      ],
+      "figures": [
+        {
+          "src": "garment-wordmark.webp",
+          "alt": "Чёрный комплект Revolt: виды спереди и сзади с типографическим принтом.",
+          "caption": "Типографическая версия. Компактный знак спереди, более крупное сообщение на спине."
+        },
+        {
+          "src": "garment-symbol.webp",
+          "alt": "Чёрный комплект Revolt с крупной маджентовой каллиграфией на спине.",
+          "caption": "Каллиграфическая версия. Один пластичный знак объединяет спину и детали рукавов."
+        },
+        {
+          "src": "garment-magenta.webp",
+          "alt": "Маджентовый комплект Revolt с чёрным знаком и каллиграфическим принтом.",
+          "caption": "Инверсия цвета сохраняет композицию и меняет характер вещи."
+        }
+      ]
+    },
+    "shoots": {
+      "label": "Арт-дирекшен съёмок",
+      "title": "Вещи в жизни сообщества.",
+      "intro": "Съёмки показывают изделие в движении, на воде и в городе. Кофе-райды и кэмпы продолжают ту же историю.",
+      "notes": [],
+      "figures": [
+        {
+          "src": "cycling-back.webp",
+          "alt": "Спина велосипедиста с крупным принтом Revolt у стеклянного фасада.",
+          "caption": "Статичный кадр: вещь, принт и архитектура."
+        },
+        {
+          "src": "cycling-motion.webp",
+          "alt": "Велосипедист в движении, чёрно-белый городской кадр с маджентовым акцентом.",
+          "caption": "Кадр в движении: городской ритм и цветовой акцент."
+        }
+      ]
+    },
+    "community": {
+      "label": "Сообщество и события",
+      "title": "Кэмпы, музыка, поездки.",
+      "intro": "Митапы, спортивные кэмпы, поездки и музыкальные события — основной способ развития Revolt. Wake Camp, Snow & Revolt, RE:RADIO и встречи с партнёрскими площадками дают участникам повод познакомиться и сделать что-то вместе. Афиши сохраняют единый цвет и меняют композицию под программу.",
+      "notes": [
+        {
+          "title": "Спорт и поездки",
+          "text": "Wake Camp, Snow & Revolt и кофе-райды соединяют физическую активность, знакомство и совместный маршрут."
+        },
+        {
+          "title": "Музыка и площадки",
+          "text": "RE:RADIO и события с партнёрскими площадками расширяют круг участников. Серийность афиш помогает узнавать программу."
+        }
+      ],
+      "figures": [
+        {
+          "src": "camp-poster.webp",
+          "alt": "Афиша Wake Camp Revolt в Добраграде с фотографией участников и крупной маджентовой каллиграфией.",
+          "caption": "Wake Camp, Добраград. Афиша кэмпа, 2024."
+        },
+        {
+          "src": "radio-poster.webp",
+          "alt": "Афиша RE:RADIO с фотографией BAKIIA и надписью Revolt × LIB Wake Park.",
+          "caption": "RE:RADIO. Открытие вейк-сезона и DJ-сет с LIB Wake Park."
+        },
+        {
+          "src": "gesh-pair.webp",
+          "alt": "Два райдера на снежном склоне перед крупной надписью GESH.",
+          "caption": "Snow & Revolt. Поездка в Шерегеш, 2025."
+        },
+        {
+          "src": "urban-stage.webp",
+          "alt": "Афиша URBAN! Culture Fest с монохромной фотографией артиста и маджентовой типографикой.",
+          "caption": "URBAN! Culture Fest. Афиша события из архива проекта."
+        }
+      ]
+    },
+    "navigation": {
+      "label": "Графика в пространстве",
+      "title": "Навигация для событий.",
+      "intro": "Вход, регистрация, сцена и кофе образуют понятный маршрут. Крупный текст, стрелки и повторение названий помогают ориентироваться на площадке.",
+      "context": "Опыт организации событий на 500 участников в Финансовом университете задаёт масштаб задачи: вход, регистрация, переход между активностями и встреча с командой должны быть понятны без дополнительных объяснений.",
+      "notes": [
+        {
+          "title": "Внутри площадки",
+          "text": "Регистрация, гардероб, сцена и кофе получают согласованные названия. Указатель стоит до точки выбора; подтверждающая табличка обозначает прибытие."
+        },
+        {
+          "title": "Кэмпы и кофе-райды",
+          "text": "Точка сбора, старт, выдача экипировки и встреча после маршрута используют тот же принцип. Короткая надпись и направляющий знак работают вместе."
+        },
+        {
+          "title": "Передача и монтаж",
+          "text": "Чистые макеты фиксируют размеры и иерархию: входной лист A2, указатели 420 × 148,5 мм, регистрация A3 и бейдж A6. Крепление выбирается под поверхность площадки."
+        }
+      ]
+    },
+    "materials": {
+      "label": "Изделия и производство",
+      "title": "Графика на ткани и бумаге.",
+      "intro": "Работа с печатными фабриками и мастерскими — часть моей практики: от согласования макета до проверки готового носителя.",
+      "titlePrint": "Бирка, упаковка и мелкие форматы.",
+      "introPrint": "Общий знак объединяет бирку, упаковочную ленту, обёрточную бумагу и стакан. На небольших форматах важны поля, размеры и читаемость."
+    },
+    "caseFocus": {
+      "challenge": "Бренд должен одинаково узнаваться на ткани, в фотографии и на событийном носителе.",
+      "decision": "Сделал джерси главным носителем: компактный знак спереди, выразительная спина и две цветовые версии. Тот же язык связал фотографии и материалы событий.",
+      "evidence": "Интерактивный просмотр показывает графику с разных сторон; фотографии джерси и сообщества связывают макет с готовой вещью и её использованием."
+    },
+    "engagement": "Собственный бренд · Очное сообщество",
+    "offlineModel": "Основная задумка Revolt — собирать молодое сообщество по интересам через личное участие. Бренд развивается на митапах, кэмпах, поездках и музыкальных событиях. У Revolt нет отдельного сайта, бренд не ведёт социальные сети: его основное пространство — очные встречи. Одежда и печатная графика становятся общим визуальным языком участников."
+  },
+  "en": {
+    "title": "Revolt! Apparel, sport and a community of its own.",
+    "subtitle": "My apparel brand and in-person community: identity, production, print, photography and events.",
+    "category": "Branding · Apparel · Events · Wayfinding",
+    "summary": "My apparel brand and in-person community, with the jersey at the centre of the collection: from garment graphics and production to meetups, music and trips.",
+    "contextTitle": "Start with people and a shared pursuit.",
+    "context": "Revolt is my apparel brand and an in-person community around sport, travel and music. I lead positioning, identity, garment graphics, production coordination, photographic direction and event materials. It brings together successive stages of building a brand, from the initial idea to the product and its communication.",
+    "briefTitle": "Build a brand from the ground up.",
+    "brief": "Build a recognisable brand across fabric, packaging, photography and posters. Define the role of the mark, copy and image at each scale.",
+    "audience": "Riders, musicians and creative practitioners who value practice, mutual support and participation.",
+    "ideaTitle": "My own brand.\nA complete design practice.",
+    "idea": "Participation connects product and communication: garments appear at camps, trips and shoots, with the same visual language extending into posters. The wordmark provides a stable signature while lettering and photography change with the event.",
+    "systemTitle": "A fixed signature. An open composition.",
+    "system": "Magenta connects applications without replacing hierarchy. The wordmark acts as a signature, large lettering shapes the composition and monochrome photography gives context. Wayfinding prioritises destination, direction and zone code.",
+    "applications": [
+      {
+        "title": "Product",
+        "text": "Jerseys, sets and apparel graphics. Front, back and sleeves take different roles within one composition."
+      },
+      {
+        "title": "Participation",
+        "text": "Sports camps, city coffee rides, trips and RE:RADIO create recurring occasions to meet."
+      },
+      {
+        "title": "Communication",
+        "text": "Posters, photography and digital adaptations retain the brand’s colour and character across venues and formats."
+      }
+    ],
+    "productionTitle": "From artwork to a finished application.",
+    "production": "Worked directly with print factories and workshops, discussing applications, coordinating artwork and taking graphics through production. Material, print scale, seams and colour reproduction inform the work.",
+    "resultTitle": "One system from garment to event.",
+    "result": "Created the identity and apparel graphics, independently coordinated artwork with factories and workshops, and developed shoots and event materials. Finished garments and photography show the brand in use; packaging layouts and the wayfinding kit demonstrate how the system extends.",
+    "heroAlt": "Revolt participants at a DJ setup: a monochrome photograph, magenta apparel prints and the Revolt! wordmark at the top right.",
+    "heroCaption": "Revolt! Apparel and its community in one frame.",
+    "detailAlt": "A cyclist seen from behind in black Revolt clothing, standing with a bicycle beside a glass facade.",
+    "detailCaption": "City photography. The scale of the back print and the garment’s relationship with its surroundings.",
+    "skills": [
+      "Brand strategy",
+      "Art direction",
+      "Apparel graphics",
+      "Photographic direction",
+      "Wayfinding",
+      "Print design"
+    ],
+    "role": "Founder · Art direction · Design and production",
+    "contribution": {
+      "title": "Connected design, production and communication.",
+      "text": "Defined the brand position and developed the identity and apparel graphics. Independently coordinated artwork with print factories and workshops, directed shoots and designed event materials."
+    },
+    "deliverables": [
+      {
+        "value": "Brand",
+        "label": "From the ground up",
+        "detail": "Positioning, symbols, typography, product and communication."
+      },
+      {
+        "value": "Apparel",
+        "label": "Graphics in material",
+        "detail": "Sets, jerseys and prints shown in artwork and photography."
+      },
+      {
+        "value": "Events",
+        "label": "A community in action",
+        "detail": "Camps, trips, coffee rides, music and venue collaborations."
+      }
+    ],
+    "capabilities": [
+      "Brand development",
+      "Graphic design",
+      "Product thinking",
+      "Photographic art direction",
+      "Event communication"
+    ],
+    "gallery": [],
+    "statusLabel": "Own brand",
+    "archiveLabel": "Materials from 2024–2025",
+    "product": {
+      "label": "Jersey and collection",
+      "title": "The jersey sets the character.",
+      "intro": "The relaxed jersey is the collection’s central piece. A compact chest mark, a large back graphic and sleeve details form a single composition. Black and magenta versions change its mood; shorts, hoodies and accessories carry the same language further.",
+      "notes": [
+        {
+          "title": "Placement",
+          "text": "Separate front and back views establish print placement. Seams, neckline and garment edges provide reference points."
+        },
+        {
+          "title": "Colour and surface",
+          "text": "Black and magenta exchange roles. A production sample needs to establish coverage, detail retention and how the print behaves on fabric."
+        }
+      ],
+      "figures": [
+        {
+          "src": "garment-wordmark.webp",
+          "alt": "Black Revolt set shown from the front and back with typographic prints.",
+          "caption": "Typographic version. A small front mark and a larger message on the back."
+        },
+        {
+          "src": "garment-symbol.webp",
+          "alt": "Black Revolt set with large magenta calligraphy across the back.",
+          "caption": "Calligraphic version. One fluid mark connects the back with sleeve details."
+        },
+        {
+          "src": "garment-magenta.webp",
+          "alt": "Magenta Revolt set with a black wordmark and calligraphic back print.",
+          "caption": "Colour inversion preserves the composition and changes the garment’s character."
+        }
+      ]
+    },
+    "shoots": {
+      "label": "Photographic art direction",
+      "title": "Worn by the community.",
+      "intro": "Photography shows the garments in motion, on the water and in the city. Coffee rides and camps continue the same story.",
+      "notes": [],
+      "figures": [
+        {
+          "src": "cycling-back.webp",
+          "alt": "A cyclist’s back with a large Revolt print beside a glass facade.",
+          "caption": "A still frame: garment, print and architecture."
+        },
+        {
+          "src": "cycling-motion.webp",
+          "alt": "A cyclist in motion in a monochrome city photograph with a magenta accent.",
+          "caption": "A moving frame: city rhythm and a colour accent."
+        }
+      ]
+    },
+    "community": {
+      "label": "Community and events",
+      "title": "Camps, music and trips.",
+      "intro": "Meetups, sports camps, trips and music events are how Revolt grows. Wake Camp, Snow & Revolt, RE:RADIO and partner-venue gatherings give people a reason to meet and take part together. Posters share a colour while adapting their composition to each programme.",
+      "notes": [
+        {
+          "title": "Sport and trips",
+          "text": "Wake Camp, Snow & Revolt and coffee rides bring together physical activity, new connections and a shared route."
+        },
+        {
+          "title": "Music and venues",
+          "text": "RE:RADIO and partner-venue events open the community to new participants. A consistent poster series helps people recognise the programme."
+        }
+      ],
+      "figures": [
+        {
+          "src": "camp-poster.webp",
+          "alt": "Revolt Wake Camp poster for Dobrograd with a photograph of participants and large magenta calligraphy.",
+          "caption": "Wake Camp, Dobrograd. Camp poster, 2024."
+        },
+        {
+          "src": "radio-poster.webp",
+          "alt": "RE:RADIO poster with BAKIIA’s photograph and the line Revolt × LIB Wake Park.",
+          "caption": "RE:RADIO. Wake-season opening and a DJ set with LIB Wake Park."
+        },
+        {
+          "src": "gesh-pair.webp",
+          "alt": "Two riders on a snowy slope in front of oversized GESH lettering.",
+          "caption": "Snow & Revolt. Sheregesh trip, 2025."
+        },
+        {
+          "src": "urban-stage.webp",
+          "alt": "URBAN! Culture Fest poster with a monochrome performer photograph and magenta typography.",
+          "caption": "URBAN! Culture Fest. An event poster from the project archive."
+        }
+      ]
+    },
+    "navigation": {
+      "label": "Graphics in space",
+      "title": "Wayfinding for events.",
+      "intro": "Entry, check-in, stage and coffee form a clear route. Large type, arrows and consistent destination names help people navigate the venue.",
+      "context": "Experience organising events for 500 participants at the Financial University establishes the scale of the task: arrival, registration, movement between activities and finding the team should be clear without additional explanation.",
+      "notes": [
+        {
+          "title": "Inside a venue",
+          "text": "Registration, cloakroom, stage and coffee use consistent names. A sign precedes the decision point; a destination label confirms arrival."
+        },
+        {
+          "title": "Camps and coffee rides",
+          "text": "Meeting point, start, equipment collection and the post-ride gathering follow the same principle. A short label works together with a directional mark."
+        },
+        {
+          "title": "Handoff and installation",
+          "text": "Final artwork establishes sizes and hierarchy: an A2 entrance sign, 420 × 148.5 mm directionals, A3 registration and an A6 badge. Mounting is selected for the venue surface."
+        }
+      ]
+    },
+    "materials": {
+      "label": "Products and production",
+      "title": "Graphics on fabric and paper.",
+      "intro": "Working with print factories and workshops is part of my practice, from coordinating artwork to reviewing finished applications.",
+      "titlePrint": "Tags, packaging and small formats.",
+      "introPrint": "One mark connects a swing tag, packaging band, wrapping paper and cup. Small formats depend on margins, dimensions and legibility."
+    },
+    "caseFocus": {
+      "challenge": "The brand needs to remain recognisable on fabric, in photography and across event materials.",
+      "decision": "Made the jersey the main canvas: a compact front mark, an expressive back and two colourways. The same language connects photography and event materials.",
+      "evidence": "An interactive viewer shows the graphics from different sides; jersey and community photographs connect the flat artwork with the finished garment in use."
+    },
+    "engagement": "Own brand · In-person community",
+    "offlineModel": "The central idea behind Revolt is to bring young people together around shared interests through personal participation. The brand grows through meetups, camps, trips and music events. Revolt has no dedicated website and does not maintain social media accounts: its main setting is the in-person encounter. Clothing and printed graphics form a shared visual language for the community."
+  }
+}

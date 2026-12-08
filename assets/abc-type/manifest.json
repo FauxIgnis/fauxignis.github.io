@@ -1,0 +1,608 @@
+{
+  "version": 10,
+  "family": "Inter",
+  "note": {
+    "ru": "Inter — лицензированная рабочая гарнитура для представленных макетов, не заявленный фирменный шрифт ABC. Меню, цены и сезонный напиток показывают структуру применения.",
+    "en": "Inter is a licensed working family for these studies, not a claim about ABC’s proprietary font. Menu items, prices and seasonal drink illustrate an application structure."
+  },
+  "colors": {
+    "paper": "#ffffff",
+    "ink": "#0e0e0e",
+    "secondary": "#666666",
+    "rule": "#c9c9c9",
+    "technicalGuide": "#2c85b1"
+  },
+  "grid": {
+    "format": "A4",
+    "widthMm": 210,
+    "heightMm": 297,
+    "marginMm": 15,
+    "columns": 6,
+    "columnMm": 25,
+    "gutterMm": 6,
+    "baselineUnitPt": 4,
+    "bodyLeadingPt": 16,
+    "axesPt": {
+      "name": 218.2677,
+      "volume": 498.7559,
+      "price": 552.7559
+    },
+    "features": [
+      "kern",
+      "tnum"
+    ],
+    "opticalSizes": {
+      "text": 14,
+      "display": 32
+    }
+  },
+  "type": {
+    "display": {
+      "sizePt": 64,
+      "leadingPt": 64,
+      "weight": 400,
+      "trackingEm": -0.025,
+      "opsz": 32
+    },
+    "section": {
+      "sizePt": 24,
+      "leadingPt": 28,
+      "weight": 400,
+      "trackingEm": -0.018,
+      "opsz": 32
+    },
+    "body": {
+      "sizePt": 12,
+      "leadingPt": 16,
+      "weight": 400,
+      "trackingEm": 0,
+      "opsz": 14
+    },
+    "service": {
+      "sizePt": 9,
+      "leadingPt": 12,
+      "weight": 400,
+      "trackingEm": 0,
+      "opsz": 14
+    },
+    "labels": {
+      "sizePt": 8,
+      "leadingPt": 12,
+      "weight": 500,
+      "trackingEm": 0.06,
+      "opsz": 14
+    }
+  },
+  "assets": {
+    "ru": {
+      "menu-a4": {
+        "src": "/assets/abc-type/menu-a4-ru.svg",
+        "width": 595.2756,
+        "height": 841.8898,
+        "physicalMm": [
+          210,
+          297
+        ],
+        "copy": [
+          "abc",
+          "КОФЕ / НАПИТКИ",
+          "Каждый день",
+          "Кофе.",
+          "01—09",
+          "Чёрный",
+          "Эспрессо",
+          "Плотный, короткий",
+          "40 мл",
+          "180",
+          "Американо",
+          "Эспрессо и вода",
+          "200 мл",
+          "250",
+          "Фильтр",
+          "Зерно дня",
+          "250 мл",
+          "300",
+          "С молоком",
+          "Капучино",
+          "Эспрессо, молоко",
+          "200 мл",
+          "360",
+          "Латте",
+          "Эспрессо, молоко",
+          "300 мл",
+          "390",
+          "Флэт уайт",
+          "Двойной эспрессо, молоко",
+          "200 мл",
+          "390",
+          "Вне кофе",
+          "Матча",
+          "Матча, молоко",
+          "250 мл",
+          "420",
+          "Какао",
+          "Какао, молоко",
+          "250 мл",
+          "360",
+          "Чай",
+          "Уточните выбор у бариста",
+          "400 мл",
+          "300",
+          "О зерне и способах приготовления расскажет бариста.",
+          "До встречи.",
+          "ABC COFFEE",
+          "RUB"
+        ]
+      },
+      "seasonal-citrus-a3": {
+        "src": "/assets/abc-type/seasonal-citrus-a3-ru.svg",
+        "width": 841.8898,
+        "height": 1190.5512,
+        "physicalMm": [
+          297,
+          420
+        ],
+        "copy": [
+          "abc",
+          "СЕЗОН / 04",
+          "Зима",
+          "Зима",
+          "Цитрус.",
+          "12",
+          "02",
+          "Новый сезонный напиток",
+          "Спросите у бариста",
+          "ABC COFFEE"
+        ]
+      },
+      "local-program-cards": {
+        "src": "/assets/abc-type/local-program-cards-ru.svg",
+        "width": 595.2756,
+        "height": 419.5276,
+        "physicalMm": [
+          210,
+          148
+        ],
+        "copy": [
+          "abc editions",
+          "ЛОКАЛЬНЫЙ ВЫПУСК / 01",
+          "Один",
+          "квартал.",
+          "Кофе.",
+          "Культура.",
+          "Город.",
+          "01",
+          "Внимание к месту, в котором мы встречаемся.",
+          "ABC / ЗИМА",
+          "04"
+        ]
+      },
+      "new-issue-a6": {
+        "src": "/assets/abc-type/new-issue-a6-ru.svg",
+        "width": 297.6378,
+        "height": 419.5276,
+        "physicalMm": [
+          105,
+          148
+        ],
+        "copy": [
+          "ABC EDITIONS / 04",
+          "Время",
+          "читать.",
+          "Кофе, город",
+          "и повседневная",
+          "культура.",
+          "Читать здесь. Продолжить дома.",
+          "abc",
+          "Зима 2026–27"
+        ]
+      },
+      "reading-bookmark": {
+        "src": "/assets/abc-type/reading-bookmark-ru.svg",
+        "width": 170.0787,
+        "height": 510.2362,
+        "physicalMm": [
+          60,
+          180
+        ],
+        "copy": [
+          "abc",
+          "04",
+          "Время",
+          "читать.",
+          "В ЭТОМ ВЫПУСКЕ",
+          "01",
+          "За названием",
+          "напитка",
+          "02",
+          "После первого",
+          "сезона",
+          "03",
+          "Вещь",
+          "и её автор",
+          "04",
+          "Москва /",
+          "Петербург",
+          "Зима",
+          "2026–27",
+          "ABC EDITIONS"
+        ]
+      },
+      "type-grid": {
+        "src": "/assets/abc-type/type-grid-ru.svg",
+        "width": 1200,
+        "height": 1000,
+        "physicalMm": null,
+        "copy": [
+          "Сетка в работе",
+          "A4 / меню",
+          "abc",
+          "Кофе.",
+          "Чёрный",
+          "Эспрессо",
+          "40 мл",
+          "180",
+          "Американо",
+          "200 мл",
+          "250",
+          "Фильтр",
+          "250 мл",
+          "300",
+          "С молоком",
+          "Капучино",
+          "200 мл",
+          "360",
+          "Латте",
+          "300 мл",
+          "390",
+          "Флэт уайт",
+          "200 мл",
+          "390",
+          "Вне кофе",
+          "Матча",
+          "250 мл",
+          "420",
+          "Какао",
+          "250 мл",
+          "360",
+          "Чай",
+          "400 мл",
+          "300",
+          "210 mm",
+          "6 колонок",
+          "25 mm × 6",
+          "6 mm / межколонник",
+          "Поля",
+          "15 mm",
+          "Со всех сторон",
+          "Базовый шаг 4 pt",
+          "4 pt",
+          "Набор 12/16 pt",
+          "Имя / объём / цена",
+          "01 / 02 / 03",
+          "Независимые оси выравнивания",
+          "Цифры tnum",
+          "180  250  390",
+          "Равная ширина цифр",
+          "A4 / 210 × 297 mm",
+          "INTER / 400 · 500"
+        ]
+      },
+      "type-hierarchy": {
+        "src": "/assets/abc-type/type-hierarchy-ru.svg",
+        "width": 1200,
+        "height": 820,
+        "physicalMm": null,
+        "copy": [
+          "ABC / TYPOGRAPHY",
+          "01—04",
+          "01",
+          "Кофе.",
+          "64 / 64 pt",
+          "400 · opsz 32 · −0.025 em",
+          "02",
+          "С молоком",
+          "24 / 28 pt",
+          "400 · opsz 32 · −0.018 em",
+          "03",
+          "Капучино",
+          "12 / 16 pt",
+          "400 · opsz 14 · 0 em",
+          "04",
+          "200 мл",
+          "9 / 12 pt",
+          "400 · opsz 14 · 0 em",
+          "INTER / 400 · 500",
+          "WHITE #FFFFFF / INK #0E0E0E"
+        ]
+      }
+    },
+    "en": {
+      "menu-a4": {
+        "src": "/assets/abc-type/menu-a4-en.svg",
+        "width": 595.2756,
+        "height": 841.8898,
+        "physicalMm": [
+          210,
+          297
+        ],
+        "copy": [
+          "abc",
+          "COFFEE / DRINKS",
+          "Every day",
+          "Coffee.",
+          "01—09",
+          "Black",
+          "Espresso",
+          "Short and full-bodied",
+          "40 ml",
+          "180",
+          "Americano",
+          "Espresso and water",
+          "200 ml",
+          "250",
+          "Filter",
+          "Coffee of the day",
+          "250 ml",
+          "300",
+          "With milk",
+          "Cappuccino",
+          "Espresso, milk",
+          "200 ml",
+          "360",
+          "Latte",
+          "Espresso, milk",
+          "300 ml",
+          "390",
+          "Flat white",
+          "Double espresso, milk",
+          "200 ml",
+          "390",
+          "Other drinks",
+          "Matcha",
+          "Matcha, milk",
+          "250 ml",
+          "420",
+          "Cocoa",
+          "Cocoa, milk",
+          "250 ml",
+          "360",
+          "Tea",
+          "Ask your barista",
+          "400 ml",
+          "300",
+          "Ask your barista about the beans and brewing methods.",
+          "See you soon.",
+          "ABC COFFEE",
+          "RUB"
+        ]
+      },
+      "seasonal-citrus-a3": {
+        "src": "/assets/abc-type/seasonal-citrus-a3-en.svg",
+        "width": 841.8898,
+        "height": 1190.5512,
+        "physicalMm": [
+          297,
+          420
+        ],
+        "copy": [
+          "abc",
+          "SEASON / 04",
+          "Winter",
+          "Winter",
+          "Citrus.",
+          "12",
+          "02",
+          "A new seasonal drink",
+          "Ask your barista",
+          "ABC COFFEE"
+        ]
+      },
+      "local-program-cards": {
+        "src": "/assets/abc-type/local-program-cards-en.svg",
+        "width": 595.2756,
+        "height": 419.5276,
+        "physicalMm": [
+          210,
+          148
+        ],
+        "copy": [
+          "abc editions",
+          "LOCAL EDITION / 01",
+          "One",
+          "city block.",
+          "Coffee.",
+          "Culture.",
+          "City.",
+          "01",
+          "Attention to the place where we meet.",
+          "ABC / WINTER",
+          "04"
+        ]
+      },
+      "new-issue-a6": {
+        "src": "/assets/abc-type/new-issue-a6-en.svg",
+        "width": 297.6378,
+        "height": 419.5276,
+        "physicalMm": [
+          105,
+          148
+        ],
+        "copy": [
+          "ABC EDITIONS / 04",
+          "Time",
+          "to read.",
+          "Coffee, city",
+          "and everyday",
+          "culture.",
+          "Read here. Continue at home.",
+          "abc",
+          "Winter 2026–27"
+        ]
+      },
+      "reading-bookmark": {
+        "src": "/assets/abc-type/reading-bookmark-en.svg",
+        "width": 170.0787,
+        "height": 510.2362,
+        "physicalMm": [
+          60,
+          180
+        ],
+        "copy": [
+          "abc",
+          "04",
+          "Time",
+          "to read.",
+          "IN THIS ISSUE",
+          "01",
+          "Behind",
+          "a drink’s name",
+          "02",
+          "After",
+          "the first season",
+          "03",
+          "An object",
+          "and its maker",
+          "04",
+          "Moscow /",
+          "Petersburg",
+          "Winter",
+          "2026–27",
+          "ABC EDITIONS"
+        ]
+      },
+      "type-grid": {
+        "src": "/assets/abc-type/type-grid-en.svg",
+        "width": 1200,
+        "height": 1000,
+        "physicalMm": null,
+        "copy": [
+          "A working grid",
+          "A4 / menu",
+          "abc",
+          "Coffee.",
+          "Black",
+          "Espresso",
+          "40 ml",
+          "180",
+          "Americano",
+          "200 ml",
+          "250",
+          "Filter",
+          "250 ml",
+          "300",
+          "With milk",
+          "Cappuccino",
+          "200 ml",
+          "360",
+          "Latte",
+          "300 ml",
+          "390",
+          "Flat white",
+          "200 ml",
+          "390",
+          "Other drinks",
+          "Matcha",
+          "250 ml",
+          "420",
+          "Cocoa",
+          "250 ml",
+          "360",
+          "Tea",
+          "400 ml",
+          "300",
+          "210 mm",
+          "6 columns",
+          "25 mm × 6",
+          "6 mm / gutter",
+          "Margins",
+          "15 mm",
+          "On all four sides",
+          "4 pt baseline unit",
+          "4 pt",
+          "Body 12/16 pt",
+          "Name / volume / price",
+          "01 / 02 / 03",
+          "Independent alignment axes",
+          "Tabular figures",
+          "180  250  390",
+          "Equal numeral widths",
+          "A4 / 210 × 297 mm",
+          "INTER / 400 · 500"
+        ]
+      },
+      "type-hierarchy": {
+        "src": "/assets/abc-type/type-hierarchy-en.svg",
+        "width": 1200,
+        "height": 820,
+        "physicalMm": null,
+        "copy": [
+          "ABC / TYPOGRAPHY",
+          "01—04",
+          "01",
+          "Coffee.",
+          "64 / 64 pt",
+          "400 · opsz 32 · −0.025 em",
+          "02",
+          "With milk",
+          "24 / 28 pt",
+          "400 · opsz 32 · −0.018 em",
+          "03",
+          "Cappuccino",
+          "12 / 16 pt",
+          "400 · opsz 14 · 0 em",
+          "04",
+          "200 ml",
+          "9 / 12 pt",
+          "400 · opsz 14 · 0 em",
+          "INTER / 400 · 500",
+          "WHITE #FFFFFF / INK #0E0E0E"
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "url": "https://order.design/project/groove",
+      "claim": "Primary studio case: expressive display typography, quieter supporting information for food and drink menus, colour used sparingly."
+    },
+    {
+      "url": "https://order.design/project/gage-and-tollner",
+      "claim": "Primary studio case: menu-derived typography, operational guidelines that allow staff to update menus."
+    },
+    {
+      "url": "https://helpx.adobe.com/indesign/desktop/layout-and-grid-tools/grids/use-a-baseline-grid.html",
+      "claim": "Baseline grids align text across columns and frames; their increments relate to leading."
+    },
+    {
+      "url": "https://helpx.adobe.com/indesign/desktop/format-and-style-text/tabs-indents-and-spacing/set-and-repeat-tabs.html",
+      "claim": "Left, right, centre and decimal tabs define exact alignment positions."
+    },
+    {
+      "url": "https://helpx.adobe.com/indesign/desktop/format-and-style-text/composition-and-text-wrapping/apply-and-manage-text-formatting.html",
+      "claim": "Optical margin alignment can hang punctuation and angular forms beyond the measure for a more even visual edge."
+    },
+    {
+      "url": "https://www.typotheque.com/choosing-numerals",
+      "claim": "Lining tabular figures are suited to numerical tables."
+    },
+    {
+      "url": "https://rsms.me/inter/",
+      "claim": "Official Inter source: variable weights and optical sizes, tabular figures, multilingual support, OFL licensing."
+    },
+    {
+      "url": "https://blazetype.eu/blog/restaurant-fonts/",
+      "claim": "Foundry article published 13 November 2026: restaurant typography must work across menus, receipts, cups and digital screens."
+    }
+  ],
+  "overlay": {
+    "src": "/assets/abc-type/menu-grid-overlay.svg",
+    "width": 595.2756,
+    "height": 841.8898,
+    "physicalMm": [
+      210,
+      297
+    ],
+    "copy": []
+  }
+}

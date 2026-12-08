@@ -1,0 +1,289 @@
+{
+  "brand": "Salad Society",
+  "location": "Alanya, Türkiye",
+  "year": "",
+  "theme": {
+    "ink": "#293126",
+    "paper": "#FFFFFF",
+    "accent": "#A14F3A",
+    "secondary": "#67764C",
+    "colors": [
+      {
+        "hex": "#293126",
+        "ru": "Тёмная зелень",
+        "en": "Dark green"
+      },
+      {
+        "hex": "#FFFFFF",
+        "ru": "Белая бумага",
+        "en": "White paper"
+      },
+      {
+        "hex": "#A14F3A",
+        "ru": "Томат",
+        "en": "Tomato"
+      },
+      {
+        "hex": "#604454",
+        "ru": "Баклажан",
+        "en": "Aubergine"
+      },
+      {
+        "hex": "#B96D38",
+        "ru": "Морковь",
+        "en": "Carrot"
+      },
+      {
+        "hex": "#7A8153",
+        "ru": "Артишок",
+        "en": "Artichoke"
+      },
+      {
+        "hex": "#567850",
+        "ru": "Огурец",
+        "en": "Cucumber"
+      },
+      {
+        "hex": "#D4A13F",
+        "ru": "Желток",
+        "en": "Egg yolk"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://ateliercreme.qr.menulux.com/",
+      "label": "Atelier Crème · кафе сегодня / café today",
+      "ru": "Актуальное меню Atelier Crème. В кейсе показана прежняя концепция Salad Society, отличающаяся от сегодняшнего оформления кафе.",
+      "en": "The current Atelier Crème menu. This case presents the earlier Salad Society concept, which differs from the café’s visual identity today."
+    }
+  ],
+  "ru": {
+    "title": "Salad Society. От фермы к боулу.",
+    "subtitle": "Полная визуальная концепция кафе в Аланье: местная культура продуктов, современные салаты и боулы.",
+    "statusLabel": "Архивная концепция Salad Society",
+    "category": "Айдентика кафе · Меню · Упаковка",
+    "summary": "Полная концепция кафе, разработанная с основателями. Выразительные силуэты ингредиентов, меню, упаковка и карточки происхождения продуктов связывают местные фермы с современной культурой еды.",
+    "contextTitle": "Местная культура в современном кафе.",
+    "context": "Salad Society — кафе в Аланье с идеей соединить местную культуру продуктов с современным форматом питания: салатами, боулами и свежей едой на каждый день. В сотрудничестве с основателями я разработал полную визуальную концепцию — от общего направления до меню, упаковки и материалов в пространстве. В кейсе показана работа для Salad Society; позднее заведение стало известно как Atelier Crème с другим визуальным оформлением.",
+    "briefTitle": "Показать продукт и сохранить его происхождение.",
+    "brief": "Создать понятный и дружелюбный образ кафе, в котором местное сельское хозяйство связано с городской культурой еды. На обложке должна сразу читаться идея свежего продукта, в меню — состав блюда, на упаковке — принадлежность к одной системе. Исходный логотип с двумя листьями требовалось органично связать с новой графикой и разными форматами.",
+    "audience": "Жители и гости Аланьи, выбирающие салат или боул для повседневного обеда: в кафе, на прогулке или с собой. Им важны ясный состав и лёгкий выбор.",
+    "ideaTitle": "С местных ферм — к современному столу.",
+    "idea": "Каждый ингредиент становится самостоятельным героем: томат, баклажан, морковь, артишок, огурец и яйцо получают собственные силуэты и цвет. Крупная антиква и белое поле объединяют серию. Фраза «Topraktan sofraya.» — «От земли к столу» — связывает образ продукта с историей его происхождения и блюдом в меню.",
+    "systemTitle": "Крупная форма. Ясная типографика.",
+    "system": "Существующий знак с двумя листьями остаётся подписью кафе. Крупный заголовок, цельный цветной силуэт и небольшая информационная строка образуют устойчивую композицию. Шесть ингредиентов меняют характер обложки, сохраняя поля и порядок чтения. Белая бумага объединяет меню, карточки происхождения и упаковку; турецкий и английский тексты выровнены по общим осям.",
+    "applications": [
+      {
+        "title": "Меню TR / EN",
+        "text": "Крупная обложка знакомит с продуктом. Внутри названия блюд, перевод и состав занимают отдельные строки. Иллюстрации продуктов связывают меню с печатной серией; сезонные позиции можно обновлять в той же сетке."
+      },
+      {
+        "title": "Боул и бумажная обечайка",
+        "text": "На упаковке сохраняются узнаваемый овощ, знак кафе и свободное поле. Название блюда и состав собраны отдельно. Форма контейнера, положение шва и зона наклейки учитываются при адаптации графики."
+      },
+      {
+        "title": "Кофе с собой",
+        "text": "Кофейный стакан продолжает ту же систему: круглый знак кафе, белое поле и спокойная типографика. На небольшом формате важны читаемость, пропорции знака и отступ от шва. Стакан и боул воспринимаются как один комплект."
+      },
+      {
+        "title": "Корзина с местными овощами",
+        "text": "Отдельная концепция — плетёная корзина, которую гость забирает домой. Съёмная бумажная бирка связывает натуральный материал с овощной серией. Карточка происхождения внутри рассказывает о хозяйстве, сезонном составе и продуктах набора."
+      },
+      {
+        "title": "Паспорт ингредиента",
+        "text": "Разработал принцип рассказа о происхождении продукта: хозяйство и производитель, место, сезон или дата сбора и блюдо в меню. Для яйца поле сбора заменяется датой производства или партией. Лицевая сторона привлекает внимание изображением; оборот раскрывает происхождение в коротких, одинаково расположенных блоках."
+      },
+      {
+        "title": "Шесть ингредиентов в одной серии",
+        "text": "Томат, баклажан, морковь, артишок, огурец и яйцо дают разные композиционные акценты при общей типографике. Обложку, карточку и плакат можно менять вместе с продуктом, сохраняя характер кафе."
+      }
+    ],
+    "productionTitle": "Единые правила для плоскости и объёма.",
+    "production": "Для меню и карточек предусмотрены постоянные поля и единый порядок двух языков. Шаблон происхождения разделяет структуру и сменные данные поставщика: название хозяйства, место, дату сбора или производства и блюдо. На обечайке сохраняются зоны сгиба и стыка; размер рисунка адаптируется к поверхности. Бумага, влагостойкость и допустимое нанесение для контакта с пищей уточняются с производителем перед выпуском. Для стакана отдельно проверяются кривизна поверхности и зона шва. В концепции корзины графика переносится на съёмную бумажную бирку, а сведения о хозяйстве — на вложенную карточку.",
+    "resultTitle": "Продукт, его происхождение и блюдо в одной системе.",
+    "result": "В сотрудничестве с основателями разработал полную визуальную концепцию: направление бренда, иллюстративную серию, меню, упаковку и способ рассказывать о фермах и происхождении продуктов. Существующий логотип, крупная типографика и силуэты ингредиентов объединяют носители; отдельная структура карточки позволяет обновлять сведения о поставках.",
+    "heroAlt": "Две белые обложки Salad Society с крупной антиквой Topraktan sofraya., плоскими силуэтами томата и баклажана и исходным логотипом кафе.",
+    "heroCaption": "Томат и баклажан: разные формы и цвет внутри одной композиции. Белая основа, выразительная антиква и спокойные информационные поля.",
+    "detailAlt": "Белые бумажные боулы Salad Society, меню с силуэтом томата и фирменные обечайки на белом фоне.",
+    "detailCaption": "Обложка и упаковка продолжают одну серию. Силуэт продукта, название и знак кафе сохраняют собственные поля.",
+    "skills": [
+      "Концепция бренда",
+      "Айдентика и иллюстрация",
+      "Меню и редакционные сетки",
+      "Упаковочная система"
+    ],
+    "role": "Концепция, айдентика, меню и упаковка",
+    "contribution": {
+      "title": "От общей идеи до истории каждого продукта.",
+      "text": "С основателями разработал полную визуальную концепцию кафе. Сформулировал связь местных ферм с современной едой, органично включил существующий логотип, создал серию силуэтов ингредиентов и типографическую систему. Разработал меню, упаковку и принцип карточек, в которых рассказывается о хозяйстве, месте происхождения и использовании продукта."
+    },
+    "deliverables": [
+      {
+        "value": "Шесть ингредиентов",
+        "label": "Выразительная серия",
+        "detail": "Томат, баклажан, морковь, артишок, огурец и яйцо в общей композиционной системе."
+      },
+      {
+        "value": "TR / EN",
+        "label": "Меню и упаковка",
+        "detail": "Понятная иерархия названия, перевода и состава на белой основе."
+      },
+      {
+        "value": "Происхождение",
+        "label": "Паспорт ингредиента",
+        "detail": "Хозяйство, место, дата сбора или производства и связь с блюдом."
+      }
+    ],
+    "capabilities": [
+      "Концепция с основателями",
+      "Иллюстрация и типографика",
+      "Меню и упаковка",
+      "Коммуникация происхождения"
+    ],
+    "gallery": [
+      {
+        "src": "coffee-takeaway.webp",
+        "alt": "Salad Society: белый стакан кофе и боул с салатом, оформленные круглым знаком и овощной графикой.",
+        "caption": "Кофе и боул с собой: единая айдентика на двух разных формах упаковки."
+      },
+      {
+        "src": "vegetable-basket.webp",
+        "alt": "Плетёная корзина Salad Society с томатами, баклажаном, морковью и артишоком, дополненная белой фирменной биркой.",
+        "caption": "Концепция овощной корзины с собой. Плетёная основа, съёмная бирка и карточка происхождения продолжают тему «от земли к столу»."
+      },
+      {
+        "src": "ingredient-origin.svg",
+        "alt": "Карточка ингредиента Salad Society: томат и оборот с полями хозяйства, места, урожая и блюда.",
+        "caption": "Паспорт ингредиента: образ продукта на лицевой стороне, происхождение — на обороте. Показан шаблон для сведений конкретного поставщика."
+      },
+      {
+        "src": "farm-to-bowl.svg",
+        "alt": "Salad Society: связь местного хозяйства, овоща и блюда в меню.",
+        "caption": "Хозяйство, продукт и блюдо образуют последовательный рассказ. Графика помогает узнавать ингредиент на каждом носителе."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Соединить местную культуру продуктов с современными салатами и боулами и раскрыть происхождение ингредиентов.",
+      "decision": "Сохранил исходный знак, построил выразительную серию силуэтов ингредиентов и добавил понятную структуру рассказа о хозяйстве и продукте.",
+      "evidence": "Обложки, меню, упаковка и интерактивная карточка показывают, как меняется ингредиент внутри одной системы."
+    },
+    "engagement": "Полная визуальная концепция · Сотрудничество с основателями",
+    "sourceTitle": "Кафе сегодня",
+    "sourceNote": "Ссылка ведёт к нынешнему Atelier Crème. Представленный кейс относится к Salad Society и показывает отдельную визуальную концепцию."
+  },
+  "en": {
+    "title": "Salad Society. From farm to bowl.",
+    "subtitle": "A complete visual concept for an Alanya café: local food culture, contemporary salads and bowls.",
+    "statusLabel": "Salad Society archive concept",
+    "category": "Café identity · Menus · Packaging",
+    "summary": "A complete café concept developed with the founders. Expressive ingredient silhouettes, menus, packaging and ingredient provenance cards connect local farms with contemporary food culture.",
+    "contextTitle": "Local culture in a contemporary café.",
+    "context": "Salad Society was an Alanya café built around connecting local food culture with contemporary everyday eating: salads, bowls and fresh meals. Working with the founders, I developed the complete visual concept, from the overall direction to menus, packaging and materials for the space. This case presents the work for Salad Society; the venue later became known as Atelier Crème with a different visual identity.",
+    "briefTitle": "Show the product and keep its origin in view.",
+    "brief": "Create a clear, welcoming café identity that connects local agriculture with urban food culture. The cover should communicate fresh produce at a glance, the menu should make ingredients easy to read, and packaging should belong to the same system. The existing two-leaf logo needed to sit naturally within the new graphics and across different formats.",
+    "audience": "Alanya residents and visitors choosing a salad or bowl for an everyday lunch, in the café or to take away. Clear ingredients and an easy choice matter to them.",
+    "ideaTitle": "From local farms to the contemporary table.",
+    "idea": "Each ingredient becomes a subject of its own: tomato, aubergine, carrot, artichoke, cucumber and egg have distinct silhouettes and colours. Expressive serif type and white space unite the series. “Topraktan sofraya.” — “From soil to table” — connects the image of the produce with its origin and a dish on the menu.",
+    "systemTitle": "A bold shape. Clear typography.",
+    "system": "The existing two-leaf mark remains the café’s signature. A large headline, a solid coloured silhouette and a small information line form a consistent composition. Six ingredients change the character of each cover while preserving margins and reading order. White paper connects menus, provenance cards and packaging; Turkish and English text follow shared alignment axes.",
+    "applications": [
+      {
+        "title": "A TR / EN menu",
+        "text": "An expressive cover introduces the ingredient. Inside, dish names, translations and ingredients occupy separate lines. Ingredient illustrations connect the menu with the print series; seasonal dishes can change within the same grid."
+      },
+      {
+        "title": "Bowl and paper sleeve",
+        "text": "Packaging retains a recognisable vegetable, the café mark and open space. The dish name and ingredient list form a separate block. Container shape, seam position and label area inform the graphic adaptation."
+      },
+      {
+        "title": "Coffee to go",
+        "text": "The coffee cup carries the same system: the circular café mark, white space and restrained typography. On a smaller format, legibility, logo scale and clearance from the seam matter. Cup and bowl read as one set."
+      },
+      {
+        "title": "A basket of local vegetables",
+        "text": "A separate concept is a woven basket for guests to take home. A removable paper tag connects the natural material with the vegetable series. An enclosed provenance card describes the grower, seasonal selection and contents."
+      },
+      {
+        "title": "The ingredient passport",
+        "text": "I developed a structure for telling the story of provenance: farm and producer, place of origin, harvest season or date, and the dish on the menu. For egg, a production date or batch replaces the harvest field. The front attracts attention with an image; the reverse explains the origin through short, consistently placed blocks."
+      },
+      {
+        "title": "Six ingredients in one series",
+        "text": "Tomato, aubergine, carrot, artichoke, cucumber and egg create distinct compositional accents within a shared typographic system. Covers, cards and posters can change with the ingredients while keeping the café’s character."
+      }
+    ],
+    "productionTitle": "Shared rules for flat artwork and three-dimensional packaging.",
+    "production": "Menus and cards share fixed margins and a consistent order of languages. The provenance template separates the layout from changing supplier information: farm, place, harvest or production date, and dish. Sleeves retain clear fold and join areas; illustration scale follows the surface. Stock, moisture resistance and printing suitable for food contact are agreed with the manufacturer before production. The cup also requires checks for surface curvature and seam clearance. In the basket concept, graphics move to a removable paper tag, while grower information sits on an enclosed card.",
+    "resultTitle": "The ingredient, its origin and its dish in one system.",
+    "result": "Working with the founders, I developed the complete visual concept: brand direction, an illustration series, menus, packaging and a way to communicate farms and ingredient provenance. The existing logo, expressive typography and ingredient silhouettes unite the materials, while a dedicated card structure accommodates changing supply information.",
+    "heroAlt": "Two white Salad Society covers with large serif Topraktan sofraya. headlines, solid tomato and aubergine silhouettes and the café’s original logo.",
+    "heroCaption": "Tomato and aubergine: different shapes and colours within one composition. White paper, expressive serif type and quiet information fields.",
+    "detailAlt": "White Salad Society paper bowls, a menu with a tomato silhouette and branded paper sleeves on a white background.",
+    "detailCaption": "The cover and packaging continue one series. The ingredient silhouette, name and café mark each retain their own space.",
+    "skills": [
+      "Brand concept",
+      "Identity and illustration",
+      "Menus and editorial grids",
+      "Packaging systems"
+    ],
+    "role": "Concept, identity, menus and packaging",
+    "contribution": {
+      "title": "From the central idea to each ingredient’s story.",
+      "text": "I worked with the founders on the complete café concept. I connected local farms with contemporary food, integrated the existing logo, and created an ingredient illustration series and typographic system. I developed menus, packaging and a card structure for telling the story of the grower, location and use of each ingredient."
+    },
+    "deliverables": [
+      {
+        "value": "Six ingredients",
+        "label": "An expressive series",
+        "detail": "Tomato, aubergine, carrot, artichoke, cucumber and egg within a shared composition."
+      },
+      {
+        "value": "TR / EN",
+        "label": "Menus and packaging",
+        "detail": "A clear hierarchy of names, translations and ingredients on white paper."
+      },
+      {
+        "value": "Provenance",
+        "label": "The ingredient passport",
+        "detail": "Producer, origin, harvest or production date, and the connection with a dish."
+      }
+    ],
+    "capabilities": [
+      "Concept with the founders",
+      "Illustration and typography",
+      "Menus and packaging",
+      "Ingredient provenance"
+    ],
+    "gallery": [
+      {
+        "src": "coffee-takeaway.webp",
+        "alt": "Salad Society white takeaway coffee cup and salad bowl with the circular mark and vegetable graphics.",
+        "caption": "Coffee and a bowl to go: one identity adapted to two different packaging shapes."
+      },
+      {
+        "src": "vegetable-basket.webp",
+        "alt": "A woven Salad Society basket with tomatoes, aubergine, carrots and artichoke, finished with a white branded tag.",
+        "caption": "Take-home vegetable basket concept. The woven structure, removable tag and provenance card extend the soil-to-table idea."
+      },
+      {
+        "src": "ingredient-origin.svg",
+        "alt": "Salad Society ingredient card: tomato and a reverse with grower, origin, harvest and dish fields.",
+        "caption": "An ingredient passport: produce on the front, provenance on the reverse. A template for information from the individual supplier."
+      },
+      {
+        "src": "farm-to-bowl.svg",
+        "alt": "Salad Society: the relationship between a local grower, an ingredient and a dish on the menu.",
+        "caption": "Grower, ingredient and dish form one continuous story. Graphics identify the ingredient on every format."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Connect local food culture with contemporary salads and bowls, and communicate the origin of the ingredients.",
+      "decision": "I retained the existing mark, created an expressive ingredient silhouette series and introduced a clear structure for the grower and ingredient story.",
+      "evidence": "Covers, menus, packaging and an interactive card show how ingredients change within a consistent system."
+    },
+    "engagement": "Complete visual concept · Collaboration with the founders",
+    "sourceTitle": "The café today",
+    "sourceNote": "The link leads to the current Atelier Crème. This case concerns Salad Society and presents a separate visual concept."
+  }
+}

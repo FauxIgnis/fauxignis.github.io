@@ -1,0 +1,14 @@
+{
+  "ru": {
+    "systemAlt": "Типографическая серия FOLIO: афиша, указатель и читательская карточка.",
+    "systemCaption": "Антиква отвечает за характер, гротеск — за направление и информацию.",
+    "applicationAlt": "Складная программа, каталог и входной билет FOLIO.",
+    "applicationCaption": "Программа, каталог и билет сохраняют общие поля, цвет и информационный порядок."
+  },
+  "en": {
+    "systemAlt": "FOLIO typography across a poster, sign and reader card.",
+    "systemCaption": "The serif establishes character; the sans serif carries directions and practical information.",
+    "applicationAlt": "FOLIO folded programme, catalogue and entrance ticket.",
+    "applicationCaption": "The programme, catalogue and ticket share margins, colour and information order."
+  }
+}

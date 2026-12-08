@@ -1,0 +1,207 @@
+{
+  "brand": "KAPKA",
+  "location": "Istanbul, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#151A25",
+    "paper": "#FFF1D8",
+    "accent": "#193CC5",
+    "secondary": "#E44727",
+    "colors": [
+      {
+        "hex": "#193CC5",
+        "ru": "Кобальт",
+        "en": "Cobalt"
+      },
+      {
+        "hex": "#E44727",
+        "ru": "Томатный",
+        "en": "Tomato"
+      },
+      {
+        "hex": "#FFF1D8",
+        "ru": "Кремовый",
+        "en": "Cream"
+      },
+      {
+        "hex": "#ACD1E8",
+        "ru": "Голубой",
+        "en": "Powder blue"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://kapka.com.tr/pages/about-us",
+      "label": "KAPKA · Our story",
+      "ru": "История бренда, образ общего стола и связь эмали с повседневной культурой.",
+      "en": "The brand’s story, shared tables and enamel as part of everyday culture."
+    },
+    {
+      "url": "https://kapka.com.tr/pages/kurumsal-b2b",
+      "label": "KAPKA · Corporate & B2B",
+      "ru": "Существующие направления работы с кафе, ресторанами, магазинами и индивидуальной графикой на эмали.",
+      "en": "Existing work with cafés, restaurants, shops and custom enamel graphics."
+    },
+    {
+      "url": "https://kapka.com.tr/pages/zanaat-bakim",
+      "label": "KAPKA · Craft & care",
+      "ru": "Описание ремесленного процесса и особенностей материала самим брендом.",
+      "en": "The brand’s own account of its craft process and material characteristics."
+    }
+  ],
+  "ru": {
+    "title": "KAPKA. За общим столом.",
+    "subtitle": "Предметная культура как основа визуальной коммуникации.",
+    "category": "Предметная коллекция · Упаковка · Арт-дирекшен",
+    "summary": "Around the Table — графическая коллекция для эмалированной посуды: предмет, упаковка и редакционная кампания.",
+    "contextTitle": "Повседневный предмет с культурным содержанием.",
+    "context": "KAPKA — турецкий бренд эмалированной посуды, соединяющий традиционное ремесло и современную работу с цветом. Помимо собственных коллекций бренд работает с ресторанами и магазинами. Моя работа сосредоточена на коллекции Around the Table: тема общего стола связывает предметы, упаковку и каталог.",
+    "briefTitle": "Связать предмет и рассказ о нём.",
+    "brief": "Показать отдельный предмет и коллекцию в одной графической системе. У тарелки, миски и кружки должны быть различимые композиции и ясные обозначения, а упаковка, карточка и каталог — сохранять единый порядок информации о продукте.",
+    "audience": "Люди, которые выбирают выразительные предметы для ежедневного использования и встреч за общим столом.",
+    "ideaTitle": "Форма предмета задаёт форму графики.",
+    "idea": "Круг тарелки становится основой серии: целый круг, сектор и кольцо создают разные композиции для предметов. Around the Table переносит эту геометрию в тему общего стола и редакционную кампанию.",
+    "systemTitle": "Цветная серия с ясной структурой.",
+    "system": "Название, категория и материал занимают постоянные позиции на обечайке. Форма и цвет меняются между предметами; масштаб и кадрирование — между упаковкой, постером и каталогом. Жирный гротеск удерживает одну иерархию в этой вариативности.",
+    "applications": [
+      {
+        "title": "Предмет и упаковка",
+        "text": "Тарелка и стакан с геометрической темой, коробки разных пропорций и цветная обечайка. Графический модуль объединяет форматы; отдельное поле отведено названию изделия и его параметрам."
+      },
+      {
+        "title": "Редакционная кампания",
+        "text": "Постер Around the Table и разворот буклета переводят ту же композицию в коммуникацию. Большой круг работает издалека, вблизи внимание переходит к фактуре эмали, печати и соотношению предметов."
+      },
+      {
+        "title": "Презентация коллекции",
+        "text": "Предметная сцена соединяет упаковку, посуду и печатные материалы. Она показывает принцип оформления витрины или небольшой презентации."
+      }
+    ],
+    "productionTitle": "Один цвет выглядит по-разному на бумаге и эмали.",
+    "production": "Графику следует соотносить с технологией декорирования и зоной нанесения. Упаковка требует конструктивного образца, точной посадки и защиты кромки изделия. Цвет эмали и цвет бумаги рассматриваются отдельно; важны устойчивость пигмента и назначение поверхности.",
+    "resultTitle": "Коллекция с различимыми предметами.",
+    "result": "Разработал графику коллекции, коробки и обечайки, карточки, постеры и каталог. Категории различаются формой и цветом при общей структуре подписей. Система связывает внешний вид предмета с его представлением в ассортименте.",
+    "heroAlt": "KAPKA: кобальтовый эмалированный стакан, тарелка с томатным сектором и коробки с крупными кругами на оранжевой поверхности.",
+    "heroCaption": "Цвет, геометрия и предмет: эмаль, упаковка и крупное цветовое поле.",
+    "detailAlt": "Постер KAPKA Around the Table, раскрытый каталог, коробка с томатной обечайкой, эмалированная чашка и блюдо на фоне кобальтовой стены.",
+    "detailCaption": "Around the Table — постер, каталог и упаковочные носители вокруг культуры общего стола.",
+    "skills": [
+      "Система упаковки",
+      "Предметная арт-дирекция",
+      "Культурная коммуникация"
+    ],
+    "role": "Арт-дирекшен коллекции, предметная графика, упаковка и каталог",
+    "contribution": {
+      "title": "Разделил постоянные и переменные элементы серии.",
+      "text": "Разработал тему коллекции, круговой модуль и сочетания цвета. Задал общую структуру упаковочных подписей и отдельные композиции для предметов, каталога и кампании."
+    },
+    "deliverables": [
+      {
+        "value": "Коллекция",
+        "label": "Графический принцип",
+        "detail": "Круг и смещённый сектор связывают предметы в серию."
+      },
+      {
+        "value": "Упаковка",
+        "label": "Коробки и обечайки",
+        "detail": "Цвет и кадрирование создают вариативность внутри общей структуры."
+      },
+      {
+        "value": "Редакция",
+        "label": "Постеры и каталог",
+        "detail": "Предметная культура раскрывается через масштаб, ритм и сочетания."
+      }
+    ],
+    "capabilities": [
+      "Предметный арт-дирекшен",
+      "Серийная графика",
+      "Упаковка",
+      "Каталоги и кампании"
+    ],
+    "gallery": [],
+    "caseFocus": {
+      "challenge": "Тарелка, миска и кружка должны различаться, сохраняя характер одной коллекции.",
+      "decision": "Закрепил информационные позиции и дал каждой категории свою геометрию и цвет.",
+      "evidence": "Три обечайки, предметная серия и кампания показывают единство коллекции и различия между предметами."
+    },
+    "engagement": "Проектная коллекция · Around the Table"
+  },
+  "en": {
+    "title": "KAPKA. Around the table.",
+    "subtitle": "Object culture as a starting point for communication.",
+    "category": "Object collection · Packaging · Art direction",
+    "summary": "Around the Table is a graphic collection for enamelware, connecting objects, packaging and an editorial campaign.",
+    "contextTitle": "An everyday object with a cultural role.",
+    "context": "KAPKA is a Turkish enamelware brand combining traditional craft with a contemporary approach to colour. Alongside its own collections, it works with restaurants and retailers. My work focuses on the Around the Table collection: a shared table connects the objects, packaging and catalogue.",
+    "briefTitle": "Connect the object with its story.",
+    "brief": "Present both the individual object and the collection within one graphic system. Plates, bowls and mugs need distinct compositions and clear identifiers, while packaging, cards and the catalogue retain a consistent order of product information.",
+    "audience": "People choosing expressive objects for everyday use and gatherings around a shared table.",
+    "ideaTitle": "The object’s form shapes its graphics.",
+    "idea": "The circle of a plate becomes the basis for the series: a whole circle, a segment and a ring produce different object compositions. Around the Table carries this geometry into an editorial campaign about gathering.",
+    "systemTitle": "A colourful series with a clear structure.",
+    "system": "Brand, category and material occupy fixed positions on the sleeve. Shape and colour vary by object; scale and cropping vary between packaging, posters and the catalogue. Bold sans-serif type maintains one hierarchy through these changes.",
+    "applications": [
+      {
+        "title": "Object and packaging",
+        "text": "A plate and tumbler with a geometric theme, boxes in different proportions and a coloured sleeve. One graphic module connects the formats, with a separate area for product names and specifications."
+      },
+      {
+        "title": "Editorial campaign",
+        "text": "An Around the Table poster and booklet spread translate the same composition into communication. The large circle works at a distance; up close, attention shifts to enamel, print and the arrangement of objects."
+      },
+      {
+        "title": "Collection presentation",
+        "text": "The still life combines packaging, tableware and printed material. It demonstrates an approach to a window display or a small presentation."
+      }
+    ],
+    "productionTitle": "Paper and enamel interpret colour differently.",
+    "production": "Graphics should follow the decoration process and available application areas. Packaging calls for a construction sample, a precise fit and protected edges. Enamel and paper colours are considered separately, alongside pigment durability and surface use.",
+    "resultTitle": "A collection with distinct objects.",
+    "result": "Developed collection graphics, boxes and sleeves, product cards, posters and a catalogue. Categories vary in form and colour within a shared label structure. The system connects the appearance of each object with its place in the range.",
+    "heroAlt": "KAPKA: cobalt enamel tumbler, a cream plate with a tomato segment and graphic circle packaging on an orange surface.",
+    "heroCaption": "Colour, geometry and objects: enamelware, packaging and a large colour field.",
+    "detailAlt": "KAPKA Around the Table poster, open catalogue, a box with a tomato sleeve, enamel cup and dish against a cobalt wall.",
+    "detailCaption": "Around the Table — posters, a catalogue and packaging centred on the shared table.",
+    "skills": [
+      "Packaging system",
+      "Object art direction",
+      "Cultural communication"
+    ],
+    "role": "Collection art direction, object graphics, packaging and catalogue",
+    "contribution": {
+      "title": "Defined the fixed and variable parts of the series.",
+      "text": "Developed the collection theme, circular module and colour combinations. Set a shared packaging-label structure and individual compositions for objects, catalogue pages and campaign graphics."
+    },
+    "deliverables": [
+      {
+        "value": "Collection",
+        "label": "Graphic principle",
+        "detail": "A circle and an offset segment connect the objects into a family."
+      },
+      {
+        "value": "Packaging",
+        "label": "Boxes and sleeves",
+        "detail": "Colour and cropping create variety within a common structure."
+      },
+      {
+        "value": "Editorial",
+        "label": "Posters and catalogue",
+        "detail": "Scale, rhythm and combinations communicate a culture of objects."
+      }
+    ],
+    "capabilities": [
+      "Object art direction",
+      "Series graphics",
+      "Packaging",
+      "Catalogues and campaigns"
+    ],
+    "gallery": [],
+    "caseFocus": {
+      "challenge": "The plate, bowl and mug need distinct identities within one collection.",
+      "decision": "Fixed the information positions and gave each category its own geometry and colour.",
+      "evidence": "Three sleeves, the object series and campaign show family resemblance alongside clear differences."
+    },
+    "engagement": "Project-based collection · Around the Table"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "brand": "Mavi",
+  "location": "İstanbul, Türkiye",
+  "year": "2026",
+  "theme": {
+    "ink": "#172C61",
+    "paper": "#F2F1EC",
+    "accent": "#8CA4BD",
+    "secondary": "#A8AAAD",
+    "colors": [
+      {
+        "hex": "#172C61",
+        "ru": "Индиго",
+        "en": "Indigo"
+      },
+      {
+        "hex": "#8CA4BD",
+        "ru": "Выстиранный деним",
+        "en": "Washed denim"
+      },
+      {
+        "hex": "#F2F1EC",
+        "ru": "Бумага",
+        "en": "Paper"
+      },
+      {
+        "hex": "#A8AAAD",
+        "ru": "Серебро",
+        "en": "Silver"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.mavicompany.com/en/mavi-company/about-mavi",
+      "label": "Mavi · Company profile",
+      "ru": "Официальная история с 1991 года, специализация на дениме и каналы продаж. Контекст компании; роль автора описана отдельно.",
+      "en": "Official history from 1991, denim expertise and sales channels. Company context; the author’s scope is described separately."
+    },
+    {
+      "url": "https://eu.mavi.com/en/pages/about-us",
+      "label": "Mavi · About us",
+      "ru": "История бренда, Стамбул и происхождение в дениме; философия Perfect Fit.",
+      "en": "Brand history, Istanbul and denim origins; the Perfect Fit philosophy."
+    },
+    {
+      "url": "https://www.mavicompany.com/en/mavi-company/mission-vision",
+      "label": "Mavi · Mission & Vision",
+      "ru": "Официальное позиционирование Mavi как lifestyle-бренда, в центре которого деним.",
+      "en": "Official positioning as a denim-centric lifestyle brand."
+    }
+  ],
+  "ru": {
+    "title": "Mavi. Город в движении.",
+    "subtitle": "Кампания, в которой характер денима становится графическим языком.",
+    "category": "Одежда · Кампания · Графический дизайн",
+    "summary": "От шва джинсов до городской афиши: единая идея для кампании, упаковки и коммуникации в магазине.",
+    "contextTitle": "Деним как часть повседневности.",
+    "context": "Mavi — международный бренд одежды, основанный в Стамбуле в 1991 году и выросший из экспертизы в дениме. Он работает через розницу, оптовых партнёров и онлайн-каналы. Я работал в команде Mavi как внешний графический дизайнер: разрабатывал графику кампании «Город в движении» и адаптации для её носителей.",
+    "briefTitle": "Показать движение через сам материал.",
+    "brief": "Сохранить узнаваемость сообщения при смене пропорций и дистанции чтения. Постер, бирка, квадратная публикация и вертикальный экран требуют разного кадрирования и масштаба текста. Турецкая и английская версии должны опираться на общую иерархию.",
+    "audience": "Городская аудитория, для которой деним — повседневная одежда. Кампания связывает продукт с движением в городе.",
+    "ideaTitle": "Move with the city.",
+    "idea": "Диагональ шва становится направлением композиции. Крупный план ткани даёт материалу видимую роль, а короткая фраза «Şehirle hareket et» связывает плакат, упаковку и движение графики.",
+    "systemTitle": "Один жест. Разный масштаб.",
+    "system": "Наклонная светлая полоса, индиго и крупный узкий гротеск образуют каркас кампании. При смене формата меняется кадрирование ткани и длина строки. Зоны названия, сообщения и служебной подписи остаются раздельными.",
+    "applications": [
+      {
+        "title": "Городская афиша",
+        "text": "Парные постеры на турецком и английском. Макросъёмка денима и крупная типографика создают разные композиции внутри одной кампании."
+      },
+      {
+        "title": "Бирка и упаковка",
+        "text": "На бирке остаются один диагональный жест и название бренда. На пакете графика сдержаннее: масштаб меняется, характер сохраняется."
+      },
+      {
+        "title": "Цифровая адаптация",
+        "text": "Вертикальная и квадратная композиции строятся из тех же зон: материал, короткий заголовок, подпись. В короткой анимации диагональ продолжает движение шва; её можно остановить."
+      }
+    ],
+    "productionTitle": "От поверхности к печати.",
+    "production": "Макеты разделяют изображение и товарную информацию. Для крупных носителей важна детализация ткани, для бирки — читаемость малого текста и безопасное поле. Тёмный синий и светлая типографика требуют проверки на выбранной бумаге.",
+    "resultTitle": "Кампанийный приём выдерживает разные пропорции.",
+    "result": "В составе команды Mavi разработал постеры TR/EN, бирки, пакет, цифровые адаптации и короткий анимационный цикл. Диагональ шва соединяет серию; самостоятельная композиция каждого формата сохраняет приоритет сообщения, изображения и товарной информации.",
+    "heroAlt": "Mavi: постер с денимом, джинсы, бирка и тёмно-синий пакет",
+    "heroCaption": "Деним, постер, бирка и пакет. Диагональ шва становится композиционной осью.",
+    "detailAlt": "Два постера Mavi на турецком и английском на городской стене",
+    "detailCaption": "Крупная типографика и фактура ткани в турецкой и английской версиях кампании.",
+    "skills": [
+      "Графика кампании",
+      "Типографика и масштаб",
+      "Одежда и retail"
+    ],
+    "role": "Графический дизайнер · Внешний специалист",
+    "contribution": {
+      "title": "Сделал деталь продукта основой графики.",
+      "text": "Как внешний графический дизайнер в команде Mavi разработал диагональный приём, палитру и двуязычные заголовки для кампании. Настроил кадрирование и типографику под разные пропорции, затем перенёс тот же принцип в короткую анимацию."
+    },
+    "deliverables": [
+      {
+        "value": "Кампания",
+        "label": "Постеры TR / EN",
+        "detail": "Две языковые версии сохраняют ритм, иерархию и узнаваемую диагональ."
+      },
+      {
+        "value": "Retail",
+        "label": "Бирка и пакет",
+        "detail": "Кампанийный приём переносится на физические носители продукта."
+      },
+      {
+        "value": "Motion",
+        "label": "Цифровой цикл",
+        "detail": "Движение раскрывает диагональ; доступен статичный режим."
+      }
+    ],
+    "capabilities": [
+      "Графический дизайн кампаний",
+      "Типографика",
+      "Retail-графика",
+      "Простая motion-графика"
+    ],
+    "gallery": [],
+    "caseFocus": {
+      "challenge": "Один кампанийный жест должен работать от городской афиши до небольшой бирки.",
+      "decision": "Взял диагональ шва за основу и разделил зоны фактуры, сообщения и подписи.",
+      "evidence": "Печатный, квадратный и вертикальный макеты вместе с motion-циклом показывают, как композиция меняется вместе с форматом."
+    },
+    "engagement": "Внешний специалист в команде Mavi · Проектная кампания"
+  },
+  "en": {
+    "title": "Mavi. Move with the city.",
+    "subtitle": "A campaign that turns the character of denim into a graphic language.",
+    "category": "Apparel · Campaign · Graphic design",
+    "summary": "From a denim seam to a city poster: one idea across campaign imagery, packaging and retail communication.",
+    "contextTitle": "Denim in everyday life.",
+    "context": "Mavi is an international apparel brand founded in Istanbul in 1991, with its identity rooted in denim. It operates across retail, wholesale and online channels. I worked within the Mavi team as an external graphic designer, developing graphics for the “Move with the city” campaign and adapting them across its applications.",
+    "briefTitle": "Let the material express movement.",
+    "brief": "Retain the identity of the message across different proportions and reading distances. Posters, tags, square posts and vertical screens need different crops and text scales. Turkish and English versions must follow a shared hierarchy.",
+    "audience": "An urban audience that wears denim every day. The campaign connects the product with movement through the city.",
+    "ideaTitle": "Move with the city.",
+    "idea": "The seam’s diagonal sets the direction of the composition. Close-up fabric gives the material a visible role, while “Şehirle hareket et” connects posters, packaging and moving graphics.",
+    "systemTitle": "One gesture. Different scales.",
+    "system": "A light diagonal stripe, indigo and large condensed type form the campaign’s structure. Fabric cropping and line length change with the format. Brand, message and supporting information retain separate areas.",
+    "applications": [
+      {
+        "title": "City posters",
+        "text": "Paired Turkish and English posters. Macro denim imagery and large typography create different compositions within the same campaign."
+      },
+      {
+        "title": "Hangtag and packaging",
+        "text": "The hangtag retains a single diagonal gesture and the brand name. The shopping bag takes a quieter approach: the scale changes while the character remains."
+      },
+      {
+        "title": "Digital adaptation",
+        "text": "Portrait and square layouts share the same zones: material, a short headline and a signature. A short animation extends the movement of the seam through the diagonal; playback can be paused."
+      }
+    ],
+    "productionTitle": "From surface to print.",
+    "production": "Layouts separate imagery from product information. Large formats require fabric detail; tags require small-type legibility and safe areas. Dark blue and light typography need checking on the chosen stock.",
+    "resultTitle": "A campaign device across different proportions.",
+    "result": "Working within the Mavi team, I developed TR/EN posters, tags, a bag, digital adaptations and a short animation. The seam’s diagonal connects the series; a distinct composition for each format preserves the priority of the message, image and product information.",
+    "heroAlt": "Mavi campaign with a denim poster, folded jeans, hangtag and navy shopping bag",
+    "heroCaption": "Denim, poster, swing tag and bag. The seam’s diagonal becomes the compositional axis.",
+    "detailAlt": "Mavi city posters in Turkish and English on a wall",
+    "detailCaption": "Large typography and fabric texture across Turkish and English campaign versions.",
+    "skills": [
+      "Campaign graphics",
+      "Typography and scale",
+      "Apparel and retail"
+    ],
+    "role": "Graphic designer · External specialist",
+    "contribution": {
+      "title": "Made a product detail the basis of the graphics.",
+      "text": "As an external graphic designer within the Mavi team, I developed the diagonal device, palette and bilingual campaign headlines. Adjusted cropping and typography for different proportions, then carried the same principle into a short animation."
+    },
+    "deliverables": [
+      {
+        "value": "Campaign",
+        "label": "TR / EN posters",
+        "detail": "Both languages retain the rhythm, hierarchy and recognisable diagonal."
+      },
+      {
+        "value": "Retail",
+        "label": "Swing tag and bag",
+        "detail": "The campaign device carries over to physical product touchpoints."
+      },
+      {
+        "value": "Motion",
+        "label": "Digital loop",
+        "detail": "Movement reveals the diagonal, with a still mode available."
+      }
+    ],
+    "capabilities": [
+      "Campaign graphic design",
+      "Typography",
+      "Retail graphics",
+      "Simple motion design"
+    ],
+    "gallery": [],
+    "caseFocus": {
+      "challenge": "One campaign gesture needs to work from a city poster to a small tag.",
+      "decision": "Used the seam’s diagonal to organise separate areas for texture, message and signature.",
+      "evidence": "Print, square and vertical layouts with a motion loop show how the composition changes with the format."
+    },
+    "engagement": "External specialist within the Mavi team · Project-based campaign"
+  }
+}

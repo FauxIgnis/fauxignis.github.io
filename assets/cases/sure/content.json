@@ -1,0 +1,202 @@
+{
+  "brand": "SÜRE",
+  "location": "Music / Listening programme",
+  "year": "2026",
+  "theme": {
+    "ink": "#16483F",
+    "paper": "#FFFFFF",
+    "accent": "#3B89A3",
+    "secondary": "#C8E6EF",
+    "colors": [
+      {
+        "hex": "#16483F",
+        "ru": "Тёмно-зелёный",
+        "en": "Deep green"
+      },
+      {
+        "hex": "#3B89A3",
+        "ru": "Петрольный голубой",
+        "en": "Petrol blue"
+      },
+      {
+        "hex": "#C8E6EF",
+        "ru": "Ледяной голубой",
+        "en": "Ice blue"
+      },
+      {
+        "hex": "#FFFFFF",
+        "ru": "Белый",
+        "en": "White"
+      }
+    ]
+  },
+  "sources": [],
+  "ru": {
+    "title": "SÜRE. Время слушать.",
+    "subtitle": "Типографическая система музыкальной программы и её печатных форматов.",
+    "statusLabel": "",
+    "category": "Культурная программа · Типографика · Печать",
+    "summary": "Печатная серия одного сезона: афиша, программа, билет, конверт записи и обозначения залов.",
+    "contextTitle": "Программа с разным ритмом чтения.",
+    "context": "SÜRE — серия совместных музыкальных прослушиваний. Моя проектная работа охватывает один сезон программы: афишу, обновляемое расписание, обозначения залов и печатные предметы. Каждый формат отвечает своему моменту: приглашению, выбору сессии, поиску помещения или сохранению записи.",
+    "briefTitle": "Развести характер и расписание.",
+    "brief": "Соединить характер музыкальной серии с точностью регулярно обновляемой программы. Название сессии, время и помещение должны сохранять свои позиции. Программа, билет и указатель используют одни коды; конверт записи учитывает физическую конструкцию и высечку.",
+    "audience": "Слушатели, музыканты и посетители камерной культурной программы. На входе важен быстрый поиск зала, внутри — спокойная визуальная среда.",
+    "ideaTitle": "Ритм задан интервалами.",
+    "idea": "Плотный гротеск и широкое поле создают контраст. Три тонкие линии задают повторяющийся ритм, круг связывает афишу с записью и становится окном конверта. В программе выразительность уступает место колонкам времени, сессии и зала.",
+    "systemTitle": "Плотная буква и открытое поле.",
+    "system": "Тёмно-зелёное название и голубой фон формируют характер серии. На афише название занимает крупный масштаб; в расписании та же система упорядочена в колонки. Коды A и B повторяются в программе и на обозначениях помещений.",
+    "applications": [
+      {
+        "title": "Афиша и приглашение",
+        "text": "Крупное название и короткое сообщение объединяют вертикальный постер, карточку приглашения и билет."
+      },
+      {
+        "title": "Программа",
+        "text": "Время, сессия и зал занимают постоянные колонки. Русский заголовок и английская подпись образуют один смысловой блок."
+      },
+      {
+        "title": "Архивный конверт",
+        "text": "Круглое окно открывает цветной вкладыш. Та же геометрия работает в графике афиши и обозначении музыкального материала."
+      }
+    ],
+    "productionTitle": "Высечка учитывается в композиции.",
+    "production": "Для конверта задана лицевая плоскость 315 × 315 мм и окно диаметром 180 мм. Контуры печати и высечки разделены; текст отодвинут от реза. Для программы и билета сохранены общие поля и отдельная зона переменной информации.",
+    "resultTitle": "От афиши к расписанию и предмету.",
+    "result": "Разработал афишу, программу, приглашение, билет, конверт записи и обозначения залов. Постоянные колонки и сменные поля поддерживают новые сессии. Печатный комплект связывает информацию о событии с предметом, который остаётся у слушателя.",
+    "heroAlt": "Предметная визуализация SÜRE: типографический конверт, голубой вкладыш, программа и билет.",
+    "heroCaption": "Предметная визуализация: печатные носители SÜRE в белом, голубом и тёмно-зелёном.",
+    "detailAlt": "Предметная визуализация SÜRE: белый конверт с круглой высечкой и голубым вкладышем, программа на скобах и билет.",
+    "detailCaption": "Конверт, программа и билет SÜRE. Предметная визуализация.",
+    "skills": [
+      "Серийная графика",
+      "Редакционная иерархия",
+      "Конструкция печатных носителей"
+    ],
+    "role": "Арт-дирекшен, типографика, программа и печатные носители",
+    "contribution": {
+      "title": "Связал музыкальный характер с информационной точностью.",
+      "text": "Разработал типографическую систему, двуязычное расписание и малые печатные носители. Согласовал коды помещений между программой и указателями, подготовил схему конверта с отдельным контуром высечки."
+    },
+    "deliverables": [
+      {
+        "value": "Кампания",
+        "label": "Афиша и приглашение",
+        "detail": "Крупный гротеск, интервал и короткое сообщение."
+      },
+      {
+        "value": "Программа",
+        "label": "Время, сессия, зал",
+        "detail": "Постоянные колонки и двуязычная иерархия."
+      },
+      {
+        "value": "Предмет",
+        "label": "Конверт записи",
+        "detail": "Окно, вкладыш и отдельные контуры производства."
+      }
+    ],
+    "capabilities": [
+      "Типографические системы",
+      "Культурная коммуникация",
+      "Полиграфия",
+      "Информационный дизайн"
+    ],
+    "gallery": [
+      {
+        "src": "production.svg",
+        "alt": "Конструктивная схема SÜRE: конверт 315 на 315 мм и круглое окно 180 мм.",
+        "caption": "Конверт: печать, высечка и информационные поля рассматриваются отдельно."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Выразительная афиша и обновляемое расписание требуют разной типографической плотности.",
+      "decision": "Сохранил ритм названия и линий, выделив постоянные колонки времени, сессии и зала.",
+      "evidence": "Программа, билет, обозначения помещений и конверт с высечкой связывают сообщение, событие и печатный предмет."
+    },
+    "engagement": "Проектное сотрудничество · Сезон программы"
+  },
+  "en": {
+    "title": "SÜRE. Time to listen.",
+    "subtitle": "A typographic system for a music programme and its printed formats.",
+    "statusLabel": "",
+    "category": "Cultural programme · Typography · Print",
+    "summary": "A print series for one season: poster, programme, ticket, record sleeve and room identifiers.",
+    "contextTitle": "A programme with different reading rhythms.",
+    "context": "SÜRE is a series of collective listening sessions. My project covers one programme season: posters, an evolving timetable, room identifiers and printed objects. Each format serves a different moment: an invitation, choosing a session, finding a room or keeping a recording.",
+    "briefTitle": "Separate character from the timetable.",
+    "brief": "Connect the character of the music series with a precise, regularly updated programme. Session titles, times and rooms need fixed positions. Programmes, tickets and signs share room codes; the record sleeve accounts for its physical construction and die-cut aperture.",
+    "audience": "Listeners, musicians and visitors to an intimate cultural programme. Finding the room quickly matters at the entrance; a quiet visual setting matters inside.",
+    "ideaTitle": "Intervals set the rhythm.",
+    "idea": "Condensed type contrasts with an open field. Three fine lines establish a recurring rhythm; the circle connects the poster with a record and becomes the sleeve window. The programme gives priority to time, session and room columns.",
+    "systemTitle": "Dense letters and an open field.",
+    "system": "The dark green name and pale blue ground establish the series. The poster uses the name at a large scale; the timetable organises the same system into columns. Codes A and B repeat in the programme and room identifiers.",
+    "applications": [
+      {
+        "title": "Poster and invitation",
+        "text": "A large name and short message connect the vertical poster, invitation card and ticket."
+      },
+      {
+        "title": "Programme",
+        "text": "Time, session and room occupy fixed columns. A Russian title and English caption form one information block."
+      },
+      {
+        "title": "Archive sleeve",
+        "text": "A circular opening reveals a coloured insert. The same geometry appears in the poster and identifies the recorded material."
+      }
+    ],
+    "productionTitle": "The cut is part of the composition.",
+    "production": "The sleeve has a 315 × 315 mm front with a 180 mm aperture. Print and die-cut contours are separated, with type kept away from the cut. The programme and ticket retain consistent margins and a distinct area for variable information.",
+    "resultTitle": "From poster to schedule and object.",
+    "result": "Developed the poster, programme, invitation, ticket, record sleeve and room identifiers. Fixed columns and variable fields support new sessions. The print set connects event information with an object the listener can keep.",
+    "heroAlt": "SÜRE product visualisation: a typographic sleeve, blue insert, programme and ticket.",
+    "heroCaption": "Product visualisation: SÜRE printed matter in white, pale blue and deep green.",
+    "detailAlt": "SÜRE product visualisation: a white sleeve with a circular aperture and pale blue insert, a stapled programme and a ticket.",
+    "detailCaption": "SÜRE sleeve, programme and ticket. Product visualisation.",
+    "skills": [
+      "Series graphics",
+      "Editorial hierarchy",
+      "Printed-format construction"
+    ],
+    "role": "Art direction, typography, programme and printed applications",
+    "contribution": {
+      "title": "Connected musical character with information precision.",
+      "text": "Developed the typographic system, bilingual timetable and small printed applications. Aligned room codes across the programme and signs, and prepared the sleeve diagram with a separate die-cut contour."
+    },
+    "deliverables": [
+      {
+        "value": "Campaign",
+        "label": "Poster and invitation",
+        "detail": "Condensed type, an interval and a short message."
+      },
+      {
+        "value": "Programme",
+        "label": "Time, session, room",
+        "detail": "Fixed columns with a bilingual hierarchy."
+      },
+      {
+        "value": "Object",
+        "label": "A record sleeve",
+        "detail": "Aperture, insert and separate production contours."
+      }
+    ],
+    "capabilities": [
+      "Typographic systems",
+      "Cultural communication",
+      "Print design",
+      "Information design"
+    ],
+    "gallery": [
+      {
+        "src": "production.svg",
+        "alt": "SÜRE construction diagram: a 315 by 315 mm sleeve with a 180 mm circular aperture.",
+        "caption": "The sleeve separates print, cutting contours and information fields."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "An expressive poster and an evolving timetable need different typographic densities.",
+      "decision": "Kept the rhythm of the name and lines while fixing columns for time, session and room.",
+      "evidence": "The programme, ticket, room identifiers and die-cut sleeve connect the message, event and printed object."
+    },
+    "engagement": "Project-based engagement · Programme season"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "brand": "FOLIO",
+  "location": "Editorial / Cultural programme",
+  "year": "2026",
+  "theme": {
+    "ink": "#5A1430",
+    "paper": "#FFFFFF",
+    "accent": "#F14924",
+    "secondary": "#D8C6CE",
+    "colors": [
+      {
+        "hex": "#5A1430",
+        "ru": "Бордовый",
+        "en": "Burgundy"
+      },
+      {
+        "hex": "#F14924",
+        "ru": "Сигнальный оранжевый",
+        "en": "Signal orange"
+      },
+      {
+        "hex": "#FFFFFF",
+        "ru": "Белая бумага",
+        "en": "White paper"
+      },
+      {
+        "hex": "#D8C6CE",
+        "ru": "Серо-розовый",
+        "en": "Muted rose"
+      }
+    ]
+  },
+  "sources": [],
+  "ru": {
+    "title": "FOLIO. Пространство печатного.",
+    "subtitle": "Графика выпуска книжного фестиваля: каталог, программа и навигация.",
+    "statusLabel": "",
+    "category": "Типографика · Полиграфия · Навигация",
+    "summary": "Печатная серия для одного выпуска фестиваля: каталог, складная программа, билет и обозначения залов.",
+    "contextTitle": "Одна система для чтения и движения.",
+    "context": "Для одного выпуска книжного фестиваля FOLIO я разработал графическое оформление, редакционные материалы и навигацию. Проект соединяет два сценария: знакомство с авторами и программой и поиск нужного события на площадке.",
+    "briefTitle": "От книжного разворота к указателю.",
+    "brief": "Связать обновляемое расписание, каталог и указатели одним порядком информации. Название события, время и код зала должны совпадать на разных носителях. Складная программа требует отдельной логики чтения в открытом и сложенном виде.",
+    "audience": "Посетители книжной ярмарки, читатели и участники мастерских. Навигация рассчитана на быстрое решение в точке выбора, печатная программа — на спокойное чтение.",
+    "ideaTitle": "Сгиб становится линией связи.",
+    "idea": "Оранжевая линия проходит через обложку, корешок и сгиб программы. Антиква формирует характер фестиваля; гротеск, постоянные колонки и коды залов отвечают за расписание и навигацию.",
+    "systemTitle": "Выразительная обложка. Точный информационный слой.",
+    "system": "На обложке главным становится название, в программе — тема, время и зал, на указателе — назначение и направление. Бордовый, белый и оранжевый связывают эти уровни, а названия и коды помещений остаются одинаковыми.",
+    "applications": [
+      {
+        "title": "Каталог",
+        "text": "Обложка и редакционный разворот с повторяемой сеткой, разным масштабом заголовков и отдельной полосой служебной информации."
+      },
+      {
+        "title": "Складная программа",
+        "text": "Шесть секций объединяют программу чтений, разговоров, экспозиции и мастерских. Оранжевый край помогает найти обложку в сложенном виде."
+      },
+      {
+        "title": "Навигация",
+        "text": "Коды A–D повторяются на схеме, указателях и идентификаторах помещений. Маршрут строится от входа к точкам выбора и подтверждению назначения."
+      }
+    ],
+    "productionTitle": "Макет учитывает сгиб, рез и дистанцию чтения.",
+    "production": "Для программы подготовлена раскладка 420 × 148 мм: шесть панелей по 70 мм, пять бигов, вылеты 3 мм и отступ текста от сгиба. Навигация выделена в отдельное семейство: крупное направление, название зоны и короткий английский дубль. Перед тиражом нужны складной образец и проба на выбранной бумаге.",
+    "resultTitle": "От чтения программы к выбору направления.",
+    "result": "Разработал каталог, шестипанельную программу, билеты и семейство указателей. Общие названия и коды связывают выбор события с маршрутом посетителя. Раскладка программы фиксирует порядок панелей, поля текста и линии сгиба.",
+    "heroAlt": "Предметная визуализация FOLIO: белый каталог с бордовым названием, оранжевый указатель и складная программа.",
+    "heroCaption": "Предметная визуализация: каталог, программа, билет и указатель FOLIO.",
+    "detailAlt": "Визуализация печатных материалов FOLIO и системы навигации в светлом выставочном пространстве.",
+    "detailCaption": "Каталог, программа и навигация FOLIO в выставочном пространстве. Визуализация.",
+    "skills": [
+      "Редакционный дизайн",
+      "Допечатная подготовка",
+      "Навигация в пространстве"
+    ],
+    "role": "Арт-дирекшен выпуска, редакционный дизайн и навигация",
+    "contribution": {
+      "title": "Согласовал редакционную и пространственную иерархию.",
+      "text": "Разработал типографическую систему выпуска, структуру каталога и расписания, коды залов и семейство указателей. Подготовил раскладку программы с линиями сгиба и информационными полями."
+    },
+    "deliverables": [
+      {
+        "value": "Печать",
+        "label": "Каталог и программа",
+        "detail": "Редакционная сетка, обложка и раскладка шести секций."
+      },
+      {
+        "value": "Маршрут",
+        "label": "Навигация по зонам",
+        "detail": "Схема, направление и идентификатор помещения."
+      },
+      {
+        "value": "Производство",
+        "label": "Конструктивная логика",
+        "detail": "Сгибы, вылеты, поля и согласование названий."
+      }
+    ],
+    "capabilities": [
+      "Типографика",
+      "Многостраничная вёрстка",
+      "Печатные носители",
+      "Навигационные системы"
+    ],
+    "gallery": [
+      {
+        "src": "production.svg",
+        "alt": "Раскладка складной программы FOLIO с размерами панелей, сгибами и полями.",
+        "caption": "Конструктивная схема программы: шесть секций, пять сгибов и фиксированные безопасные поля."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Программа читается вблизи, указатель — в движении; названия залов должны совпадать.",
+      "decision": "Развёл характер обложки и служебную типографику, закрепив общие коды и порядок информации.",
+      "evidence": "Каталог, программа со схемой сгибов и три уровня навигации показывают переход от страницы к пространству."
+    },
+    "engagement": "Проектное сотрудничество · Выпуск фестиваля"
+  },
+  "en": {
+    "title": "FOLIO. A space for print.",
+    "subtitle": "Graphics for a book-festival edition: catalogue, programme and wayfinding.",
+    "statusLabel": "",
+    "category": "Typography · Print · Wayfinding",
+    "summary": "A print series for one festival edition: catalogue, folded programme, ticket and room identifiers.",
+    "contextTitle": "One system for reading and moving.",
+    "context": "For one edition of the FOLIO book festival, I developed the graphic direction, editorial materials and wayfinding. The project connects two needs: exploring the authors and programme, and finding the right event at the venue.",
+    "briefTitle": "From an editorial spread to a direction sign.",
+    "brief": "Connect the evolving timetable, catalogue and signs through one information structure. Event names, times and room codes need to agree across formats. The folded programme requires a reading sequence that works both open and closed.",
+    "audience": "Book-fair visitors, readers and workshop participants. Wayfinding supports a quick choice at an intersection; the programme supports slower reading.",
+    "ideaTitle": "A fold becomes a connecting line.",
+    "idea": "An orange line runs through the cover, spine and programme fold. A serif establishes the festival’s character; sans-serif type, fixed columns and room codes organise the schedule and wayfinding.",
+    "systemTitle": "An expressive cover. A precise information layer.",
+    "system": "The cover prioritises the name; the programme prioritises topic, time and room; signs prioritise destination and direction. Burgundy, white and orange connect these levels while room names and codes stay consistent.",
+    "applications": [
+      {
+        "title": "Catalogue",
+        "text": "A cover and editorial spread with a repeatable grid, varied title scale and a separate area for practical information."
+      },
+      {
+        "title": "Folded programme",
+        "text": "Six panels organise readings, conversations, the exhibition and workshops. The orange edge helps locate the cover when folded."
+      },
+      {
+        "title": "Wayfinding",
+        "text": "Codes A–D repeat on the map, direction signs and room identifiers. The route progresses from entry through decision points to destination confirmation."
+      }
+    ],
+    "productionTitle": "The layout accounts for folds, trimming and reading distance.",
+    "production": "The programme layout is 420 × 148 mm, with six 70 mm panels, five scores, 3 mm bleed and safe text margins. Signs form a separate family: a large direction, zone name and short English translation. A folded dummy and proofs on the selected paper are required before production.",
+    "resultTitle": "From reading the programme to choosing a direction.",
+    "result": "Developed the catalogue, six-panel programme, tickets and sign family. Shared names and codes connect event selection with the visitor’s route. The programme layout defines the panel sequence, text margins and fold lines.",
+    "heroAlt": "FOLIO product visualisation: a white catalogue with burgundy type, an orange sign and a folded programme.",
+    "heroCaption": "Product visualisation: FOLIO catalogue, programme, ticket and sign.",
+    "detailAlt": "Visualisation of FOLIO printed matter and wayfinding in a light exhibition space.",
+    "detailCaption": "FOLIO catalogue, programme and wayfinding in an exhibition space. Visualisation.",
+    "skills": [
+      "Editorial design",
+      "Prepress preparation",
+      "Spatial wayfinding"
+    ],
+    "role": "Edition art direction, editorial design and wayfinding",
+    "contribution": {
+      "title": "Aligned editorial and spatial information.",
+      "text": "Developed the edition’s typographic system, catalogue and timetable structures, room codes and sign family. Prepared the programme layout with fold lines and defined information areas."
+    },
+    "deliverables": [
+      {
+        "value": "Print",
+        "label": "Catalogue and programme",
+        "detail": "Editorial grid, cover and six-panel layout."
+      },
+      {
+        "value": "Route",
+        "label": "A system of zones",
+        "detail": "Map, direction and room identifier."
+      },
+      {
+        "value": "Production",
+        "label": "Construction logic",
+        "detail": "Folds, bleed, margins and consistent naming."
+      }
+    ],
+    "capabilities": [
+      "Typography",
+      "Editorial layouts",
+      "Printed applications",
+      "Wayfinding systems"
+    ],
+    "gallery": [
+      {
+        "src": "production.svg",
+        "alt": "FOLIO programme diagram showing panel dimensions, folds and margins.",
+        "caption": "Programme construction: six panels, five folds and consistent safe margins."
+      }
+    ],
+    "caseFocus": {
+      "challenge": "Programmes are read up close and signs on the move; room names must match.",
+      "decision": "Separated expressive cover type from practical information while fixing shared codes and reading order.",
+      "evidence": "The catalogue, programme fold layout and three wayfinding levels show the transition from page to space."
+    },
+    "engagement": "Project-based engagement · Festival edition"
+  }
+}
