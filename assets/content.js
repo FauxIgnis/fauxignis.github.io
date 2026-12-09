@@ -45,6 +45,7 @@ export const copy={
       "archiveOpen": "Смотреть ещё четыре проекта",
       "downloadTitle": "Портфолио и резюме.",
       "downloadText": "Восемь избранных кейсов и ABC в портфолио. Все двенадцать проектов с прямыми ссылками — в резюме.",
+      "downloadTextGeneral": "Избранные проекты и профессиональный опыт в PDF.",
       "portfolioPdf": "Скачать портфолио PDF",
       "cvPdf": "Скачать резюме PDF"
     },
@@ -275,6 +276,7 @@ export const copy={
       "archiveOpen": "Explore four more projects",
       "downloadTitle": "Portfolio and résumé.",
       "downloadText": "Eight selected cases and ABC in the portfolio. All twelve projects with direct links in the résumé.",
+      "downloadTextGeneral": "Selected projects and professional experience in PDF.",
       "portfolioPdf": "Download portfolio PDF",
       "cvPdf": "Download résumé PDF"
     },
